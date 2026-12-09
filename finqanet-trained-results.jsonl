@@ -1,0 +1,120 @@
+{"id": "IP/2006/page_38.pdf-2", "tokens": ["divide(", "129", "708", ")", "EOF"], "answer": 0.1822, "gold": 0.1822, "correct": true}
+{"id": "UNP/2015/page_56.pdf-3", "tokens": ["divide(", "4489", "22560", ")", "EOF"], "answer": 0.19898, "gold": 0.19898, "correct": true}
+{"id": "UNP/2015/page_56.pdf-1", "tokens": ["divide(", "3581", "21813", ")", "EOF"], "answer": 0.16417, "gold": 0.16417, "correct": true}
+{"id": "CDNS/2006/page_30.pdf-1", "tokens": ["subtract(", "79.96", "const_100", ")", "divide(", "#0", "const_100", ")", "EOF"], "answer": -0.2004, "gold": -0.2004, "correct": true}
+{"id": "LMT/2006/page_90.pdf-4", "tokens": ["divide(", "1.1", "1.1", ")", "EOF"], "answer": 1.0, "gold": 0.23091, "correct": false}
+{"id": "WRK/2018/page_107.pdf-1", "tokens": ["subtract(", "148.9", "106.6", ")", "divide(", "#0", "106.6", ")", "EOF"], "answer": 0.39681, "gold": 0.19231, "correct": false}
+{"id": "IP/2009/page_84.pdf-2", "tokens": ["subtract(", "216", "205", ")", "divide(", "#0", "205", ")", "EOF"], "answer": 0.05366, "gold": 0.05366, "correct": true}
+{"id": "DRE/2009/page_72.pdf-1", "tokens": ["multiply(", "1583616", "9.32", ")", "EOF"], "answer": 14759301.12, "gold": 14759301.12, "correct": true}
+{"id": "SNA/2013/page_84.pdf-1", "tokens": ["divide(", "14.9", "14.9", ")", "EOF"], "answer": 1.0, "gold": 0.02726, "correct": false}
+{"id": "ETR/2013/page_21.pdf-2", "tokens": ["subtract(", "194", "2045", ")", "divide(", "#0", "2045", ")", "EOF"], "answer": -0.90513, "gold": 1.01571, "correct": false}
+{"id": "LMT/2005/page_40.pdf-3", "tokens": ["divide(", "2262", "2630", ")", "EOF"], "answer": 0.86008, "gold": 0.93278, "correct": false}
+{"id": "C/2010/page_223.pdf-1", "tokens": ["divide(", "392", "77", ")", "EOF"], "answer": 5.09091, "gold": 0.19643, "correct": false}
+{"id": "JPM/2009/page_133.pdf-1", "tokens": ["add(", "1594", "336", ")", "add(", "#0", "672", ")", "EOF"], "answer": 2602.0, "gold": 1930.0, "correct": false}
+{"id": "PNC/2012/page_174.pdf-2", "tokens": ["add(", "587", "580", ")", "EOF"], "answer": 1167.0, "gold": 1167.0, "correct": true}
+{"id": "IP/2006/page_35.pdf-3", "tokens": ["divide(", "592", "992", ")", "EOF"], "answer": 0.59677, "gold": 0.59677, "correct": true}
+{"id": "ABMD/2007/page_52.pdf-2", "tokens": ["divide(", "14090", "14090", ")", "EOF"], "answer": 1.0, "gold": 0.59482, "correct": false}
+{"id": "DISH/2011/page_122.pdf-4", "tokens": ["add(", "1.345", "30", ")", "EOF"], "answer": 31.345, "gold": 1375.0, "correct": false}
+{"id": "GPN/2014/page_92.pdf-1", "tokens": ["multiply(", "766801", "40.85", ")", "divide(", "#0", "const_1000000", ")", "EOF"], "answer": 31.32382, "gold": 31.32382, "correct": true}
+{"id": "ABMD/2006/page_75.pdf-1", "tokens": ["subtract(", "1371", "1703", ")", "EOF"], "answer": -332.0, "gold": 0.19495, "correct": false}
+{"id": "AON/2010/page_115.pdf-4", "tokens": ["subtract(", "221", "209", ")", "divide(", "#0", "209", ")", "EOF"], "answer": 0.05742, "gold": 0.05742, "correct": true}
+{"id": "CE/2016/page_19.pdf-3", "tokens": ["subtract(", "78", "119", ")", "EOF"], "answer": -41.0, "gold": -41.0, "correct": true}
+{"id": "AMT/2005/page_105.pdf-4", "tokens": ["divide(", "2418012", "2418012", ")", "EOF"], "answer": 1.0, "gold": 0.52847, "correct": false}
+{"id": "UPS/2010/page_52.pdf-3", "tokens": ["divide(", "2963", "23556", ")", "EOF"], "answer": 0.12579, "gold": 0.12579, "correct": true}
+{"id": "C/2008/page_22.pdf-1", "tokens": ["divide(", "367", "367", ")", "EOF"], "answer": 1.0, "gold": 0.36833, "correct": false}
+{"id": "GS/2018/page_78.pdf-2", "tokens": ["subtract(", "6.22", "6.22", ")", "EOF"], "answer": 0.0, "gold": 5.81308, "correct": false}
+{"id": "MRO/2004/page_125.pdf-2", "tokens": ["subtract(", "711", "802", ")", "divide(", "#0", "802", ")", "EOF"], "answer": -0.11347, "gold": 0.11347, "correct": false}
+{"id": "AES/2016/page_191.pdf-2", "tokens": ["subtract(", "369", "373", ")", "divide(", "#0", "373", ")", "EOF"], "answer": -0.01072, "gold": -0.01072, "correct": true}
+{"id": "BLK/2012/page_145.pdf-1", "tokens": ["divide(", "750", "5700", ")", "EOF"], "answer": 0.13158, "gold": 0.30702, "correct": false}
+{"id": "ETR/2008/page_298.pdf-1", "tokens": ["multiply(", "375", "6.00%", ")", "EOF"], "answer": 22.5, "gold": 22.5, "correct": true}
+{"id": "ANSS/2013/page_55.pdf-2", "tokens": ["divide(", "27775", "144535", ")", "EOF"], "answer": 0.19217, "gold": 0.41602, "correct": false}
+{"id": "ECL/2016/page_52.pdf-2", "tokens": ["divide(", "510", "6652", ")", "EOF"], "answer": 0.07667, "gold": 0.07667, "correct": true}
+{"id": "SNA/2007/page_49.pdf-4", "tokens": ["subtract(", "1.11", "1.08", ")", "divide(", "#0", "1.08", ")", "EOF"], "answer": 0.02778, "gold": 2.02778, "correct": false}
+{"id": "HOLX/2009/page_127.pdf-3", "tokens": ["divide(", "6156900", "6156900", ")", "EOF"], "answer": 1.0, "gold": 0.34024, "correct": false}
+{"id": "JPM/2009/page_175.pdf-1", "tokens": ["subtract(", "318063", "60224", ")", "EOF"], "answer": 257839.0, "gold": 257839.0, "correct": true}
+{"id": "AES/2015/page_117.pdf-2", "tokens": ["subtract(", "1241", "891", ")", "divide(", "#0", "891", ")", "EOF"], "answer": 0.39282, "gold": 0.39282, "correct": true}
+{"id": "AON/2007/page_175.pdf-1", "tokens": ["subtract(", "110", "110", ")", "EOF"], "answer": 0.0, "gold": -71.0, "correct": false}
+{"id": "C/2017/page_328.pdf-4", "tokens": ["subtract(", "153.9", "const_100", ")", "divide(", "#0", "const_100", ")", "EOF"], "answer": 0.539, "gold": 0.22742, "correct": false}
+{"id": "MSI/2006/page_61.pdf-2", "tokens": ["subtract(", "2.3", "2328", ")", "divide(", "#0", "158", ")", "EOF"], "answer": -14.71962, "gold": 85.0, "correct": false}
+{"id": "UNP/2018/page_74.pdf-3", "tokens": ["divide(", "303", "2646", ")", "EOF"], "answer": 0.11451, "gold": 0.17706, "correct": false}
+{"id": "IP/2007/page_31.pdf-2", "tokens": ["multiply(", "1.1", "const_1000", ")", "divide(", "#0", "4925", ")", "EOF"], "answer": 0.22335, "gold": 0.20305, "correct": false}
+{"id": "IPG/2008/page_21.pdf-1", "tokens": ["subtract(", "29704", "4468", ")", "divide(", "#0", "4468", ")", "EOF"], "answer": 5.64816, "gold": 1229.08971, "correct": false}
+{"id": "HOLX/2008/page_142.pdf-1", "tokens": ["divide(", "5800", "31300", ")", "EOF"], "answer": 0.1853, "gold": 0.1853, "correct": true}
+{"id": "JPM/2018/page_110.pdf-5", "tokens": ["divide(", "47927", "203449", ")", "EOF"], "answer": 0.23557, "gold": 0.88966, "correct": false}
+{"id": "PM/2014/page_67.pdf-1", "tokens": ["add(", "500", "750", ")", "add(", "#0", "4.250%", ")", "EOF"], "answer": 1250.0425, "gold": 2000.0, "correct": false}
+{"id": "MRO/2008/page_45.pdf-3", "tokens": ["divide(", "1451", "2500", ")", "EOF"], "answer": 0.5804, "gold": 0.5804, "correct": true}
+{"id": "RE/2015/page_33.pdf-1", "tokens": ["divide(", "264.9", "264.9", ")", "EOF"], "answer": 1.0, "gold": 0.99474, "correct": false}
+{"id": "LMT/2016/page_49.pdf-1", "tokens": ["subtract(", "6608", "6770", ")", "divide(", "#0", "6770", ")", "EOF"], "answer": -0.02393, "gold": -0.02393, "correct": true}
+{"id": "ETR/2011/page_376.pdf-4", "tokens": ["divide(", "540.2", "540.2", ")", "EOF"], "answer": 1.0, "gold": 0.00444, "correct": false}
+{"id": "L/2009/page_84.pdf-4", "tokens": ["subtract(", "121.48", "const_100", ")", "divide(", "#0", "const_100", ")", "EOF"], "answer": 0.2148, "gold": 0.2148, "correct": true}
+{"id": "NWS/2019/page_116.pdf-1", "tokens": ["multiply(", "182", "182", ")", "EOF"], "answer": 33124.0, "gold": 28.0, "correct": false}
+{"id": "ETR/2016/page_150.pdf-1", "tokens": ["add(", "21.7", "22.3", ")", "add(", "#0", "22.3", ")", "EOF"], "answer": 66.3, "gold": 100.9, "correct": false}
+{"id": "AON/2007/page_171.pdf-2", "tokens": ["subtract(", "284", "118", ")", "EOF"], "answer": 166.0, "gold": 166.0, "correct": true}
+{"id": "AON/2007/page_171.pdf-3", "tokens": ["table_average(", "net unrealized investment gains", "none", ")", "EOF"], "answer": 67.0, "gold": 67.0, "correct": true}
+{"id": "STT/2007/page_111.pdf-2", "tokens": ["subtract(", "572.93", "527.37", ")", "divide(", "#0", "527.37", ")", "EOF"], "answer": 0.08639, "gold": 0.08639, "correct": true}
+{"id": "AES/2017/page_175.pdf-1", "tokens": ["divide(", "86", "86", ")", "EOF"], "answer": 1.0, "gold": 0.38372, "correct": false}
+{"id": "PNC/2015/page_93.pdf-1", "tokens": ["divide(", "3321", "8124", ")", "EOF"], "answer": 0.40879, "gold": 0.40879, "correct": true}
+{"id": "UNP/2009/page_42.pdf-2", "tokens": ["subtract(", "2975", "2975", ")", "EOF"], "answer": 0.0, "gold": 2061.0, "correct": false}
+{"id": "GIS/2017/page_31.pdf-1", "tokens": ["divide(", "604.2", "8290.6", ")", "EOF"], "answer": 0.07288, "gold": 0.07288, "correct": true}
+{"id": "MSI/2007/page_70.pdf-1", "tokens": ["add(", "7729", "5038", ")", "add(", "#0", "5038", ")", "add(", "#1", "5038", ")", "divide(", "#2", "const_2", ")", "EOF"], "answer": 11421.5, "gold": 6055.66667, "correct": false}
+{"id": "IP/2007/page_75.pdf-1", "tokens": ["divide(", "1953", "2089", ")", "EOF"], "answer": 0.9349, "gold": 0.9349, "correct": true}
+{"id": "ETR/2008/page_249.pdf-2", "tokens": ["divide(", "828", "14669", ")", "EOF"], "answer": 0.05645, "gold": 0.05645, "correct": true}
+{"id": "INTC/2013/page_33.pdf-3", "tokens": ["subtract(", "1.89", "1.89", ")", "divide(", "#0", "0.51", ")", "EOF"], "answer": 0.0, "gold": -0.11268, "correct": false}
+{"id": "UAA/2016/page_52.pdf-2", "tokens": ["divide(", "13064", "13064", ")", "EOF"], "answer": 1.0, "gold": -0.68042, "correct": false}
+{"id": "ABMD/2009/page_56.pdf-2", "tokens": ["divide(", "4619", "9457", ")", "EOF"], "answer": 0.48842, "gold": 0.48842, "correct": true}
+{"id": "ETR/2017/page_316.pdf-3", "tokens": ["divide(", "92.9", "1520.5", ")", "EOF"], "answer": 0.0611, "gold": 0.0611, "correct": true}
+{"id": "ETR/2017/page_316.pdf-4", "tokens": ["subtract(", "1522.6", "1520.5", ")", "EOF"], "answer": 2.1, "gold": 2.1, "correct": true}
+{"id": "CDW/2015/page_93.pdf-4", "tokens": ["add(", "0.4", "0.4", ")", "EOF"], "answer": 0.8, "gold": 172.2, "correct": false}
+{"id": "BLL/2012/page_31.pdf-3", "tokens": ["greater(", "207.62", "97.13", ")", "EOF"], "answer": null, "gold": 2.13755, "correct": false}
+{"id": "ILMN/2008/page_86.pdf-2", "tokens": ["subtract(", "2.6", "1.4", ")", "divide(", "#0", "2.6", ")", "EOF"], "answer": 0.46154, "gold": 0.85714, "correct": false}
+{"id": "PPG/2011/page_70.pdf-4", "tokens": ["divide(", "55", "177", ")", "EOF"], "answer": 0.31073, "gold": 0.31073, "correct": true}
+{"id": "ABMD/2012/page_79.pdf-1", "tokens": ["add(", "1.6", "2.7", ")", "add(", "#0", "2.2", ")", "EOF"], "answer": 6.5, "gold": 6.5, "correct": true}
+{"id": "IPG/2008/page_72.pdf-4", "tokens": ["divide(", "131.8", "148.8", ")", "EOF"], "answer": 0.88575, "gold": 0.88575, "correct": true}
+{"id": "AMT/2014/page_160.pdf-1", "tokens": ["subtract(", "655.0", "495.2", ")", "divide(", "#0", "495.2", ")", "EOF"], "answer": 0.3227, "gold": 0.3227, "correct": true}
+{"id": "ABMD/2006/page_43.pdf-3", "tokens": ["divide(", "1371", "1571", ")", "EOF"], "answer": 0.87269, "gold": 0.87269, "correct": true}
+{"id": "MS/2017/page_74.pdf-2", "tokens": ["divide(", "43.2", "68.9", ")", "EOF"], "answer": 0.627, "gold": 0.627, "correct": true}
+{"id": "BLL/2007/page_35.pdf-4", "tokens": ["add(", "31", "675000", ")", "EOF"], "answer": 675031.0, "gold": 12.675, "correct": false}
+{"id": "LMT/2010/page_42.pdf-4", "tokens": ["subtract(", "852", "926", ")", "divide(", "#0", "926", ")", "EOF"], "answer": -0.07991, "gold": -0.07991, "correct": true}
+{"id": "HUM/2017/page_133.pdf-2", "tokens": ["divide(", "55", "55", ")", "EOF"], "answer": 1.0, "gold": 137.5, "correct": false}
+{"id": "ILMN/2008/page_86.pdf-1", "tokens": ["subtract(", "2402", "2402", ")", "divide(", "#0", "2402", ")", "EOF"], "answer": 0.0, "gold": 0.11237, "correct": false}
+{"id": "LKQ/2018/page_83.pdf-1", "tokens": ["subtract(", "23262", "23151", ")", "EOF"], "answer": 111.0, "gold": 111.0, "correct": true}
+{"id": "MKTX/2004/page_99.pdf-2", "tokens": ["divide(", "110000000", "110000000", ")", "EOF"], "answer": 1.0, "gold": 0.08333, "correct": false}
+{"id": "ETR/2004/page_239.pdf-2", "tokens": ["subtract(", "426.6", "380.2", ")", "EOF"], "answer": 46.4, "gold": 46.4, "correct": true}
+{"id": "GS/2017/page_132.pdf-1", "tokens": ["table_max(", "derivatives", "none", ")", "EOF"], "answer": 5190.0, "gold": 5190.0, "correct": true}
+{"id": "AMT/2010/page_34.pdf-1", "tokens": ["subtract(", "56.73", "53.14", ")", "divide(", "#0", "53.14", ")", "EOF"], "answer": 0.06756, "gold": 0.06756, "correct": true}
+{"id": "GS/2018/page_69.pdf-2", "tokens": ["subtract(", "2.93", "2.93", ")", "EOF"], "answer": 0.0, "gold": 2.5491, "correct": false}
+{"id": "EW/2016/page_94.pdf-1", "tokens": ["multiply(", "11.75", "11.75", ")", "EOF"], "answer": 138.0625, "gold": 162.15, "correct": false}
+{"id": "UNP/2016/page_52.pdf-4", "tokens": ["subtract(", "3474", "3664", ")", "EOF"], "answer": -190.0, "gold": 190.0, "correct": false}
+{"id": "C/2008/page_44.pdf-2", "tokens": ["subtract(", "438", "291", ")", "divide(", "#0", "291", ")", "EOF"], "answer": 0.50515, "gold": 2.50515, "correct": false}
+{"id": "LMT/2015/page_54.pdf-1", "tokens": ["table_average(", "net sales", "none", ")", "EOF"], "answer": 6885.66667, "gold": 6885.66667, "correct": true}
+{"id": "AON/2018/page_87.pdf-2", "tokens": ["subtract(", "10", "10", ")", "EOF"], "answer": 0.0, "gold": 2.0, "correct": false}
+{"id": "HUM/2017/page_118.pdf-2", "tokens": ["divide(", "64", "54", ")", "EOF"], "answer": 1.18519, "gold": 1.18519, "correct": true}
+{"id": "CB/2010/page_200.pdf-3", "tokens": ["add(", "256868", "1230881", ")", "add(", "#0", "638401", ")", "divide(", "#1", "const_3", ")", "EOF"], "answer": 708716.66667, "gold": 1063076.5, "correct": false}
+{"id": "GS/2012/page_142.pdf-2", "tokens": ["table_max(", "collateral posted", "none", ")", "EOF"], "answer": 29002.0, "gold": 29002.0, "correct": true}
+{"id": "TROW/2010/page_22.pdf-3", "tokens": ["subtract(", "37.1", "38.4", ")", "EOF"], "answer": -1.3, "gold": 1.3, "correct": false}
+{"id": "LMT/2014/page_91.pdf-3", "tokens": ["subtract(", "200", "190", ")", "EOF"], "answer": 10.0, "gold": 10.0, "correct": true}
+{"id": "AMT/2003/page_102.pdf-4", "tokens": ["subtract(", "212.7", "212.7", ")", "divide(", "#0", "221.9", ")", "EOF"], "answer": 0.0, "gold": 0.02257, "correct": false}
+{"id": "BLL/2012/page_31.pdf-4", "tokens": ["greater(", "207.62", "207.62", ")", "EOF"], "answer": null, "gold": 110.49, "correct": false}
+{"id": "ETR/2016/page_150.pdf-4", "tokens": ["add(", "10.6", "11", ")", "add(", "#0", "11.2", ")", "EOF"], "answer": 32.8, "gold": 21.6, "correct": false}
+{"id": "DRE/2002/page_15.pdf-3", "tokens": ["divide(", "5080", "45708", ")", "EOF"], "answer": 0.11114, "gold": 0.10058, "correct": false}
+{"id": "AMT/2005/page_85.pdf-2", "tokens": ["divide(", "162153", "3613429", ")", "EOF"], "answer": 0.04488, "gold": 0.04488, "correct": true}
+{"id": "RSG/2017/page_142.pdf-1", "tokens": ["subtract(", "113941", "130085", ")", "divide(", "#0", "130085", ")", "EOF"], "answer": -0.1241, "gold": -0.1241, "correct": true}
+{"id": "IPG/2009/page_85.pdf-2", "tokens": ["subtract(", "25.0", "26.7", ")", "divide(", "#0", "26.7", ")", "EOF"], "answer": -0.06367, "gold": 0.07491, "correct": false}
+{"id": "ADBE/2018/page_86.pdf-2", "tokens": ["divide(", "80.9", "80.9", ")", "EOF"], "answer": 1.0, "gold": 0.0, "correct": false}
+{"id": "C/2008/page_102.pdf-1", "tokens": ["divide(", "71.0", "121.6", ")", "EOF"], "answer": 0.58388, "gold": 0.94444, "correct": false}
+{"id": "ZBH/2003/page_58.pdf-2", "tokens": ["subtract(", "384.3", "206.7", ")", "EOF"], "answer": 177.6, "gold": 177.6, "correct": true}
+{"id": "GPN/2013/page_87.pdf-1", "tokens": ["multiply(", "561", "44", ")", "EOF"], "answer": 24684.0, "gold": 24684.0, "correct": true}
+{"id": "DXC/2018/page_56.pdf-2", "tokens": ["divide(", "22885", "22885", ")", "EOF"], "answer": 1.0, "gold": 0.08783, "correct": false}
+{"id": "CB/2008/page_229.pdf-2", "tokens": ["add(", "90", "77", ")", "add(", "#0", "64", ")", "divide(", "#1", "const_3", ")", "EOF"], "answer": 77.0, "gold": 77.0, "correct": true}
+{"id": "AMT/2014/page_149.pdf-1", "tokens": ["subtract(", "11.2", "11.2", ")", "EOF"], "answer": 0.0, "gold": -4.7, "correct": false}
+{"id": "LMT/2017/page_80.pdf-2", "tokens": ["subtract(", "290.6", "303.1", ")", "EOF"], "answer": -12.5, "gold": -12.5, "correct": true}
+{"id": "JPM/2018/page_90.pdf-1", "tokens": ["divide(", "3087", "3087", ")", "EOF"], "answer": 1.0, "gold": 0.05543, "correct": false}
+{"id": "BKNG/2016/page_33.pdf-2", "tokens": ["subtract(", "272.59", "243.79", ")", "divide(", "#0", "243.79", ")", "EOF"], "answer": 0.11813, "gold": 0.11813, "correct": true}
+{"id": "GS/2018/page_78.pdf-4", "tokens": ["add(", "23", "20", ")", "divide(", "23", "#0", ")", "EOF"], "answer": 0.53488, "gold": 0.86957, "correct": false}
+{"id": "IP/2006/page_30.pdf-1", "tokens": ["divide(", "496", "6930", ")", "EOF"], "answer": 0.07157, "gold": 0.07157, "correct": true}
+{"id": "GS/2016/page_77.pdf-4", "tokens": ["divide(", "3781", "5436", ")", "EOF"], "answer": 0.69555, "gold": 0.69555, "correct": true}
+{"id": "UNP/2010/page_21.pdf-4", "tokens": ["subtract(", "563220", "1205260", ")", "EOF"], "answer": -642040.0, "gold": 3462694.66, "correct": false}
+{"id": "RCL/2016/page_6.pdf-2", "tokens": ["subtract(", "173000", "503000", ")", "divide(", "#0", "503000", ")", "EOF"], "answer": -0.65606, "gold": 0.34394, "correct": false}
+{"id": "CME/2010/page_69.pdf-1", "tokens": ["divide(", "2.9", "2.9", ")", "EOF"], "answer": 1.0, "gold": 0.00322, "correct": false}
+{"id": "AAP/2011/page_28.pdf-1", "tokens": ["subtract(", "97.26", "const_100", ")", "divide(", "#0", "const_100", ")", "EOF"], "answer": -0.0274, "gold": -0.0274, "correct": true}
+{"id": "RE/2017/page_159.pdf-1", "tokens": ["divide(", "4000000", "2553473", ")", "EOF"], "answer": 1.56649, "gold": 1446527.0, "correct": false}

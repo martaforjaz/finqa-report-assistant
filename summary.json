@@ -1,0 +1,48 @@
+{
+  "full": {
+    "n": 120,
+    "counts": {
+      "invalid": 66,
+      "other_and_calculation": 44,
+      "operand_only": 2,
+      "operand_and_calculation": 2,
+      "other": 5,
+      "calculation_only": 1
+    },
+    "p95_ms": 4337.442
+  },
+  "retrieved": {
+    "n": 120,
+    "counts": {
+      "other_and_calculation": 51,
+      "other": 11,
+      "invalid": 49,
+      "operand_and_calculation": 4,
+      "calculation_only": 1,
+      "operand_only": 3,
+      "correct": 1
+    },
+    "p95_ms": 1772.485
+  },
+  "python": {
+    "n": 120,
+    "counts": {
+      "other": 62,
+      "invalid": 49,
+      "operand_only": 7,
+      "correct": 2
+    },
+    "p95_ms": 1793.354
+  },
+  "full_to_retrieved": {
+    "gained": 1,
+    "lost": 0,
+    "delta_p95_ms": -2564.957
+  },
+  "retrieved_to_python": {
+    "gained": 1,
+    "lost": 0,
+    "delta_p95_ms": 20.869
+  },
+  "all_gold_rows_in_top6": 81
+}
