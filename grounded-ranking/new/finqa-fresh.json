@@ -1,0 +1,43 @@
+{
+  "test": [
+    "AAL/2013/page_15.pdf-1",
+    "AAL/2013/page_15.pdf-4",
+    "AAL/2013/page_18.pdf-2",
+    "ABMD/2004/page_26.pdf-3",
+    "ABMD/2004/page_26.pdf-4",
+    "ABMD/2005/page_29.pdf-3",
+    "ABMD/2007/page_52.pdf-1",
+    "ABMD/2007/page_78.pdf-2",
+    "ADBE/2008/page_74.pdf-1",
+    "ADBE/2008/page_89.pdf-1",
+    "AES/2015/page_117.pdf-1",
+    "AES/2015/page_117.pdf-4",
+    "ANSS/2013/page_55.pdf-1",
+    "BKNG/2016/page_33.pdf-1",
+    "CDNS/2015/page_30.pdf-2",
+    "DRE/2005/page_30.pdf-1",
+    "K/2006/page_52.pdf-2",
+    "MRO/2017/page_111.pdf-2",
+    "MRO/2017/page_96.pdf-2",
+    "MRO/2017/page_96.pdf-3",
+    "MRO/2017/page_96.pdf-4",
+    "MSI/2012/page_87.pdf-1",
+    "MSI/2012/page_87.pdf-3",
+    "NKE/2016/page_37.pdf-2",
+    "SLB/2012/page_44.pdf-1",
+    "STZ/2006/page_68.pdf-2",
+    "SWKS/2006/page_81.pdf-2",
+    "TROW/2010/page_22.pdf-2",
+    "UPS/2006/page_32.pdf-3",
+    "VRTX/2003/page_71.pdf-3"
+  ],
+  "history_commit": "42b5713f916db47dfcb429ac217704abd66d900e",
+  "questions": 30,
+  "reports": 20,
+  "source_partitions": {
+    "dev": 16,
+    "test": 14
+  },
+  "questions_on_previously_evaluated_pages": 30,
+  "reports_with_a_previous_evaluation": 20
+}
