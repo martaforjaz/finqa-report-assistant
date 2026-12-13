@@ -1,0 +1,354 @@
+{
+  "split_sha256": "34fe065c625f177e7e382b107d498a74713e916d9ee1dc326f36f615da9afa71",
+  "seed": 12949,
+  "train_groups": 5117,
+  "groups_with_generated_positive": 3923,
+  "bert_layers": 4,
+  "max_tokens": 128,
+  "epochs": 4,
+  "selected_epoch": 1,
+  "selected_numeric_prior_weight": 1.5,
+  "selected_greedy_bonus": 0.0,
+  "validation_formula": 61,
+  "validation_numeric": 64,
+  "validation_incumbent_formula": 59,
+  "validation_incumbent_numeric": 61,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 1.1895806789398193,
+      "validation": [
+        {
+          "mix": null,
+          "greedy": 0.0,
+          "formula": 59,
+          "numeric": 61
+        },
+        {
+          "mix": 0.0,
+          "greedy": 0.0,
+          "formula": 36,
+          "numeric": 38
+        },
+        {
+          "mix": 0.0,
+          "greedy": 1.0,
+          "formula": 56,
+          "numeric": 57
+        },
+        {
+          "mix": 0.0,
+          "greedy": 3.0,
+          "formula": 60,
+          "numeric": 62
+        },
+        {
+          "mix": 0.5,
+          "greedy": 0.0,
+          "formula": 59,
+          "numeric": 60
+        },
+        {
+          "mix": 0.5,
+          "greedy": 1.0,
+          "formula": 59,
+          "numeric": 61
+        },
+        {
+          "mix": 0.5,
+          "greedy": 3.0,
+          "formula": 60,
+          "numeric": 62
+        },
+        {
+          "mix": 1.5,
+          "greedy": 0.0,
+          "formula": 61,
+          "numeric": 64
+        },
+        {
+          "mix": 1.5,
+          "greedy": 1.0,
+          "formula": 60,
+          "numeric": 62
+        },
+        {
+          "mix": 1.5,
+          "greedy": 3.0,
+          "formula": 59,
+          "numeric": 61
+        },
+        {
+          "mix": 3.0,
+          "greedy": 0.0,
+          "formula": 60,
+          "numeric": 63
+        },
+        {
+          "mix": 3.0,
+          "greedy": 1.0,
+          "formula": 60,
+          "numeric": 62
+        },
+        {
+          "mix": 3.0,
+          "greedy": 3.0,
+          "formula": 60,
+          "numeric": 62
+        }
+      ]
+    },
+    {
+      "epoch": 2,
+      "loss": 0.925078809261322,
+      "validation": [
+        {
+          "mix": null,
+          "greedy": 0.0,
+          "formula": 59,
+          "numeric": 61
+        },
+        {
+          "mix": 0.0,
+          "greedy": 0.0,
+          "formula": 43,
+          "numeric": 46
+        },
+        {
+          "mix": 0.0,
+          "greedy": 1.0,
+          "formula": 59,
+          "numeric": 61
+        },
+        {
+          "mix": 0.0,
+          "greedy": 3.0,
+          "formula": 59,
+          "numeric": 60
+        },
+        {
+          "mix": 0.5,
+          "greedy": 0.0,
+          "formula": 61,
+          "numeric": 62
+        },
+        {
+          "mix": 0.5,
+          "greedy": 1.0,
+          "formula": 60,
+          "numeric": 61
+        },
+        {
+          "mix": 0.5,
+          "greedy": 3.0,
+          "formula": 60,
+          "numeric": 62
+        },
+        {
+          "mix": 1.5,
+          "greedy": 0.0,
+          "formula": 59,
+          "numeric": 61
+        },
+        {
+          "mix": 1.5,
+          "greedy": 1.0,
+          "formula": 60,
+          "numeric": 62
+        },
+        {
+          "mix": 1.5,
+          "greedy": 3.0,
+          "formula": 59,
+          "numeric": 61
+        },
+        {
+          "mix": 3.0,
+          "greedy": 0.0,
+          "formula": 60,
+          "numeric": 63
+        },
+        {
+          "mix": 3.0,
+          "greedy": 1.0,
+          "formula": 60,
+          "numeric": 62
+        },
+        {
+          "mix": 3.0,
+          "greedy": 3.0,
+          "formula": 60,
+          "numeric": 62
+        }
+      ]
+    },
+    {
+      "epoch": 3,
+      "loss": 0.7885137796401978,
+      "validation": [
+        {
+          "mix": null,
+          "greedy": 0.0,
+          "formula": 59,
+          "numeric": 61
+        },
+        {
+          "mix": 0.0,
+          "greedy": 0.0,
+          "formula": 43,
+          "numeric": 46
+        },
+        {
+          "mix": 0.0,
+          "greedy": 1.0,
+          "formula": 57,
+          "numeric": 59
+        },
+        {
+          "mix": 0.0,
+          "greedy": 3.0,
+          "formula": 60,
+          "numeric": 61
+        },
+        {
+          "mix": 0.5,
+          "greedy": 0.0,
+          "formula": 59,
+          "numeric": 61
+        },
+        {
+          "mix": 0.5,
+          "greedy": 1.0,
+          "formula": 61,
+          "numeric": 62
+        },
+        {
+          "mix": 0.5,
+          "greedy": 3.0,
+          "formula": 60,
+          "numeric": 61
+        },
+        {
+          "mix": 1.5,
+          "greedy": 0.0,
+          "formula": 60,
+          "numeric": 61
+        },
+        {
+          "mix": 1.5,
+          "greedy": 1.0,
+          "formula": 59,
+          "numeric": 61
+        },
+        {
+          "mix": 1.5,
+          "greedy": 3.0,
+          "formula": 58,
+          "numeric": 60
+        },
+        {
+          "mix": 3.0,
+          "greedy": 0.0,
+          "formula": 58,
+          "numeric": 60
+        },
+        {
+          "mix": 3.0,
+          "greedy": 1.0,
+          "formula": 59,
+          "numeric": 61
+        },
+        {
+          "mix": 3.0,
+          "greedy": 3.0,
+          "formula": 59,
+          "numeric": 61
+        }
+      ]
+    },
+    {
+      "epoch": 4,
+      "loss": 0.6929899454116821,
+      "validation": [
+        {
+          "mix": null,
+          "greedy": 0.0,
+          "formula": 59,
+          "numeric": 61
+        },
+        {
+          "mix": 0.0,
+          "greedy": 0.0,
+          "formula": 46,
+          "numeric": 50
+        },
+        {
+          "mix": 0.0,
+          "greedy": 1.0,
+          "formula": 54,
+          "numeric": 57
+        },
+        {
+          "mix": 0.0,
+          "greedy": 3.0,
+          "formula": 60,
+          "numeric": 62
+        },
+        {
+          "mix": 0.5,
+          "greedy": 0.0,
+          "formula": 57,
+          "numeric": 59
+        },
+        {
+          "mix": 0.5,
+          "greedy": 1.0,
+          "formula": 60,
+          "numeric": 62
+        },
+        {
+          "mix": 0.5,
+          "greedy": 3.0,
+          "formula": 59,
+          "numeric": 60
+        },
+        {
+          "mix": 1.5,
+          "greedy": 0.0,
+          "formula": 59,
+          "numeric": 60
+        },
+        {
+          "mix": 1.5,
+          "greedy": 1.0,
+          "formula": 58,
+          "numeric": 60
+        },
+        {
+          "mix": 1.5,
+          "greedy": 3.0,
+          "formula": 59,
+          "numeric": 61
+        },
+        {
+          "mix": 3.0,
+          "greedy": 0.0,
+          "formula": 59,
+          "numeric": 61
+        },
+        {
+          "mix": 3.0,
+          "greedy": 1.0,
+          "formula": 59,
+          "numeric": 61
+        },
+        {
+          "mix": 3.0,
+          "greedy": 3.0,
+          "formula": 59,
+          "numeric": 61
+        }
+      ]
+    }
+  ]
+}
