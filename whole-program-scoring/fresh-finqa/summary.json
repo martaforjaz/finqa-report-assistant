@@ -1,0 +1,123 @@
+{
+  "variants": {
+    "base": {
+      "questions": 30,
+      "execution_correct": 10,
+      "execution_and_formula_correct": 8,
+      "correct_value_only": 2,
+      "p95_ms": 40.04266498377546,
+      "errors": {
+        "order": 4,
+        "operands": 7,
+        "correct": 10,
+        "mixed": 2,
+        "operation": 4,
+        "unresolved": 3
+      },
+      "clusters": 20,
+      "cluster_unit": "issuer/year",
+      "missing_eof": 3
+    },
+    "numeric": {
+      "questions": 30,
+      "execution_correct": 11,
+      "execution_and_formula_correct": 9,
+      "correct_value_only": 2,
+      "p95_ms": 42.81141503015533,
+      "errors": {
+        "order": 4,
+        "operands": 6,
+        "correct": 11,
+        "mixed": 2,
+        "operation": 4,
+        "unresolved": 3
+      },
+      "clusters": 20,
+      "cluster_unit": "issuer/year",
+      "missing_eof": 3
+    },
+    "decoder": {
+      "questions": 30,
+      "execution_correct": 11,
+      "execution_and_formula_correct": 9,
+      "correct_value_only": 2,
+      "p95_ms": 59.87001998582854,
+      "errors": {
+        "order": 4,
+        "operands": 6,
+        "correct": 11,
+        "mixed": 5,
+        "operation": 4
+      },
+      "clusters": 20,
+      "cluster_unit": "issuer/year",
+      "missing_eof": 0
+    }
+  },
+  "paired": {
+    "base_to_numeric": {
+      "execution_correct": {
+        "gained": 1,
+        "lost": 0,
+        "gained_ids": [
+          "ADBE/2008/page_74.pdf-1"
+        ],
+        "lost_ids": []
+      },
+      "execution_and_formula_correct": {
+        "gained": 1,
+        "lost": 0,
+        "gained_ids": [
+          "ADBE/2008/page_74.pdf-1"
+        ],
+        "lost_ids": []
+      }
+    },
+    "base_to_decoder": {
+      "execution_correct": {
+        "gained": 1,
+        "lost": 0,
+        "gained_ids": [
+          "ADBE/2008/page_74.pdf-1"
+        ],
+        "lost_ids": []
+      },
+      "execution_and_formula_correct": {
+        "gained": 1,
+        "lost": 0,
+        "gained_ids": [
+          "ADBE/2008/page_74.pdf-1"
+        ],
+        "lost_ids": []
+      }
+    },
+    "numeric_to_decoder": {
+      "execution_correct": {
+        "gained": 0,
+        "lost": 0,
+        "gained_ids": [],
+        "lost_ids": []
+      },
+      "execution_and_formula_correct": {
+        "gained": 0,
+        "lost": 0,
+        "gained_ids": [],
+        "lost_ids": []
+      }
+    }
+  },
+  "repetitions_per_question": 3,
+  "timing_seed": 118751,
+  "split_sha256": "34fe065c625f177e7e382b107d498a74713e916d9ee1dc326f36f615da9afa71",
+  "evaluation_ids_sha256": "f64e2697c15ff6be3bd50e84a5d600603859205a96477a1e409a8e5fb42c7281",
+  "external_data_sha256": null,
+  "coverage": {
+    "with_numeric_candidate": 18,
+    "with_equivalent_candidate": 16,
+    "missed_despite_equivalent_candidate": 7,
+    "no_equivalent_candidate": 14,
+    "tied_highest_score": 0,
+    "equivalent_available_in_tie_but_missed": 0
+  },
+  "coverage_arm": "decoder"
+}

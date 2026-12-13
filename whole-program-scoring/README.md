@@ -1,5 +1,17 @@
 # Scoring whole programs with the FinQANet decoder
 
+Scoring the whole sequence recovered two reference-equivalent formulas in one UPS report on the earlier FinQA test. The extra computation gained zero formulas over the existing numeric verifier on the 30 additional FinQA questions and the 109 external TAT-QA tables.
+
+| Evaluation | Existing numeric verifier, correct value / value and formula | Whole-program score, correct value / value and formula | p95, existing / whole-program |
+|---|---:|---:|---:|
+| FinQA, earlier 120 questions | 57 / 54 | 58 / 56 | 43.1 / 64.0 ms |
+| FinQA, 30 additional questions on 20 reports | 11 / 9 | 11 / 9 | 42.8 / 59.9 ms |
+| TAT-QA development, 109 new tables | 53 / 50 | 53 / 50 | 29.85 / 57.69 ms |
+
+All four models got the same 50 formulas correct on the 109 external tables. End-to-end p95 was 28.06 ms for the supervised generator, 29.85 ms with the numeric verifier, 35.22 ms with the four-layer BERT ranker and 57.69 ms with whole-program scoring. On these tables 77 questions had an equivalent candidate. The model missed 27 of those. In 32 questions no candidate matched the reference formula. This last group contained 21 of the 37 multi-step questions. [Four-way comparison](external-tatqa/summary.json) · [Candidate coverage](external-tatqa/candidate-diagnostics.json)
+
+On the earlier FinQA set, one newly correct formula calculated a five-year UPS return of −24.05%. The existing verifier had reached that value by subtracting an extra term that happened to be zero. The whole-program scorer chose the annotated two-step calculation. On a second question from the same page, it recovered both the right formula and the right value. The 30 additional questions showed zero gains and zero losses against the existing verifier. [Earlier sample](previous-holdout/summary.json) · [Additional FinQA questions](fresh-finqa/summary.json)
+
 The numeric verifier uses the generator's preferences for the first two operands. A candidate can be plausible at the first operation and go wrong in a later step. We test whether the frozen FinQANet decoder can distinguish these cases by assigning probabilities to *every* choice in each candidate, conditioned on its preceding choices. The question, supplied evidence, generator, candidate list and numeric verifier are shared. This uses the autoregressive decoder introduced with FinQA. [FinQA paper](https://aclanthology.org/2021.emnlp-main.300/)
 
 ## Evaluation design

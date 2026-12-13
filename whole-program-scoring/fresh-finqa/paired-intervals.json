@@ -1,0 +1,70 @@
+{
+  "seed": 73189,
+  "repetitions": 50000,
+  "questions": 30,
+  "unit": "issuer/year",
+  "estimand": "paired question-weighted accuracy difference in percentage points",
+  "comparisons": {
+    "numeric_minus_base": {
+      "execution_correct": {
+        "change_pp": 3.333,
+        "ci95_pp": [
+          0.0,
+          10.714
+        ],
+        "reports_positive": 1,
+        "reports_negative": 0
+      },
+      "execution_and_formula_correct": {
+        "change_pp": 3.333,
+        "ci95_pp": [
+          0.0,
+          10.714
+        ],
+        "reports_positive": 1,
+        "reports_negative": 0
+      }
+    },
+    "decoder_minus_base": {
+      "execution_correct": {
+        "change_pp": 3.333,
+        "ci95_pp": [
+          0.0,
+          10.714
+        ],
+        "reports_positive": 1,
+        "reports_negative": 0
+      },
+      "execution_and_formula_correct": {
+        "change_pp": 3.333,
+        "ci95_pp": [
+          0.0,
+          10.714
+        ],
+        "reports_positive": 1,
+        "reports_negative": 0
+      }
+    },
+    "decoder_minus_numeric": {
+      "execution_correct": {
+        "change_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "reports_positive": 0,
+        "reports_negative": 0
+      },
+      "execution_and_formula_correct": {
+        "change_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "reports_positive": 0,
+        "reports_negative": 0
+      }
+    }
+  },
+  "clusters": 20
+}
