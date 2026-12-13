@@ -1,0 +1,137 @@
+{
+  "split_sha256": "34fe065c625f177e7e382b107d498a74713e916d9ee1dc326f36f615da9afa71",
+  "validation_questions": 120,
+  "selected": [
+    0.0,
+    0.5
+  ],
+  "best_active": [
+    0.0,
+    0.5
+  ],
+  "validation_selected": [
+    60,
+    62
+  ],
+  "validation_active": [
+    60,
+    62
+  ],
+  "validation_incumbent": [
+    59,
+    61
+  ],
+  "metric_order": [
+    "execution_and_equivalent",
+    "execution"
+  ],
+  "greedy_prefix_audit": [
+    {
+      "id": "HUM/2009/page_105.pdf-1",
+      "steps": 9,
+      "max_absolute_logit_difference": 0.0
+    },
+    {
+      "id": "MS/2015/page_200.pdf-1",
+      "steps": 5,
+      "max_absolute_logit_difference": 0.0
+    },
+    {
+      "id": "NKE/2014/page_36.pdf-2",
+      "steps": 5,
+      "max_absolute_logit_difference": 0.0
+    },
+    {
+      "id": "HOLX/2010/page_124.pdf-1",
+      "steps": 5,
+      "max_absolute_logit_difference": 0.0
+    },
+    {
+      "id": "DISH/2013/page_138.pdf-1",
+      "steps": 5,
+      "max_absolute_logit_difference": 0.0
+    }
+  ],
+  "validation_candidates": 4824,
+  "supported_complete_programs": 4713,
+  "grid": [
+    {
+      "length_power": null,
+      "decoder_weight": 0.0,
+      "joint": 59,
+      "numeric": 61
+    },
+    {
+      "length_power": 0.0,
+      "decoder_weight": 0.5,
+      "joint": 60,
+      "numeric": 62
+    },
+    {
+      "length_power": 0.0,
+      "decoder_weight": 2.0,
+      "joint": 60,
+      "numeric": 62
+    },
+    {
+      "length_power": 0.0,
+      "decoder_weight": 8.0,
+      "joint": 60,
+      "numeric": 62
+    },
+    {
+      "length_power": 0.0,
+      "decoder_weight": null,
+      "joint": 52,
+      "numeric": 54
+    },
+    {
+      "length_power": 0.5,
+      "decoder_weight": 0.5,
+      "joint": 60,
+      "numeric": 62
+    },
+    {
+      "length_power": 0.5,
+      "decoder_weight": 2.0,
+      "joint": 60,
+      "numeric": 62
+    },
+    {
+      "length_power": 0.5,
+      "decoder_weight": 8.0,
+      "joint": 60,
+      "numeric": 62
+    },
+    {
+      "length_power": 0.5,
+      "decoder_weight": null,
+      "joint": 52,
+      "numeric": 55
+    },
+    {
+      "length_power": 1.0,
+      "decoder_weight": 0.5,
+      "joint": 60,
+      "numeric": 62
+    },
+    {
+      "length_power": 1.0,
+      "decoder_weight": 2.0,
+      "joint": 60,
+      "numeric": 62
+    },
+    {
+      "length_power": 1.0,
+      "decoder_weight": 8.0,
+      "joint": 60,
+      "numeric": 62
+    },
+    {
+      "length_power": 1.0,
+      "decoder_weight": null,
+      "joint": 51,
+      "numeric": 54
+    }
+  ]
+}

@@ -47,7 +47,7 @@ def init_model():
     model.load_state_dict(net.torch.load(net.CKPT,weights_only=True))
     return model.eval().requires_grad_(False)
 
-def infer_batch(model, items):
+def infer_batch(model, items, *, return_entries=False):
     entries=[net.feature(x) for x in items]
     ids,scores=rollout(model,entries,return_scores=True)
     out=[]
@@ -63,7 +63,7 @@ def infer_batch(model, items):
                 if s > -1e7 and isinstance(atom(n),(int,float)):
                     options[pos][n]=max(options[pos].get(n,-1e8),s)
         out.append((tokens,answer,options))
-    return out
+    return (out, entries) if return_entries else out
 
 def cache_train():
     model=init_model(); source=sources()

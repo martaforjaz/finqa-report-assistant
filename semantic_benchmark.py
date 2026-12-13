@@ -1,5 +1,6 @@
 """Time frozen policies on the locked test questions, then audit both execution and formula."""
 from collections import Counter
+from itertools import combinations
 import hashlib
 import json
 import random
@@ -40,10 +41,10 @@ def check_split(split):
     assert len(set(split["test"])) == len(split["test"])
 
 
-def time_predictions(source, split, predict, synchronize):
+def time_predictions(source, split, predict, synchronize, arms=ARMS):
     blinded = {key: blind(source[key]) for key in split["test"]}
     for key in split["validation"][:8]:
-        for arm in ARMS:
+        for arm in arms:
             predict(blind(source[key]), arm)
     synchronize()
     records = {}
@@ -52,9 +53,9 @@ def time_predictions(source, split, predict, synchronize):
         ids = list(split["test"])
         rng.shuffle(ids)
         for key in ids:
-            arms = list(ARMS)
-            rng.shuffle(arms)
-            for arm in arms:
+            order = list(arms)
+            rng.shuffle(order)
+            for arm in order:
                 synchronize()
                 start = time.perf_counter()
                 tokens, answer, candidates = predict(blinded[key], arm)
@@ -98,9 +99,9 @@ def paired(records, ids, before, after):
     return both
 
 
-def summarize(records, ids, selected_arm):
+def summarize(records, ids, selected_arm, arms=ARMS):
     stats = {}
-    for name in ARMS:
+    for name in arms:
         rows = [records[key, name] for key in ids]
         stats[name] = dict(
             questions=len(rows), reports=len({report(r["id"]) for r in rows}),
@@ -110,9 +111,7 @@ def summarize(records, ids, selected_arm):
             p95_ms=percentile95([median(r["trials_ms"]) for r in rows]),
             errors=dict(Counter(r["error"] for r in rows)),
         )
-    comparisons = {f"{a}_to_{b}": paired(records, ids, a, b) for a,b in [
-        ("base","numeric"),("base","semantic"),("numeric","semantic")
-    ]}
+    comparisons = {f"{a}_to_{b}": paired(records, ids, a, b) for a,b in combinations(arms, 2)}
     return dict(variants=stats, paired=comparisons, validation_selected_arm=selected_arm,
                 repetitions_per_question=REPEATS, timing_seed=SEED,
                 split_sha256=hashlib.sha256((OUT/"split.json").read_bytes()).hexdigest())
