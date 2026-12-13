@@ -2,6 +2,30 @@
 
 Given a financial question and its annotated evidence, FinQANet generates a program that calculates the answer. This project tests whether changing how the decoder selects numbers improves numeric accuracy.
 
+## Strongest replicated result
+
+A decoder correction for repeated operands and percentage-change denominators improved execution accuracy on two paired evaluations. The input to both variants was the question and its annotated evidence rows.
+
+| Evaluation | Original FinQANet | With operand correction | Answers gained / lost |
+|---|---:|---:|---:|
+| Earlier 120-question sample | 49/120 | 60/120 | 11 / 0 |
+| Separate 120-question sample, one question per held-out issuer/year | 42/120 | 52/120 | 10 / 0 |
+
+For the second row, the generator was retrained with validation and test reports excluded. Both decoders used the same supervised checkpoint. On that split, an auxiliary loss for predicting the set of operands scored 43/120 alone and 48/120 with the correction. The two rows use different models and samples. [Split](argument-set-split.json) · [Training](argument_set_experiment.py) · [Original outputs](argument-set-0-0-results.jsonl) · [Corrected outputs](argument-set-0-1-results.jsonl)
+
+A later operand-only GRPO experiment corrected six answers and lost five. Its held-out score moved from 45 to 46 out of 120 and its validation accuracy fell. The supervised model is the reference for subsequent comparisons. [Training, audit and timings](operand-grpo/README.md)
+
+## Selecting programs by their executed values
+
+Inspired by Shi and colleagues, we tested whether multiple generated programs agreed on the same financial answer. We took the corrected greedy program and 16 operand-sampled programs from the frozen supervised model, executed them on the supplied evidence, and chose the most frequent valid numeric answer, breaking ties in candidate order. This is a single-input adaptation of execution-based selection. The original MBR-EXEC method also compares programs on multiple inputs. [Shi et al., EMNLP 2022](https://aclanthology.org/2022.emnlp-main.231/)
+
+| Evaluation | Greedy | Execution vote | At least one correct candidate among 17 |
+|---|---:|---:|---:|
+| Previously evaluated 120 questions on held-out reports | 45 | 45 | 59 |
+| 120 further questions on 115 of those held-out reports | 50 | 50 | 65 |
+
+On the further questions, voting gained four answers and lost four. The 65 counts questions where a candidate reached the reference answer, even if the selector chose a different one. It measures the opportunity for better selection. The second set was fixed before either new selection method was scored and excludes previously evaluated question IDs. It shares report families with the first set. Both tests use annotated evidence and the same report-disjoint supervised checkpoint. [Code](execution_voting.py) · [Further question IDs](operand-grpo/confirmation-ids.json) · [Paired outputs and timings](operand-grpo/execution-voting.jsonl)
+
 ## FinQANet results
 
 We trained the official BERT-base generator on 6,025 examples. The fourth epoch had the highest execution accuracy on a separate 120-question validation set. Both variants below use that same checkpoint. In a prior error analysis, 16 of 30 operand errors used the same number twice in the first operation. The revised decoder compares alternative numbers for each position when a value is repeated and checks the denominator in percentage-change programs.

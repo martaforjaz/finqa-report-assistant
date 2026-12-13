@@ -1,0 +1,121 @@
+{
+  "base": {
+    "n": 120,
+    "counts": {
+      "correct": 45,
+      "operands": 23,
+      "order": 5,
+      "scale": 0,
+      "operation": 12,
+      "mixed": 21,
+      "invalid": 5,
+      "unresolved": 9
+    },
+    "p95_ms": 44.27494497504085
+  },
+  "grpo": {
+    "n": 120,
+    "counts": {
+      "correct": 46,
+      "operands": 22,
+      "order": 6,
+      "scale": 0,
+      "operation": 12,
+      "mixed": 19,
+      "invalid": 3,
+      "unresolved": 12
+    },
+    "p95_ms": 48.18078497191891
+  },
+  "paired": {
+    "both_correct": 40,
+    "both_wrong": 69,
+    "gained": 6,
+    "lost": 5
+  },
+  "changed_programs": 51,
+  "delta_p95_ms": 3.9058399968780577,
+  "examples": {
+    "lost": [
+      {
+        "id": "ADBE/2003/page_90.pdf-2",
+        "question": "what portion of the non-cancelable operating leases net of sublease income is due within the next 12 months?",
+        "gold": 0.28129,
+        "base": 0.28129,
+        "grpo": 1.0
+      },
+      {
+        "id": "HUM/2018/page_46.pdf-4",
+        "question": "what was the ratio of the stock total return performance for hum to s&p 500 at 12/31/2016",
+        "gold": 1.56589,
+        "base": 1.56589,
+        "grpo": 0.63861
+      },
+      {
+        "id": "IP/2015/page_46.pdf-3",
+        "question": "what was the consumer packaging profit margin in 2013",
+        "gold": 0.04687,
+        "base": 0.04687,
+        "grpo": 1.0
+      },
+      {
+        "id": "RCL/2008/page_19.pdf-1",
+        "question": "in 2005 what was the percent of the weighted-average supply of berths marketed globally in marketed in north america",
+        "gold": 0.78113,
+        "base": 0.78113,
+        "grpo": 1.0
+      },
+      {
+        "id": "SNPS/2017/page_99.pdf-2",
+        "question": "what is the differnece between the federal and the state net operating loss carryforward?",
+        "gold": 24064.0,
+        "base": 24064.0,
+        "grpo": -24064.0
+      }
+    ],
+    "gained": [
+      {
+        "id": "CE/2005/page_56.pdf-2",
+        "question": "what is the maximum variance during the quarter ended in september 31 , 2005?",
+        "gold": 4.18,
+        "base": -4.18,
+        "grpo": 4.18
+      },
+      {
+        "id": "CNC/2006/page_37.pdf-2",
+        "question": "without the ar write-offs in 2006 , what would the ending a/r allowance have been in millions?",
+        "gold": 855.0,
+        "base": 545.0,
+        "grpo": 855.0
+      },
+      {
+        "id": "JPM/2016/page_141.pdf-1",
+        "question": "in 2016 what was the ratio of the aaa/aaa to aa-/aa3 to the a+/a1 to a-/a3",
+        "gold": 1.34615,
+        "base": 1.0806,
+        "grpo": 1.34615
+      },
+      {
+        "id": "MSI/2018/page_32.pdf-2",
+        "question": "what was the percentage of the net sales from services and software in 2017",
+        "gold": 1.0,
+        "base": 0.29263,
+        "grpo": 1.0
+      },
+      {
+        "id": "ORLY/2017/page_30.pdf-1",
+        "question": "what is the roi of an investment in s&p500 from 2014 to 2016?",
+        "gold": 0.09028,
+        "base": 0.57,
+        "grpo": 0.09028
+      },
+      {
+        "id": "RCL/2013/page_17.pdf-3",
+        "question": "by what percentage did the global cruise guests increase from 2011 to 2012 and from 2012 to 2013?",
+        "gold": 0.01914,
+        "base": 0.0198,
+        "grpo": 0.01914
+      }
+    ]
+  }
+}
