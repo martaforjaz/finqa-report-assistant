@@ -1,0 +1,666 @@
+{
+  "seed": 219714,
+  "cap_per_family": 32,
+  "definitions": {
+    "total": "Sum of at least three amounts.",
+    "net_amount": "Two or more additions/subtractions, including at least one subtraction.",
+    "relative_change": "Change divided by one of its endpoints, or a ratio minus one.",
+    "ratio_of_amounts": "Division involving a calculated amount, including ratios of sums or differences.",
+    "combined_ratios": "Addition or subtraction combining two independently calculated ratios.",
+    "change_in_ratio": "Change relative to an endpoint where an endpoint itself is a calculated ratio.",
+    "sum_with_products": "A sum or difference involving a calculated product, with no division.",
+    "sum_with_ratio": "A sum or difference involving a ratio in one branch.",
+    "compound_product": "A product involving a previously calculated amount."
+  },
+  "exclusions": "Arithmetic means, questions explicitly about averages, single effective operations and unit-only extra steps.",
+  "adapter_pool_sha256": {
+    "TAT-QA": "a90285b63382a5bb8699e3858e6796362546b96ceee41c4432c2af1370d941ff"
+  },
+  "external_sha256": "f834bb4ce8ef274d2b3e18488f66a61ab0c9d9136f51e63a4c315a0f0da6c210",
+  "eligible": {
+    "TAT-QA": {
+      "sum_with_products": 2,
+      "net_amount": 4,
+      "combined_ratios": 6,
+      "total": 31,
+      "ratio_of_amounts": 44,
+      "relative_change": 788
+    }
+  },
+  "selected_counts": {
+    "combined_ratios": 6,
+    "net_amount": 3,
+    "ratio_of_amounts": 32,
+    "relative_change": 32,
+    "sum_with_products": 2,
+    "total": 29
+  },
+  "test": [
+    "TATQA/6c509acf4599f1a22272abbe9a37a1ec/631f39ecd2dba43f94884cc0b27d729e",
+    "TATQA/2cb3ef36-9d41-4357-8b09-205ca457a263/e7e87c7a-251e-48e7-9538-bd0735b816f2",
+    "TATQA/3bf351f6-6d67-443c-948f-8b814134b48b/529497d1-cff1-4784-bc46-2c6a6839ca20",
+    "TATQA/0131320a-1ed4-470e-90f8-7a68e9c8c766/4fe47a4b-a393-4a3c-88a9-f6cce08fa9c8",
+    "TATQA/9119b12e-c373-4afc-a638-66e6d71adebf/46ed6025-c0ae-49d3-8539-a45a1d37ee80",
+    "TATQA/986b00a5-66f1-4de0-945c-1a774ca11d34/98958cd1-dfbf-41c8-bf08-c7ffd18c6715",
+    "TATQA/ed31537b-9e9b-4645-ba47-3a2af77411f8/5a2b06ce-4fd4-431b-84c2-2dfd69519b59",
+    "TATQA/deaaf111-7eab-4b9e-b75b-eb0bb2d9f5cc/64a6c46c-a5cd-4065-bbc2-3156a4d50eda",
+    "TATQA/78936f70-0129-4b43-999a-c3838c53a056/6e7c86c2-937e-4ea9-984c-64fe71bb78b3",
+    "TATQA/32c45a53-b1b5-46b6-a519-8f7bbbddf93f/25d57fa6-fe44-4b8a-87f4-3d8383dcc1d6",
+    "TATQA/dc9d58a4e24a74d52f719372c1a16e7f/218914f020d11b337a73438eac532cd0",
+    "TATQA/3927411d-47a2-47bd-b713-05e23242ffcd/b4a14e62-1099-4533-ac0f-14f1fedaaa3f",
+    "TATQA/e8b1b1a2-b8f9-4298-9687-925932ae0988/291097ea-d937-44bf-b54f-1d76be2965ac",
+    "TATQA/22f7b8e6-f450-49ed-9063-d0699c80e3b6/5274d6db-1595-44fe-907e-b51c61421df3",
+    "TATQA/3b5ef443-35f0-4111-b092-bccf53fc888a/bd32ac62-145e-4e34-81a0-a9b1289a699a",
+    "TATQA/6c86f3bb-b3bf-4b12-b756-f69e073af901/ee668764-96ea-4e05-bdc6-0fb9105a70bf",
+    "TATQA/4ede3a6b-823d-4220-bf7c-a4a5bb449371/ddf32f59-b192-42f1-8b65-69c264520f62",
+    "TATQA/90f27fce7bbbda3fa39e96667c98b8f0/e84ddc532bbe469b2f4a37e34ee3c695",
+    "TATQA/415a13be-2ad8-4ed7-ace8-7e5ad23cf7b8/72d770a9-bb69-418f-ac6e-31171b633f2b",
+    "TATQA/99584727-6bf0-43f4-bb15-336baa5160ba/307f72ed-1979-4b10-b268-cb71e990650a",
+    "TATQA/4bad1490-d193-434d-ab2e-efff19cfaada/db44acf1-4ca2-48df-8222-a7b817ed3245",
+    "TATQA/f8ac9ddd-9872-4681-902d-a0ee7c0ee83a/bed1fce2-69cb-4d1e-a34a-01950a1770bd",
+    "TATQA/58b3b805-9af4-4f75-9306-67c42a6134b4/74bc19b4-b4f2-474d-8800-7d645ea59a8f",
+    "TATQA/b4129e1f-efcb-4157-9996-5389b83de63e/2872a3ae-12bb-4eb3-ad9d-e8cc9c13ee3e",
+    "TATQA/4c0f552cf9c393cf1d3fc99026f93c9f/89d314a16898cd5fe0f8abcd43cec4f5",
+    "TATQA/194e5e41-b0e3-4f03-9f78-303d30e36bc4/6ee66c82-f23a-4458-8cd2-eb58403e5d38",
+    "TATQA/6d8cd709-6710-4195-a072-54581b88f604/cfe47937-cbc9-4c5e-a97c-6381993f6f40",
+    "TATQA/cf1d366c-670c-45cc-b2e4-eb8210df3e8a/41bc75ad-7371-4662-8aea-6269e23a2c91",
+    "TATQA/99546d9e-d0b0-4c96-a7d7-60cf6089b69d/1f2405d1-e6e5-448a-9264-ef9b7e5215ae",
+    "TATQA/bf05ad69-e3db-420f-a2fe-dfd6615dc336/214b548a-c87a-4091-a0a3-4cfc6ad4e6eb",
+    "TATQA/a058d161-f1c1-497d-95ef-84ba648f391f/e6c0ac0f-c5d7-4c04-9541-d9c25b44c1b1",
+    "TATQA/b4d76ef9-8525-4c97-9201-cdce8c9e3f5b/72a9191d-8f58-429c-b888-fbf39e2e75a9",
+    "TATQA/5512d2f9-0ea9-4c6e-905b-a727f542b4b3/517f3fe9-57aa-48c6-b0ff-612b0a9cd0ef",
+    "TATQA/b6d52f9f-c989-4f47-9842-3d74c469d9cd/49a3b8e8-d08f-4f06-ae06-63d4d0789bea",
+    "TATQA/4bd8f2ac-5615-4fc0-96c8-9a9e65fe4550/9efc1098-1b08-4efb-9ed3-3d7dc0f22c9d",
+    "TATQA/2192e4c8-d543-4f5b-b218-2df8a1259d68/67b5ffc0-0146-4c8d-8909-f215bdae538e",
+    "TATQA/8a593a14363893b7570489580a9d0545/a135126645021e63f58aab6123473a1d",
+    "TATQA/c49bcea15896dba87eb972b0350e50d2/ca10956c280f1823f52d33741e3123b4",
+    "TATQA/b144113c-200a-4687-b53d-73858e9da3aa/4421bd6a-c033-4ba3-8d25-5a7a3582081d",
+    "TATQA/f9bb6b9f-0cab-4307-92c9-8b6ae1f5db20/cbbafa9a-7b39-4c99-b565-85ed72faddd3",
+    "TATQA/1e2b7509-4a19-4bc7-9f3b-cde8c0ef171c/2aae34f1-27b7-4130-82b7-c637460b921f",
+    "TATQA/d4d2731b-3a60-4569-8dc2-005e525c4de8/efb9abeb-ad8a-4558-9695-6d1054957e1b",
+    "TATQA/28caffcd-e07b-4eb6-9700-2400e8e1e450/e10145eb-b352-49ac-91b2-35d378cc25f1",
+    "TATQA/2eb70b081b9d6349d0c5a5c667689fbd/b610b2e2b8975ae32ecd9774c45d7979",
+    "TATQA/84e04875-99a7-484a-911d-39b2eee2bd8e/f2d3a658-8697-4aca-a639-162a0894aa9a",
+    "TATQA/eb122e2e-12b4-4e59-a018-7045192b021d/843a60c0-ee9c-49d6-8f7f-5347af1b238c",
+    "TATQA/e60e8ee4-b06d-4e07-aecd-459d863dae45/8d09e0cf-0562-4744-834c-05a1125cbf08",
+    "TATQA/5416832e-7b00-454e-b5f1-a22dea0e456d/50296915-be88-4a28-9c0f-52d1e02e6330",
+    "TATQA/8da25fa3-4982-435f-b280-ae1f946f41ad/093e653a-1da5-4d17-ae9e-ce7ad7275962",
+    "TATQA/8f286b5e-9a62-47bd-88ee-c1036e9586e3/b27aeb06-3f43-49c4-9b7e-07579939bd94",
+    "TATQA/24d86174-163b-47e6-bc47-5ac63a60d1c9/ae17d4e1-52e0-4e22-a7c5-21f1b22adf4f",
+    "TATQA/2a4c60af-5fdb-4d51-8326-ca70168b5225/316ff09d-0f6c-4d86-aa28-e04284cd24d6",
+    "TATQA/93f11a3d-ce9f-4b07-8d9e-0b876b2cbc30/a1631baf-106c-4867-8173-6ff98f4ec421",
+    "TATQA/aec92951-efc3-4126-9737-59e94a86f1e3/7b071ea4-9b6f-42cd-b50b-71f0845d4ce8",
+    "TATQA/1d810b1f-8b1e-4495-a2c1-4896dfec7e67/bc1a8e1d-1f69-48f2-b1a3-01561cb571f5",
+    "TATQA/131065f5-75ac-4f7d-a768-95f8737f881d/f89e6cd7-1697-4380-bc27-576d832df7d9",
+    "TATQA/b51b2540-4792-4a6e-82c3-89669a76feeb/cf23cf43-ba81-4525-9cde-e61d8e5ce16b",
+    "TATQA/5d4a7843-bc81-4a76-b8a7-1b96e1754e57/ee2ad496-6ff0-4ddb-9359-7f90f8155885",
+    "TATQA/739ae083-9bef-4447-b6dc-ceb5e8189845/e99b87ab-b4fa-4831-a849-8e485c5b6e9d",
+    "TATQA/bed99b599572e1b35b7f4057a63dd407/bb741115f47e1edd1da34d48b9953377",
+    "TATQA/10d28bc8-292a-47e4-80e8-7bc2e84b6aec/9ba89228-1e13-4ee6-8da0-571ca10fd64e",
+    "TATQA/56949264-1a03-4584-ae74-09667903729b/1ca89afc-bad5-4f45-8a65-2c5c409c3712",
+    "TATQA/52cebcac-ee1d-47e4-ba64-5fb783a58a5b/b3ecdd19-3d6d-4a04-92c0-b21de6d4c986",
+    "TATQA/687d09ee-4aa8-402a-ae27-96ce063115a5/f1a33e83-3a96-410a-8878-5e1fd1773a6d",
+    "TATQA/bd504c68-5a6d-4726-aa21-05a9587a9894/112df606-44d6-4a4c-92ce-6b76bdcabb49",
+    "TATQA/4641a881-604b-4a96-8900-a058abdac0ac/eff067ee-a81b-4831-be56-7f026f781434",
+    "TATQA/d476a981-e201-4b5f-9e39-a7b941bfac18/0f45cc67-fd57-4930-a0d0-f5d7174d7562",
+    "TATQA/d6d9f70a-17b6-4530-b497-f73d59f0f0cb/63bb2b2e-9502-4583-b740-57c75ca75961",
+    "TATQA/a3c80b34-7e97-44e3-a07e-5b6999e5113b/b2da39d6-39bf-487e-bb63-7786a20f304e",
+    "TATQA/93c7bf97-8c82-4967-94b1-6b145c45c900/62dbd722-78a0-48d6-a4c8-e4fa7c5a9f8c",
+    "TATQA/adf4737e7f582acd0e93b35406b0322f/265fd61a563150dc6977501ed40e35dd",
+    "TATQA/02dfbd30-35cb-4bde-a283-e2e646956fe6/03819e3a-57bf-43a8-a30e-9db772839880",
+    "TATQA/f16c6fb645e7d077e776af63a85a6643/62953088ddbe08b8b33930ea1c113feb",
+    "TATQA/b7650647-937a-4dff-965c-2535d4918d5e/7e2ec861-869a-49a4-9934-9884fc8e9eb6",
+    "TATQA/3e504e0c-c69e-4822-81a6-127b6a5e0524/a7ceadc7-130d-4308-8860-3861ddf02e23",
+    "TATQA/a2e041f8-755f-4463-8cb3-ab2958832a9b/65937d3a-66fb-4b2d-869f-6aab9ef5f576",
+    "TATQA/879fb3ae-fc64-49f1-8a85-5756ff4ee3b6/b688d135-b29a-4e76-9593-138c3e2812e7",
+    "TATQA/c07213b7a1b24cf2fd15872cc54c0b60/aa1a4abfc726aa791e451b80ae1e051e",
+    "TATQA/0e8b88af-9af5-4bfd-865f-ca0dd3f85939/6ce427fa-d1ff-481d-b6ba-7950d43e7c22",
+    "TATQA/ca75fded-f5a4-473a-a6d5-dad69d0b69bd/d064e963-34da-48a3-89fd-00a40e177b30",
+    "TATQA/b3812392-5cb3-4972-ae26-1d6054fbcc32/c7ccac6f-7c71-45a4-bf0c-b11b822d5594",
+    "TATQA/a6777766-950e-42b0-8e41-183fb1c44452/8e22773e-5a97-4636-b6b9-0d54891ad6b6",
+    "TATQA/38eb9da5-5c73-4366-af5f-9bd01019938a/6cfc6d8d-a6e8-4208-919d-6f0272afa6ab",
+    "TATQA/9d5adcb7-6bc0-4b86-b48e-fe9333bb6e7b/bc761568-f2d1-40d6-9c49-f9dfd68405b2",
+    "TATQA/80f5dade-3a40-4d47-b009-42f4ca8275d8/ba956a48-aab5-479d-a3df-068b7182853e",
+    "TATQA/2cc74a85-0524-4eda-aa35-dced125c3818/6240e5c6-6ee2-4bed-8832-229ad106ae90",
+    "TATQA/19b9ceb4-351a-43eb-bf59-768a37b7d9f1/0b5a9635-9ba5-4302-b5d9-55a0498eac5b",
+    "TATQA/4691ff68-5199-4efd-b832-fca38ff088e6/3b63d775-84b7-4a46-96b9-a89e25835771",
+    "TATQA/de9df7d1-1e4a-48af-8724-b0466b875dd1/e085b388-8c35-4426-a2d3-c20fa62586a2",
+    "TATQA/2f2092aa-68f5-4413-a687-d2bcffe25101/fbc2bfb7-fcb3-4405-8b03-1aed04321216",
+    "TATQA/a2d6e405-cb4f-4134-93fa-08ce8e849142/0edfc18b-153b-4a3d-a19c-8677782c48ef",
+    "TATQA/f47d9a01-a25d-436c-a28b-7aa04e2df491/bc7eb685-0c07-41d2-b40b-65e67bf5d1b3",
+    "TATQA/562804be-9339-4bf1-8213-a0b66073d09f/cb573071-891c-4d88-bf98-8d7b42d4a027",
+    "TATQA/2b74de35-b3e7-4311-b47a-fcd5a84a81bb/6042af3c-be8c-483a-940f-b566350ff12b",
+    "TATQA/cf77f5f9-8963-4d42-844f-7302c1cf0c94/a3aade99-6437-49c8-81a1-ca492288ea05",
+    "TATQA/fd28a5b6-ecac-4f54-987d-e6a4b1e63bb6/6fbcd1ee-5060-442b-a2d2-8d62ac822942",
+    "TATQA/89665c22-afef-4c45-b297-d2928a00b959/c5876bdf-d71a-4860-8bf1-dc4682b80ced",
+    "TATQA/57d15d5c-ad89-434a-b455-cabd50e8731a/e29d9cdc-7f13-41b9-a17f-43701624e7a1",
+    "TATQA/51834374-0878-44d1-b83a-3729efda7eb9/5744ed07-c631-40e9-bc16-72fb6f346e12",
+    "TATQA/5ab28959bcbe242dd96ee7c64c2fc656/92aa68c1bd7cbb1438732b4a7d34e886",
+    "TATQA/6e1794a9-8adc-4fbe-8075-73755e6774ac/e89e24eb-c7b1-45fc-b7e6-103f5d08bd65",
+    "TATQA/47c93661-bc97-4a99-9189-93196277cefc/ac7c3ebf-eea6-45ce-9aa0-c2e50421cde7",
+    "TATQA/97f94eae-d69d-466f-8f14-efa47def1347/3d2d4b31-1c36-4526-a31e-6d0a2b5cef96",
+    "TATQA/ca23b5ea-5191-4c32-8193-4322d63c5471/3bb80b5f-a53a-4c4c-b580-59d98578386a"
+  ],
+  "strata": {
+    "TATQA/0131320a-1ed4-470e-90f8-7a68e9c8c766/4fe47a4b-a393-4a3c-88a9-f6cce08fa9c8": {
+      "source": "TAT-QA",
+      "family": "relative_change",
+      "cluster": "TAT-QA/0131320a-1ed4-470e-90f8-7a68e9c8c766"
+    },
+    "TATQA/02dfbd30-35cb-4bde-a283-e2e646956fe6/03819e3a-57bf-43a8-a30e-9db772839880": {
+      "source": "TAT-QA",
+      "family": "combined_ratios",
+      "cluster": "TAT-QA/02dfbd30-35cb-4bde-a283-e2e646956fe6"
+    },
+    "TATQA/0e8b88af-9af5-4bfd-865f-ca0dd3f85939/6ce427fa-d1ff-481d-b6ba-7950d43e7c22": {
+      "source": "TAT-QA",
+      "family": "ratio_of_amounts",
+      "cluster": "TAT-QA/0e8b88af-9af5-4bfd-865f-ca0dd3f85939"
+    },
+    "TATQA/10d28bc8-292a-47e4-80e8-7bc2e84b6aec/9ba89228-1e13-4ee6-8da0-571ca10fd64e": {
+      "source": "TAT-QA",
+      "family": "relative_change",
+      "cluster": "TAT-QA/10d28bc8-292a-47e4-80e8-7bc2e84b6aec"
+    },
+    "TATQA/131065f5-75ac-4f7d-a768-95f8737f881d/f89e6cd7-1697-4380-bc27-576d832df7d9": {
+      "source": "TAT-QA",
+      "family": "relative_change",
+      "cluster": "TAT-QA/131065f5-75ac-4f7d-a768-95f8737f881d"
+    },
+    "TATQA/194e5e41-b0e3-4f03-9f78-303d30e36bc4/6ee66c82-f23a-4458-8cd2-eb58403e5d38": {
+      "source": "TAT-QA",
+      "family": "total",
+      "cluster": "TAT-QA/194e5e41-b0e3-4f03-9f78-303d30e36bc4"
+    },
+    "TATQA/19b9ceb4-351a-43eb-bf59-768a37b7d9f1/0b5a9635-9ba5-4302-b5d9-55a0498eac5b": {
+      "source": "TAT-QA",
+      "family": "ratio_of_amounts",
+      "cluster": "TAT-QA/19b9ceb4-351a-43eb-bf59-768a37b7d9f1"
+    },
+    "TATQA/1d810b1f-8b1e-4495-a2c1-4896dfec7e67/bc1a8e1d-1f69-48f2-b1a3-01561cb571f5": {
+      "source": "TAT-QA",
+      "family": "relative_change",
+      "cluster": "TAT-QA/1d810b1f-8b1e-4495-a2c1-4896dfec7e67"
+    },
+    "TATQA/1e2b7509-4a19-4bc7-9f3b-cde8c0ef171c/2aae34f1-27b7-4130-82b7-c637460b921f": {
+      "source": "TAT-QA",
+      "family": "ratio_of_amounts",
+      "cluster": "TAT-QA/1e2b7509-4a19-4bc7-9f3b-cde8c0ef171c"
+    },
+    "TATQA/2192e4c8-d543-4f5b-b218-2df8a1259d68/67b5ffc0-0146-4c8d-8909-f215bdae538e": {
+      "source": "TAT-QA",
+      "family": "relative_change",
+      "cluster": "TAT-QA/2192e4c8-d543-4f5b-b218-2df8a1259d68"
+    },
+    "TATQA/22f7b8e6-f450-49ed-9063-d0699c80e3b6/5274d6db-1595-44fe-907e-b51c61421df3": {
+      "source": "TAT-QA",
+      "family": "ratio_of_amounts",
+      "cluster": "TAT-QA/22f7b8e6-f450-49ed-9063-d0699c80e3b6"
+    },
+    "TATQA/24d86174-163b-47e6-bc47-5ac63a60d1c9/ae17d4e1-52e0-4e22-a7c5-21f1b22adf4f": {
+      "source": "TAT-QA",
+      "family": "ratio_of_amounts",
+      "cluster": "TAT-QA/24d86174-163b-47e6-bc47-5ac63a60d1c9"
+    },
+    "TATQA/28caffcd-e07b-4eb6-9700-2400e8e1e450/e10145eb-b352-49ac-91b2-35d378cc25f1": {
+      "source": "TAT-QA",
+      "family": "ratio_of_amounts",
+      "cluster": "TAT-QA/28caffcd-e07b-4eb6-9700-2400e8e1e450"
+    },
+    "TATQA/2a4c60af-5fdb-4d51-8326-ca70168b5225/316ff09d-0f6c-4d86-aa28-e04284cd24d6": {
+      "source": "TAT-QA",
+      "family": "ratio_of_amounts",
+      "cluster": "TAT-QA/2a4c60af-5fdb-4d51-8326-ca70168b5225"
+    },
+    "TATQA/2b74de35-b3e7-4311-b47a-fcd5a84a81bb/6042af3c-be8c-483a-940f-b566350ff12b": {
+      "source": "TAT-QA",
+      "family": "total",
+      "cluster": "TAT-QA/2b74de35-b3e7-4311-b47a-fcd5a84a81bb"
+    },
+    "TATQA/2cb3ef36-9d41-4357-8b09-205ca457a263/e7e87c7a-251e-48e7-9538-bd0735b816f2": {
+      "source": "TAT-QA",
+      "family": "ratio_of_amounts",
+      "cluster": "TAT-QA/2cb3ef36-9d41-4357-8b09-205ca457a263"
+    },
+    "TATQA/2cc74a85-0524-4eda-aa35-dced125c3818/6240e5c6-6ee2-4bed-8832-229ad106ae90": {
+      "source": "TAT-QA",
+      "family": "ratio_of_amounts",
+      "cluster": "TAT-QA/2cc74a85-0524-4eda-aa35-dced125c3818"
+    },
+    "TATQA/2eb70b081b9d6349d0c5a5c667689fbd/b610b2e2b8975ae32ecd9774c45d7979": {
+      "source": "TAT-QA",
+      "family": "ratio_of_amounts",
+      "cluster": "TAT-QA/2eb70b081b9d6349d0c5a5c667689fbd"
+    },
+    "TATQA/2f2092aa-68f5-4413-a687-d2bcffe25101/fbc2bfb7-fcb3-4405-8b03-1aed04321216": {
+      "source": "TAT-QA",
+      "family": "ratio_of_amounts",
+      "cluster": "TAT-QA/2f2092aa-68f5-4413-a687-d2bcffe25101"
+    },
+    "TATQA/32c45a53-b1b5-46b6-a519-8f7bbbddf93f/25d57fa6-fe44-4b8a-87f4-3d8383dcc1d6": {
+      "source": "TAT-QA",
+      "family": "relative_change",
+      "cluster": "TAT-QA/32c45a53-b1b5-46b6-a519-8f7bbbddf93f"
+    },
+    "TATQA/38eb9da5-5c73-4366-af5f-9bd01019938a/6cfc6d8d-a6e8-4208-919d-6f0272afa6ab": {
+      "source": "TAT-QA",
+      "family": "sum_with_products",
+      "cluster": "TAT-QA/38eb9da5-5c73-4366-af5f-9bd01019938a"
+    },
+    "TATQA/3927411d-47a2-47bd-b713-05e23242ffcd/b4a14e62-1099-4533-ac0f-14f1fedaaa3f": {
+      "source": "TAT-QA",
+      "family": "ratio_of_amounts",
+      "cluster": "TAT-QA/3927411d-47a2-47bd-b713-05e23242ffcd"
+    },
+    "TATQA/3b5ef443-35f0-4111-b092-bccf53fc888a/bd32ac62-145e-4e34-81a0-a9b1289a699a": {
+      "source": "TAT-QA",
+      "family": "ratio_of_amounts",
+      "cluster": "TAT-QA/3b5ef443-35f0-4111-b092-bccf53fc888a"
+    },
+    "TATQA/3bf351f6-6d67-443c-948f-8b814134b48b/529497d1-cff1-4784-bc46-2c6a6839ca20": {
+      "source": "TAT-QA",
+      "family": "ratio_of_amounts",
+      "cluster": "TAT-QA/3bf351f6-6d67-443c-948f-8b814134b48b"
+    },
+    "TATQA/3e504e0c-c69e-4822-81a6-127b6a5e0524/a7ceadc7-130d-4308-8860-3861ddf02e23": {
+      "source": "TAT-QA",
+      "family": "ratio_of_amounts",
+      "cluster": "TAT-QA/3e504e0c-c69e-4822-81a6-127b6a5e0524"
+    },
+    "TATQA/415a13be-2ad8-4ed7-ace8-7e5ad23cf7b8/72d770a9-bb69-418f-ac6e-31171b633f2b": {
+      "source": "TAT-QA",
+      "family": "combined_ratios",
+      "cluster": "TAT-QA/415a13be-2ad8-4ed7-ace8-7e5ad23cf7b8"
+    },
+    "TATQA/4641a881-604b-4a96-8900-a058abdac0ac/eff067ee-a81b-4831-be56-7f026f781434": {
+      "source": "TAT-QA",
+      "family": "combined_ratios",
+      "cluster": "TAT-QA/4641a881-604b-4a96-8900-a058abdac0ac"
+    },
+    "TATQA/4691ff68-5199-4efd-b832-fca38ff088e6/3b63d775-84b7-4a46-96b9-a89e25835771": {
+      "source": "TAT-QA",
+      "family": "relative_change",
+      "cluster": "TAT-QA/4691ff68-5199-4efd-b832-fca38ff088e6"
+    },
+    "TATQA/47c93661-bc97-4a99-9189-93196277cefc/ac7c3ebf-eea6-45ce-9aa0-c2e50421cde7": {
+      "source": "TAT-QA",
+      "family": "total",
+      "cluster": "TAT-QA/47c93661-bc97-4a99-9189-93196277cefc"
+    },
+    "TATQA/4bad1490-d193-434d-ab2e-efff19cfaada/db44acf1-4ca2-48df-8222-a7b817ed3245": {
+      "source": "TAT-QA",
+      "family": "total",
+      "cluster": "TAT-QA/4bad1490-d193-434d-ab2e-efff19cfaada"
+    },
+    "TATQA/4bd8f2ac-5615-4fc0-96c8-9a9e65fe4550/9efc1098-1b08-4efb-9ed3-3d7dc0f22c9d": {
+      "source": "TAT-QA",
+      "family": "total",
+      "cluster": "TAT-QA/4bd8f2ac-5615-4fc0-96c8-9a9e65fe4550"
+    },
+    "TATQA/4c0f552cf9c393cf1d3fc99026f93c9f/89d314a16898cd5fe0f8abcd43cec4f5": {
+      "source": "TAT-QA",
+      "family": "total",
+      "cluster": "TAT-QA/4c0f552cf9c393cf1d3fc99026f93c9f"
+    },
+    "TATQA/4ede3a6b-823d-4220-bf7c-a4a5bb449371/ddf32f59-b192-42f1-8b65-69c264520f62": {
+      "source": "TAT-QA",
+      "family": "relative_change",
+      "cluster": "TAT-QA/4ede3a6b-823d-4220-bf7c-a4a5bb449371"
+    },
+    "TATQA/51834374-0878-44d1-b83a-3729efda7eb9/5744ed07-c631-40e9-bc16-72fb6f346e12": {
+      "source": "TAT-QA",
+      "family": "ratio_of_amounts",
+      "cluster": "TAT-QA/51834374-0878-44d1-b83a-3729efda7eb9"
+    },
+    "TATQA/52cebcac-ee1d-47e4-ba64-5fb783a58a5b/b3ecdd19-3d6d-4a04-92c0-b21de6d4c986": {
+      "source": "TAT-QA",
+      "family": "relative_change",
+      "cluster": "TAT-QA/52cebcac-ee1d-47e4-ba64-5fb783a58a5b"
+    },
+    "TATQA/5416832e-7b00-454e-b5f1-a22dea0e456d/50296915-be88-4a28-9c0f-52d1e02e6330": {
+      "source": "TAT-QA",
+      "family": "total",
+      "cluster": "TAT-QA/5416832e-7b00-454e-b5f1-a22dea0e456d"
+    },
+    "TATQA/5512d2f9-0ea9-4c6e-905b-a727f542b4b3/517f3fe9-57aa-48c6-b0ff-612b0a9cd0ef": {
+      "source": "TAT-QA",
+      "family": "relative_change",
+      "cluster": "TAT-QA/5512d2f9-0ea9-4c6e-905b-a727f542b4b3"
+    },
+    "TATQA/562804be-9339-4bf1-8213-a0b66073d09f/cb573071-891c-4d88-bf98-8d7b42d4a027": {
+      "source": "TAT-QA",
+      "family": "relative_change",
+      "cluster": "TAT-QA/562804be-9339-4bf1-8213-a0b66073d09f"
+    },
+    "TATQA/56949264-1a03-4584-ae74-09667903729b/1ca89afc-bad5-4f45-8a65-2c5c409c3712": {
+      "source": "TAT-QA",
+      "family": "total",
+      "cluster": "TAT-QA/56949264-1a03-4584-ae74-09667903729b"
+    },
+    "TATQA/57d15d5c-ad89-434a-b455-cabd50e8731a/e29d9cdc-7f13-41b9-a17f-43701624e7a1": {
+      "source": "TAT-QA",
+      "family": "sum_with_products",
+      "cluster": "TAT-QA/57d15d5c-ad89-434a-b455-cabd50e8731a"
+    },
+    "TATQA/58b3b805-9af4-4f75-9306-67c42a6134b4/74bc19b4-b4f2-474d-8800-7d645ea59a8f": {
+      "source": "TAT-QA",
+      "family": "ratio_of_amounts",
+      "cluster": "TAT-QA/58b3b805-9af4-4f75-9306-67c42a6134b4"
+    },
+    "TATQA/5ab28959bcbe242dd96ee7c64c2fc656/92aa68c1bd7cbb1438732b4a7d34e886": {
+      "source": "TAT-QA",
+      "family": "total",
+      "cluster": "TAT-QA/5ab28959bcbe242dd96ee7c64c2fc656"
+    },
+    "TATQA/5d4a7843-bc81-4a76-b8a7-1b96e1754e57/ee2ad496-6ff0-4ddb-9359-7f90f8155885": {
+      "source": "TAT-QA",
+      "family": "ratio_of_amounts",
+      "cluster": "TAT-QA/5d4a7843-bc81-4a76-b8a7-1b96e1754e57"
+    },
+    "TATQA/687d09ee-4aa8-402a-ae27-96ce063115a5/f1a33e83-3a96-410a-8878-5e1fd1773a6d": {
+      "source": "TAT-QA",
+      "family": "ratio_of_amounts",
+      "cluster": "TAT-QA/687d09ee-4aa8-402a-ae27-96ce063115a5"
+    },
+    "TATQA/6c509acf4599f1a22272abbe9a37a1ec/631f39ecd2dba43f94884cc0b27d729e": {
+      "source": "TAT-QA",
+      "family": "total",
+      "cluster": "TAT-QA/6c509acf4599f1a22272abbe9a37a1ec"
+    },
+    "TATQA/6c86f3bb-b3bf-4b12-b756-f69e073af901/ee668764-96ea-4e05-bdc6-0fb9105a70bf": {
+      "source": "TAT-QA",
+      "family": "relative_change",
+      "cluster": "TAT-QA/6c86f3bb-b3bf-4b12-b756-f69e073af901"
+    },
+    "TATQA/6d8cd709-6710-4195-a072-54581b88f604/cfe47937-cbc9-4c5e-a97c-6381993f6f40": {
+      "source": "TAT-QA",
+      "family": "total",
+      "cluster": "TAT-QA/6d8cd709-6710-4195-a072-54581b88f604"
+    },
+    "TATQA/6e1794a9-8adc-4fbe-8075-73755e6774ac/e89e24eb-c7b1-45fc-b7e6-103f5d08bd65": {
+      "source": "TAT-QA",
+      "family": "net_amount",
+      "cluster": "TAT-QA/6e1794a9-8adc-4fbe-8075-73755e6774ac"
+    },
+    "TATQA/739ae083-9bef-4447-b6dc-ceb5e8189845/e99b87ab-b4fa-4831-a849-8e485c5b6e9d": {
+      "source": "TAT-QA",
+      "family": "total",
+      "cluster": "TAT-QA/739ae083-9bef-4447-b6dc-ceb5e8189845"
+    },
+    "TATQA/78936f70-0129-4b43-999a-c3838c53a056/6e7c86c2-937e-4ea9-984c-64fe71bb78b3": {
+      "source": "TAT-QA",
+      "family": "ratio_of_amounts",
+      "cluster": "TAT-QA/78936f70-0129-4b43-999a-c3838c53a056"
+    },
+    "TATQA/80f5dade-3a40-4d47-b009-42f4ca8275d8/ba956a48-aab5-479d-a3df-068b7182853e": {
+      "source": "TAT-QA",
+      "family": "ratio_of_amounts",
+      "cluster": "TAT-QA/80f5dade-3a40-4d47-b009-42f4ca8275d8"
+    },
+    "TATQA/84e04875-99a7-484a-911d-39b2eee2bd8e/f2d3a658-8697-4aca-a639-162a0894aa9a": {
+      "source": "TAT-QA",
+      "family": "total",
+      "cluster": "TAT-QA/84e04875-99a7-484a-911d-39b2eee2bd8e"
+    },
+    "TATQA/879fb3ae-fc64-49f1-8a85-5756ff4ee3b6/b688d135-b29a-4e76-9593-138c3e2812e7": {
+      "source": "TAT-QA",
+      "family": "net_amount",
+      "cluster": "TAT-QA/879fb3ae-fc64-49f1-8a85-5756ff4ee3b6"
+    },
+    "TATQA/89665c22-afef-4c45-b297-d2928a00b959/c5876bdf-d71a-4860-8bf1-dc4682b80ced": {
+      "source": "TAT-QA",
+      "family": "ratio_of_amounts",
+      "cluster": "TAT-QA/89665c22-afef-4c45-b297-d2928a00b959"
+    },
+    "TATQA/8a593a14363893b7570489580a9d0545/a135126645021e63f58aab6123473a1d": {
+      "source": "TAT-QA",
+      "family": "total",
+      "cluster": "TAT-QA/8a593a14363893b7570489580a9d0545"
+    },
+    "TATQA/8da25fa3-4982-435f-b280-ae1f946f41ad/093e653a-1da5-4d17-ae9e-ce7ad7275962": {
+      "source": "TAT-QA",
+      "family": "total",
+      "cluster": "TAT-QA/8da25fa3-4982-435f-b280-ae1f946f41ad"
+    },
+    "TATQA/8f286b5e-9a62-47bd-88ee-c1036e9586e3/b27aeb06-3f43-49c4-9b7e-07579939bd94": {
+      "source": "TAT-QA",
+      "family": "ratio_of_amounts",
+      "cluster": "TAT-QA/8f286b5e-9a62-47bd-88ee-c1036e9586e3"
+    },
+    "TATQA/90f27fce7bbbda3fa39e96667c98b8f0/e84ddc532bbe469b2f4a37e34ee3c695": {
+      "source": "TAT-QA",
+      "family": "relative_change",
+      "cluster": "TAT-QA/90f27fce7bbbda3fa39e96667c98b8f0"
+    },
+    "TATQA/9119b12e-c373-4afc-a638-66e6d71adebf/46ed6025-c0ae-49d3-8539-a45a1d37ee80": {
+      "source": "TAT-QA",
+      "family": "ratio_of_amounts",
+      "cluster": "TAT-QA/9119b12e-c373-4afc-a638-66e6d71adebf"
+    },
+    "TATQA/93c7bf97-8c82-4967-94b1-6b145c45c900/62dbd722-78a0-48d6-a4c8-e4fa7c5a9f8c": {
+      "source": "TAT-QA",
+      "family": "relative_change",
+      "cluster": "TAT-QA/93c7bf97-8c82-4967-94b1-6b145c45c900"
+    },
+    "TATQA/93f11a3d-ce9f-4b07-8d9e-0b876b2cbc30/a1631baf-106c-4867-8173-6ff98f4ec421": {
+      "source": "TAT-QA",
+      "family": "combined_ratios",
+      "cluster": "TAT-QA/93f11a3d-ce9f-4b07-8d9e-0b876b2cbc30"
+    },
+    "TATQA/97f94eae-d69d-466f-8f14-efa47def1347/3d2d4b31-1c36-4526-a31e-6d0a2b5cef96": {
+      "source": "TAT-QA",
+      "family": "ratio_of_amounts",
+      "cluster": "TAT-QA/97f94eae-d69d-466f-8f14-efa47def1347"
+    },
+    "TATQA/986b00a5-66f1-4de0-945c-1a774ca11d34/98958cd1-dfbf-41c8-bf08-c7ffd18c6715": {
+      "source": "TAT-QA",
+      "family": "ratio_of_amounts",
+      "cluster": "TAT-QA/986b00a5-66f1-4de0-945c-1a774ca11d34"
+    },
+    "TATQA/99546d9e-d0b0-4c96-a7d7-60cf6089b69d/1f2405d1-e6e5-448a-9264-ef9b7e5215ae": {
+      "source": "TAT-QA",
+      "family": "total",
+      "cluster": "TAT-QA/99546d9e-d0b0-4c96-a7d7-60cf6089b69d"
+    },
+    "TATQA/99584727-6bf0-43f4-bb15-336baa5160ba/307f72ed-1979-4b10-b268-cb71e990650a": {
+      "source": "TAT-QA",
+      "family": "total",
+      "cluster": "TAT-QA/99584727-6bf0-43f4-bb15-336baa5160ba"
+    },
+    "TATQA/9d5adcb7-6bc0-4b86-b48e-fe9333bb6e7b/bc761568-f2d1-40d6-9c49-f9dfd68405b2": {
+      "source": "TAT-QA",
+      "family": "relative_change",
+      "cluster": "TAT-QA/9d5adcb7-6bc0-4b86-b48e-fe9333bb6e7b"
+    },
+    "TATQA/a058d161-f1c1-497d-95ef-84ba648f391f/e6c0ac0f-c5d7-4c04-9541-d9c25b44c1b1": {
+      "source": "TAT-QA",
+      "family": "relative_change",
+      "cluster": "TAT-QA/a058d161-f1c1-497d-95ef-84ba648f391f"
+    },
+    "TATQA/a2d6e405-cb4f-4134-93fa-08ce8e849142/0edfc18b-153b-4a3d-a19c-8677782c48ef": {
+      "source": "TAT-QA",
+      "family": "relative_change",
+      "cluster": "TAT-QA/a2d6e405-cb4f-4134-93fa-08ce8e849142"
+    },
+    "TATQA/a2e041f8-755f-4463-8cb3-ab2958832a9b/65937d3a-66fb-4b2d-869f-6aab9ef5f576": {
+      "source": "TAT-QA",
+      "family": "total",
+      "cluster": "TAT-QA/a2e041f8-755f-4463-8cb3-ab2958832a9b"
+    },
+    "TATQA/a3c80b34-7e97-44e3-a07e-5b6999e5113b/b2da39d6-39bf-487e-bb63-7786a20f304e": {
+      "source": "TAT-QA",
+      "family": "relative_change",
+      "cluster": "TAT-QA/a3c80b34-7e97-44e3-a07e-5b6999e5113b"
+    },
+    "TATQA/a6777766-950e-42b0-8e41-183fb1c44452/8e22773e-5a97-4636-b6b9-0d54891ad6b6": {
+      "source": "TAT-QA",
+      "family": "total",
+      "cluster": "TAT-QA/a6777766-950e-42b0-8e41-183fb1c44452"
+    },
+    "TATQA/adf4737e7f582acd0e93b35406b0322f/265fd61a563150dc6977501ed40e35dd": {
+      "source": "TAT-QA",
+      "family": "relative_change",
+      "cluster": "TAT-QA/adf4737e7f582acd0e93b35406b0322f"
+    },
+    "TATQA/aec92951-efc3-4126-9737-59e94a86f1e3/7b071ea4-9b6f-42cd-b50b-71f0845d4ce8": {
+      "source": "TAT-QA",
+      "family": "ratio_of_amounts",
+      "cluster": "TAT-QA/aec92951-efc3-4126-9737-59e94a86f1e3"
+    },
+    "TATQA/b144113c-200a-4687-b53d-73858e9da3aa/4421bd6a-c033-4ba3-8d25-5a7a3582081d": {
+      "source": "TAT-QA",
+      "family": "relative_change",
+      "cluster": "TAT-QA/b144113c-200a-4687-b53d-73858e9da3aa"
+    },
+    "TATQA/b3812392-5cb3-4972-ae26-1d6054fbcc32/c7ccac6f-7c71-45a4-bf0c-b11b822d5594": {
+      "source": "TAT-QA",
+      "family": "relative_change",
+      "cluster": "TAT-QA/b3812392-5cb3-4972-ae26-1d6054fbcc32"
+    },
+    "TATQA/b4129e1f-efcb-4157-9996-5389b83de63e/2872a3ae-12bb-4eb3-ad9d-e8cc9c13ee3e": {
+      "source": "TAT-QA",
+      "family": "relative_change",
+      "cluster": "TAT-QA/b4129e1f-efcb-4157-9996-5389b83de63e"
+    },
+    "TATQA/b4d76ef9-8525-4c97-9201-cdce8c9e3f5b/72a9191d-8f58-429c-b888-fbf39e2e75a9": {
+      "source": "TAT-QA",
+      "family": "net_amount",
+      "cluster": "TAT-QA/b4d76ef9-8525-4c97-9201-cdce8c9e3f5b"
+    },
+    "TATQA/b51b2540-4792-4a6e-82c3-89669a76feeb/cf23cf43-ba81-4525-9cde-e61d8e5ce16b": {
+      "source": "TAT-QA",
+      "family": "ratio_of_amounts",
+      "cluster": "TAT-QA/b51b2540-4792-4a6e-82c3-89669a76feeb"
+    },
+    "TATQA/b6d52f9f-c989-4f47-9842-3d74c469d9cd/49a3b8e8-d08f-4f06-ae06-63d4d0789bea": {
+      "source": "TAT-QA",
+      "family": "total",
+      "cluster": "TAT-QA/b6d52f9f-c989-4f47-9842-3d74c469d9cd"
+    },
+    "TATQA/b7650647-937a-4dff-965c-2535d4918d5e/7e2ec861-869a-49a4-9934-9884fc8e9eb6": {
+      "source": "TAT-QA",
+      "family": "total",
+      "cluster": "TAT-QA/b7650647-937a-4dff-965c-2535d4918d5e"
+    },
+    "TATQA/bd504c68-5a6d-4726-aa21-05a9587a9894/112df606-44d6-4a4c-92ce-6b76bdcabb49": {
+      "source": "TAT-QA",
+      "family": "relative_change",
+      "cluster": "TAT-QA/bd504c68-5a6d-4726-aa21-05a9587a9894"
+    },
+    "TATQA/bed99b599572e1b35b7f4057a63dd407/bb741115f47e1edd1da34d48b9953377": {
+      "source": "TAT-QA",
+      "family": "total",
+      "cluster": "TAT-QA/bed99b599572e1b35b7f4057a63dd407"
+    },
+    "TATQA/bf05ad69-e3db-420f-a2fe-dfd6615dc336/214b548a-c87a-4091-a0a3-4cfc6ad4e6eb": {
+      "source": "TAT-QA",
+      "family": "combined_ratios",
+      "cluster": "TAT-QA/bf05ad69-e3db-420f-a2fe-dfd6615dc336"
+    },
+    "TATQA/c07213b7a1b24cf2fd15872cc54c0b60/aa1a4abfc726aa791e451b80ae1e051e": {
+      "source": "TAT-QA",
+      "family": "ratio_of_amounts",
+      "cluster": "TAT-QA/c07213b7a1b24cf2fd15872cc54c0b60"
+    },
+    "TATQA/c49bcea15896dba87eb972b0350e50d2/ca10956c280f1823f52d33741e3123b4": {
+      "source": "TAT-QA",
+      "family": "total",
+      "cluster": "TAT-QA/c49bcea15896dba87eb972b0350e50d2"
+    },
+    "TATQA/ca23b5ea-5191-4c32-8193-4322d63c5471/3bb80b5f-a53a-4c4c-b580-59d98578386a": {
+      "source": "TAT-QA",
+      "family": "total",
+      "cluster": "TAT-QA/ca23b5ea-5191-4c32-8193-4322d63c5471"
+    },
+    "TATQA/ca75fded-f5a4-473a-a6d5-dad69d0b69bd/d064e963-34da-48a3-89fd-00a40e177b30": {
+      "source": "TAT-QA",
+      "family": "total",
+      "cluster": "TAT-QA/ca75fded-f5a4-473a-a6d5-dad69d0b69bd"
+    },
+    "TATQA/cf1d366c-670c-45cc-b2e4-eb8210df3e8a/41bc75ad-7371-4662-8aea-6269e23a2c91": {
+      "source": "TAT-QA",
+      "family": "relative_change",
+      "cluster": "TAT-QA/cf1d366c-670c-45cc-b2e4-eb8210df3e8a"
+    },
+    "TATQA/cf77f5f9-8963-4d42-844f-7302c1cf0c94/a3aade99-6437-49c8-81a1-ca492288ea05": {
+      "source": "TAT-QA",
+      "family": "total",
+      "cluster": "TAT-QA/cf77f5f9-8963-4d42-844f-7302c1cf0c94"
+    },
+    "TATQA/d476a981-e201-4b5f-9e39-a7b941bfac18/0f45cc67-fd57-4930-a0d0-f5d7174d7562": {
+      "source": "TAT-QA",
+      "family": "relative_change",
+      "cluster": "TAT-QA/d476a981-e201-4b5f-9e39-a7b941bfac18"
+    },
+    "TATQA/d4d2731b-3a60-4569-8dc2-005e525c4de8/efb9abeb-ad8a-4558-9695-6d1054957e1b": {
+      "source": "TAT-QA",
+      "family": "total",
+      "cluster": "TAT-QA/d4d2731b-3a60-4569-8dc2-005e525c4de8"
+    },
+    "TATQA/d6d9f70a-17b6-4530-b497-f73d59f0f0cb/63bb2b2e-9502-4583-b740-57c75ca75961": {
+      "source": "TAT-QA",
+      "family": "ratio_of_amounts",
+      "cluster": "TAT-QA/d6d9f70a-17b6-4530-b497-f73d59f0f0cb"
+    },
+    "TATQA/dc9d58a4e24a74d52f719372c1a16e7f/218914f020d11b337a73438eac532cd0": {
+      "source": "TAT-QA",
+      "family": "relative_change",
+      "cluster": "TAT-QA/dc9d58a4e24a74d52f719372c1a16e7f"
+    },
+    "TATQA/de9df7d1-1e4a-48af-8724-b0466b875dd1/e085b388-8c35-4426-a2d3-c20fa62586a2": {
+      "source": "TAT-QA",
+      "family": "relative_change",
+      "cluster": "TAT-QA/de9df7d1-1e4a-48af-8724-b0466b875dd1"
+    },
+    "TATQA/deaaf111-7eab-4b9e-b75b-eb0bb2d9f5cc/64a6c46c-a5cd-4065-bbc2-3156a4d50eda": {
+      "source": "TAT-QA",
+      "family": "ratio_of_amounts",
+      "cluster": "TAT-QA/deaaf111-7eab-4b9e-b75b-eb0bb2d9f5cc"
+    },
+    "TATQA/e60e8ee4-b06d-4e07-aecd-459d863dae45/8d09e0cf-0562-4744-834c-05a1125cbf08": {
+      "source": "TAT-QA",
+      "family": "total",
+      "cluster": "TAT-QA/e60e8ee4-b06d-4e07-aecd-459d863dae45"
+    },
+    "TATQA/e8b1b1a2-b8f9-4298-9687-925932ae0988/291097ea-d937-44bf-b54f-1d76be2965ac": {
+      "source": "TAT-QA",
+      "family": "relative_change",
+      "cluster": "TAT-QA/e8b1b1a2-b8f9-4298-9687-925932ae0988"
+    },
+    "TATQA/eb122e2e-12b4-4e59-a018-7045192b021d/843a60c0-ee9c-49d6-8f7f-5347af1b238c": {
+      "source": "TAT-QA",
+      "family": "combined_ratios",
+      "cluster": "TAT-QA/eb122e2e-12b4-4e59-a018-7045192b021d"
+    },
+    "TATQA/ed31537b-9e9b-4645-ba47-3a2af77411f8/5a2b06ce-4fd4-431b-84c2-2dfd69519b59": {
+      "source": "TAT-QA",
+      "family": "ratio_of_amounts",
+      "cluster": "TAT-QA/ed31537b-9e9b-4645-ba47-3a2af77411f8"
+    },
+    "TATQA/f16c6fb645e7d077e776af63a85a6643/62953088ddbe08b8b33930ea1c113feb": {
+      "source": "TAT-QA",
+      "family": "total",
+      "cluster": "TAT-QA/f16c6fb645e7d077e776af63a85a6643"
+    },
+    "TATQA/f47d9a01-a25d-436c-a28b-7aa04e2df491/bc7eb685-0c07-41d2-b40b-65e67bf5d1b3": {
+      "source": "TAT-QA",
+      "family": "relative_change",
+      "cluster": "TAT-QA/f47d9a01-a25d-436c-a28b-7aa04e2df491"
+    },
+    "TATQA/f8ac9ddd-9872-4681-902d-a0ee7c0ee83a/bed1fce2-69cb-4d1e-a34a-01950a1770bd": {
+      "source": "TAT-QA",
+      "family": "relative_change",
+      "cluster": "TAT-QA/f8ac9ddd-9872-4681-902d-a0ee7c0ee83a"
+    },
+    "TATQA/f9bb6b9f-0cab-4307-92c9-8b6ae1f5db20/cbbafa9a-7b39-4c99-b565-85ed72faddd3": {
+      "source": "TAT-QA",
+      "family": "relative_change",
+      "cluster": "TAT-QA/f9bb6b9f-0cab-4307-92c9-8b6ae1f5db20"
+    },
+    "TATQA/fd28a5b6-ecac-4f54-987d-e6a4b1e63bb6/6fbcd1ee-5060-442b-a2d2-8d62ac822942": {
+      "source": "TAT-QA",
+      "family": "relative_change",
+      "cluster": "TAT-QA/fd28a5b6-ecac-4f54-987d-e6a4b1e63bb6"
+    }
+  }
+}
