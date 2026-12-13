@@ -1,0 +1,178 @@
+{
+  "seed": 73189,
+  "repetitions": 50000,
+  "questions": 120,
+  "unit": "table",
+  "estimand": "paired question-weighted accuracy difference in percentage points",
+  "comparisons": {
+    "control_minus_current": {
+      "any_equivalent_candidate": {
+        "change_pp": 10.833,
+        "ci95_pp": [
+          5.0,
+          17.5
+        ],
+        "reports_positive": 14,
+        "reports_negative": 1
+      },
+      "top_k_equivalent_candidate": {
+        "change_pp": 9.167,
+        "ci95_pp": [
+          3.333,
+          15.833
+        ],
+        "reports_positive": 13,
+        "reports_negative": 2
+      },
+      "execution_correct": {
+        "change_pp": 16.667,
+        "ci95_pp": [
+          7.5,
+          25.833
+        ],
+        "reports_positive": 27,
+        "reports_negative": 7
+      },
+      "execution_and_formula_correct": {
+        "change_pp": 20.833,
+        "ci95_pp": [
+          13.333,
+          29.167
+        ],
+        "reports_positive": 27,
+        "reports_negative": 2
+      },
+      "greedy_execution_correct": {
+        "change_pp": 16.667,
+        "ci95_pp": [
+          7.5,
+          25.833
+        ],
+        "reports_positive": 27,
+        "reports_negative": 7
+      },
+      "greedy_execution_and_formula_correct": {
+        "change_pp": 20.833,
+        "ci95_pp": [
+          13.333,
+          29.167
+        ],
+        "reports_positive": 27,
+        "reports_negative": 2
+      }
+    },
+    "augmented_minus_current": {
+      "any_equivalent_candidate": {
+        "change_pp": 10.0,
+        "ci95_pp": [
+          3.333,
+          16.667
+        ],
+        "reports_positive": 15,
+        "reports_negative": 3
+      },
+      "top_k_equivalent_candidate": {
+        "change_pp": 10.833,
+        "ci95_pp": [
+          4.167,
+          17.5
+        ],
+        "reports_positive": 16,
+        "reports_negative": 3
+      },
+      "execution_correct": {
+        "change_pp": 7.5,
+        "ci95_pp": [
+          -2.5,
+          17.5
+        ],
+        "reports_positive": 25,
+        "reports_negative": 16
+      },
+      "execution_and_formula_correct": {
+        "change_pp": 11.667,
+        "ci95_pp": [
+          2.5,
+          20.833
+        ],
+        "reports_positive": 24,
+        "reports_negative": 10
+      },
+      "greedy_execution_correct": {
+        "change_pp": 7.5,
+        "ci95_pp": [
+          -2.5,
+          17.5
+        ],
+        "reports_positive": 25,
+        "reports_negative": 16
+      },
+      "greedy_execution_and_formula_correct": {
+        "change_pp": 11.667,
+        "ci95_pp": [
+          2.5,
+          20.833
+        ],
+        "reports_positive": 24,
+        "reports_negative": 10
+      }
+    },
+    "augmented_minus_control": {
+      "any_equivalent_candidate": {
+        "change_pp": -0.833,
+        "ci95_pp": [
+          -7.5,
+          5.833
+        ],
+        "reports_positive": 7,
+        "reports_negative": 8
+      },
+      "top_k_equivalent_candidate": {
+        "change_pp": 1.667,
+        "ci95_pp": [
+          -4.167,
+          7.5
+        ],
+        "reports_positive": 8,
+        "reports_negative": 6
+      },
+      "execution_correct": {
+        "change_pp": -9.167,
+        "ci95_pp": [
+          -18.333,
+          0.0
+        ],
+        "reports_positive": 12,
+        "reports_negative": 23
+      },
+      "execution_and_formula_correct": {
+        "change_pp": -9.167,
+        "ci95_pp": [
+          -18.333,
+          0.0
+        ],
+        "reports_positive": 11,
+        "reports_negative": 22
+      },
+      "greedy_execution_correct": {
+        "change_pp": -9.167,
+        "ci95_pp": [
+          -18.333,
+          0.0
+        ],
+        "reports_positive": 12,
+        "reports_negative": 23
+      },
+      "greedy_execution_and_formula_correct": {
+        "change_pp": -9.167,
+        "ci95_pp": [
+          -18.333,
+          0.0
+        ],
+        "reports_positive": 11,
+        "reports_negative": 22
+      }
+    }
+  },
+  "tables": 120
+}

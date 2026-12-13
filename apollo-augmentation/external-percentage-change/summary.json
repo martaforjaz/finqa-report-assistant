@@ -1,0 +1,525 @@
+{
+  "variants": {
+    "current": {
+      "any_equivalent_candidate": 116,
+      "top_k_equivalent_candidate": 114,
+      "execution_correct": 105,
+      "execution_and_formula_correct": 104,
+      "greedy_execution_correct": 105,
+      "greedy_execution_and_formula_correct": 104,
+      "questions": 120,
+      "numeric_candidate_available": 117,
+      "equivalent_proposed_but_missed": 12,
+      "no_equivalent_proposal": 4,
+      "errors": {
+        "correct": 105,
+        "operands": 12,
+        "order": 3
+      },
+      "mean_candidate_count": 36.48,
+      "median_candidate_count": 36.0,
+      "p95_ms": 33.78913500055205,
+      "displayed_percent_correct": 105
+    },
+    "control": {
+      "any_equivalent_candidate": 116,
+      "top_k_equivalent_candidate": 113,
+      "execution_correct": 105,
+      "execution_and_formula_correct": 104,
+      "greedy_execution_correct": 105,
+      "greedy_execution_and_formula_correct": 104,
+      "questions": 120,
+      "numeric_candidate_available": 117,
+      "equivalent_proposed_but_missed": 12,
+      "no_equivalent_proposal": 4,
+      "errors": {
+        "correct": 105,
+        "operands": 11,
+        "order": 3,
+        "operation": 1
+      },
+      "mean_candidate_count": 36.62,
+      "median_candidate_count": 36.0,
+      "p95_ms": 34.73612501111347,
+      "displayed_percent_correct": 105
+    },
+    "augmented": {
+      "any_equivalent_candidate": 117,
+      "top_k_equivalent_candidate": 111,
+      "execution_correct": 100,
+      "execution_and_formula_correct": 95,
+      "greedy_execution_correct": 100,
+      "greedy_execution_and_formula_correct": 95,
+      "questions": 120,
+      "numeric_candidate_available": 118,
+      "equivalent_proposed_but_missed": 22,
+      "no_equivalent_proposal": 3,
+      "errors": {
+        "correct": 100,
+        "mixed": 12,
+        "operation": 7,
+        "order": 1
+      },
+      "mean_candidate_count": 51.21,
+      "median_candidate_count": 52.0,
+      "p95_ms": 39.83328501635697,
+      "displayed_percent_correct": 100
+    }
+  },
+  "paired": {
+    "current_to_control": {
+      "any_equivalent_candidate": {
+        "gained": 0,
+        "lost": 0,
+        "gained_ids": [],
+        "lost_ids": []
+      },
+      "top_k_equivalent_candidate": {
+        "gained": 1,
+        "lost": 2,
+        "gained_ids": [
+          "TATQA/97a0d99a-feef-41ed-baaa-960b59d23b89/770a106c-25e7-4ca2-9143-8d3f4e92f188"
+        ],
+        "lost_ids": [
+          "TATQA/57b4399c-dcd8-4578-b252-dcbba528ad19/e247ce43-2afd-4e83-b37b-e135a69bd627",
+          "TATQA/e11338f6-69a0-48bb-8f07-8733f085dbb2/90c15ffd-b350-4f74-b510-8a67fedc72c0"
+        ]
+      },
+      "execution_correct": {
+        "gained": 2,
+        "lost": 2,
+        "gained_ids": [
+          "TATQA/fa0ed823-f4a8-4063-b895-a517f9447dad/105c42a0-d75f-42d7-9809-41bfe373782f",
+          "TATQA/fd13730d-d76c-4203-a892-0dbf6a83ad26/931e2dbd-7253-4670-be5b-d2d08029629f"
+        ],
+        "lost_ids": [
+          "TATQA/861ec14b-84ef-4ad8-8326-9910e9acd392/e474d265-184e-407c-a961-a7e398a0a1fc",
+          "TATQA/a1b216be-dfad-406d-8082-6e85ccde7d52/cbde27b6-5c33-4d93-a59b-b0881a27da1f"
+        ]
+      },
+      "execution_and_formula_correct": {
+        "gained": 2,
+        "lost": 2,
+        "gained_ids": [
+          "TATQA/fa0ed823-f4a8-4063-b895-a517f9447dad/105c42a0-d75f-42d7-9809-41bfe373782f",
+          "TATQA/fd13730d-d76c-4203-a892-0dbf6a83ad26/931e2dbd-7253-4670-be5b-d2d08029629f"
+        ],
+        "lost_ids": [
+          "TATQA/861ec14b-84ef-4ad8-8326-9910e9acd392/e474d265-184e-407c-a961-a7e398a0a1fc",
+          "TATQA/a1b216be-dfad-406d-8082-6e85ccde7d52/cbde27b6-5c33-4d93-a59b-b0881a27da1f"
+        ]
+      },
+      "greedy_execution_correct": {
+        "gained": 2,
+        "lost": 2,
+        "gained_ids": [
+          "TATQA/fa0ed823-f4a8-4063-b895-a517f9447dad/105c42a0-d75f-42d7-9809-41bfe373782f",
+          "TATQA/fd13730d-d76c-4203-a892-0dbf6a83ad26/931e2dbd-7253-4670-be5b-d2d08029629f"
+        ],
+        "lost_ids": [
+          "TATQA/861ec14b-84ef-4ad8-8326-9910e9acd392/e474d265-184e-407c-a961-a7e398a0a1fc",
+          "TATQA/a1b216be-dfad-406d-8082-6e85ccde7d52/cbde27b6-5c33-4d93-a59b-b0881a27da1f"
+        ]
+      },
+      "greedy_execution_and_formula_correct": {
+        "gained": 2,
+        "lost": 2,
+        "gained_ids": [
+          "TATQA/fa0ed823-f4a8-4063-b895-a517f9447dad/105c42a0-d75f-42d7-9809-41bfe373782f",
+          "TATQA/fd13730d-d76c-4203-a892-0dbf6a83ad26/931e2dbd-7253-4670-be5b-d2d08029629f"
+        ],
+        "lost_ids": [
+          "TATQA/861ec14b-84ef-4ad8-8326-9910e9acd392/e474d265-184e-407c-a961-a7e398a0a1fc",
+          "TATQA/a1b216be-dfad-406d-8082-6e85ccde7d52/cbde27b6-5c33-4d93-a59b-b0881a27da1f"
+        ]
+      },
+      "displayed_percent_correct": {
+        "gained": 2,
+        "lost": 2,
+        "gained_ids": [
+          "TATQA/fa0ed823-f4a8-4063-b895-a517f9447dad/105c42a0-d75f-42d7-9809-41bfe373782f",
+          "TATQA/fd13730d-d76c-4203-a892-0dbf6a83ad26/931e2dbd-7253-4670-be5b-d2d08029629f"
+        ],
+        "lost_ids": [
+          "TATQA/861ec14b-84ef-4ad8-8326-9910e9acd392/e474d265-184e-407c-a961-a7e398a0a1fc",
+          "TATQA/a1b216be-dfad-406d-8082-6e85ccde7d52/cbde27b6-5c33-4d93-a59b-b0881a27da1f"
+        ]
+      }
+    },
+    "current_to_augmented": {
+      "any_equivalent_candidate": {
+        "gained": 1,
+        "lost": 0,
+        "gained_ids": [
+          "TATQA/e6c3dce7-1f27-4646-9495-395040c4f2ed/9ab4b2e8-f96e-4d6d-b58e-31b51f6a2a89"
+        ],
+        "lost_ids": []
+      },
+      "top_k_equivalent_candidate": {
+        "gained": 1,
+        "lost": 4,
+        "gained_ids": [
+          "TATQA/e6c3dce7-1f27-4646-9495-395040c4f2ed/9ab4b2e8-f96e-4d6d-b58e-31b51f6a2a89"
+        ],
+        "lost_ids": [
+          "TATQA/57b4399c-dcd8-4578-b252-dcbba528ad19/e247ce43-2afd-4e83-b37b-e135a69bd627",
+          "TATQA/df68e0e5-cf16-407e-994a-8d68e5dad87f/4dc57fb1-018b-4d84-b71f-c93de92839b9",
+          "TATQA/e11338f6-69a0-48bb-8f07-8733f085dbb2/90c15ffd-b350-4f74-b510-8a67fedc72c0",
+          "TATQA/fa0ed823-f4a8-4063-b895-a517f9447dad/105c42a0-d75f-42d7-9809-41bfe373782f"
+        ]
+      },
+      "execution_correct": {
+        "gained": 5,
+        "lost": 10,
+        "gained_ids": [
+          "TATQA/a8070fd9-a937-415d-a051-c37d800a1e47/df902f50-0e45-4986-8dbc-d34c984be1a8",
+          "TATQA/d9c619a5-75b7-491d-a5b5-8ce728986ad9/8c9a46b7-7b89-491d-89e6-6c2e96905e3f",
+          "TATQA/ee4536bf-1a58-4986-b749-72709006fe3e/da71bde8-a6cf-4123-a62b-2514ca048508",
+          "TATQA/f236fdd6-92a6-4501-bd35-c28104b49dcd/b6155181-30bb-4bce-8cae-c8468e863742",
+          "TATQA/fd13730d-d76c-4203-a892-0dbf6a83ad26/931e2dbd-7253-4670-be5b-d2d08029629f"
+        ],
+        "lost_ids": [
+          "TATQA/0825f0b4-69a4-43e9-a0f1-63cb41401a36/a17c609e-845e-4311-81ac-880e7b39c44f",
+          "TATQA/603765c5-9aac-4c93-aecb-fd0a94787c25/ee104d96-41bf-41f3-b85e-7c4cb6530594",
+          "TATQA/9ecc5c39-0f22-4c56-bb0f-4253239130c3/8b938f73-ba98-4448-9b96-8220759a92f1",
+          "TATQA/a096539a-da82-4926-8a33-c6218a886d79/59129532-1722-4ef7-946e-bff584968260",
+          "TATQA/a3427789-1ded-48f0-a1fa-d12f23ac7d59/0fefb51c-a0c0-4842-9c4e-557309c87502",
+          "TATQA/ac6c3b86-d8e3-46f6-a73b-409fe18b4e5d/460929d2-9916-4f46-a335-894a04750b5f",
+          "TATQA/bbe1e266-d230-4559-bdfb-d74677fc5775/bd9d571d-adc0-47a9-9dd3-d12ed5a1c1a6",
+          "TATQA/df68e0e5-cf16-407e-994a-8d68e5dad87f/4dc57fb1-018b-4d84-b71f-c93de92839b9",
+          "TATQA/e2ba439f-f1d1-4281-b8af-3a5ba3f61b95/9746a649-9bb7-4694-9408-fa4b88f45a32",
+          "TATQA/f6d54f3c-5b39-493c-add7-acd090223c7f/b5096178-b58b-4681-9385-81255b1fbc89"
+        ]
+      },
+      "execution_and_formula_correct": {
+        "gained": 3,
+        "lost": 12,
+        "gained_ids": [
+          "TATQA/d9c619a5-75b7-491d-a5b5-8ce728986ad9/8c9a46b7-7b89-491d-89e6-6c2e96905e3f",
+          "TATQA/f236fdd6-92a6-4501-bd35-c28104b49dcd/b6155181-30bb-4bce-8cae-c8468e863742",
+          "TATQA/fd13730d-d76c-4203-a892-0dbf6a83ad26/931e2dbd-7253-4670-be5b-d2d08029629f"
+        ],
+        "lost_ids": [
+          "TATQA/0142d0c2-3f8c-4d3c-b3a8-b3a7b8f8cf22/a62a3fd2-2f10-413b-9881-cf1efabaed1c",
+          "TATQA/0825f0b4-69a4-43e9-a0f1-63cb41401a36/a17c609e-845e-4311-81ac-880e7b39c44f",
+          "TATQA/603765c5-9aac-4c93-aecb-fd0a94787c25/ee104d96-41bf-41f3-b85e-7c4cb6530594",
+          "TATQA/9ecc5c39-0f22-4c56-bb0f-4253239130c3/8b938f73-ba98-4448-9b96-8220759a92f1",
+          "TATQA/a096539a-da82-4926-8a33-c6218a886d79/59129532-1722-4ef7-946e-bff584968260",
+          "TATQA/a3427789-1ded-48f0-a1fa-d12f23ac7d59/0fefb51c-a0c0-4842-9c4e-557309c87502",
+          "TATQA/ac6c3b86-d8e3-46f6-a73b-409fe18b4e5d/460929d2-9916-4f46-a335-894a04750b5f",
+          "TATQA/bbe1e266-d230-4559-bdfb-d74677fc5775/bd9d571d-adc0-47a9-9dd3-d12ed5a1c1a6",
+          "TATQA/df68e0e5-cf16-407e-994a-8d68e5dad87f/4dc57fb1-018b-4d84-b71f-c93de92839b9",
+          "TATQA/e2ba439f-f1d1-4281-b8af-3a5ba3f61b95/9746a649-9bb7-4694-9408-fa4b88f45a32",
+          "TATQA/f6d54f3c-5b39-493c-add7-acd090223c7f/b5096178-b58b-4681-9385-81255b1fbc89",
+          "TATQA/f7182ea8-ae18-4fca-b735-717c6073ca55/774dd35d-4e84-4d49-b18d-248f7b019e70"
+        ]
+      },
+      "greedy_execution_correct": {
+        "gained": 5,
+        "lost": 10,
+        "gained_ids": [
+          "TATQA/a8070fd9-a937-415d-a051-c37d800a1e47/df902f50-0e45-4986-8dbc-d34c984be1a8",
+          "TATQA/d9c619a5-75b7-491d-a5b5-8ce728986ad9/8c9a46b7-7b89-491d-89e6-6c2e96905e3f",
+          "TATQA/ee4536bf-1a58-4986-b749-72709006fe3e/da71bde8-a6cf-4123-a62b-2514ca048508",
+          "TATQA/f236fdd6-92a6-4501-bd35-c28104b49dcd/b6155181-30bb-4bce-8cae-c8468e863742",
+          "TATQA/fd13730d-d76c-4203-a892-0dbf6a83ad26/931e2dbd-7253-4670-be5b-d2d08029629f"
+        ],
+        "lost_ids": [
+          "TATQA/0825f0b4-69a4-43e9-a0f1-63cb41401a36/a17c609e-845e-4311-81ac-880e7b39c44f",
+          "TATQA/603765c5-9aac-4c93-aecb-fd0a94787c25/ee104d96-41bf-41f3-b85e-7c4cb6530594",
+          "TATQA/9ecc5c39-0f22-4c56-bb0f-4253239130c3/8b938f73-ba98-4448-9b96-8220759a92f1",
+          "TATQA/a096539a-da82-4926-8a33-c6218a886d79/59129532-1722-4ef7-946e-bff584968260",
+          "TATQA/a3427789-1ded-48f0-a1fa-d12f23ac7d59/0fefb51c-a0c0-4842-9c4e-557309c87502",
+          "TATQA/ac6c3b86-d8e3-46f6-a73b-409fe18b4e5d/460929d2-9916-4f46-a335-894a04750b5f",
+          "TATQA/bbe1e266-d230-4559-bdfb-d74677fc5775/bd9d571d-adc0-47a9-9dd3-d12ed5a1c1a6",
+          "TATQA/df68e0e5-cf16-407e-994a-8d68e5dad87f/4dc57fb1-018b-4d84-b71f-c93de92839b9",
+          "TATQA/e2ba439f-f1d1-4281-b8af-3a5ba3f61b95/9746a649-9bb7-4694-9408-fa4b88f45a32",
+          "TATQA/f6d54f3c-5b39-493c-add7-acd090223c7f/b5096178-b58b-4681-9385-81255b1fbc89"
+        ]
+      },
+      "greedy_execution_and_formula_correct": {
+        "gained": 3,
+        "lost": 12,
+        "gained_ids": [
+          "TATQA/d9c619a5-75b7-491d-a5b5-8ce728986ad9/8c9a46b7-7b89-491d-89e6-6c2e96905e3f",
+          "TATQA/f236fdd6-92a6-4501-bd35-c28104b49dcd/b6155181-30bb-4bce-8cae-c8468e863742",
+          "TATQA/fd13730d-d76c-4203-a892-0dbf6a83ad26/931e2dbd-7253-4670-be5b-d2d08029629f"
+        ],
+        "lost_ids": [
+          "TATQA/0142d0c2-3f8c-4d3c-b3a8-b3a7b8f8cf22/a62a3fd2-2f10-413b-9881-cf1efabaed1c",
+          "TATQA/0825f0b4-69a4-43e9-a0f1-63cb41401a36/a17c609e-845e-4311-81ac-880e7b39c44f",
+          "TATQA/603765c5-9aac-4c93-aecb-fd0a94787c25/ee104d96-41bf-41f3-b85e-7c4cb6530594",
+          "TATQA/9ecc5c39-0f22-4c56-bb0f-4253239130c3/8b938f73-ba98-4448-9b96-8220759a92f1",
+          "TATQA/a096539a-da82-4926-8a33-c6218a886d79/59129532-1722-4ef7-946e-bff584968260",
+          "TATQA/a3427789-1ded-48f0-a1fa-d12f23ac7d59/0fefb51c-a0c0-4842-9c4e-557309c87502",
+          "TATQA/ac6c3b86-d8e3-46f6-a73b-409fe18b4e5d/460929d2-9916-4f46-a335-894a04750b5f",
+          "TATQA/bbe1e266-d230-4559-bdfb-d74677fc5775/bd9d571d-adc0-47a9-9dd3-d12ed5a1c1a6",
+          "TATQA/df68e0e5-cf16-407e-994a-8d68e5dad87f/4dc57fb1-018b-4d84-b71f-c93de92839b9",
+          "TATQA/e2ba439f-f1d1-4281-b8af-3a5ba3f61b95/9746a649-9bb7-4694-9408-fa4b88f45a32",
+          "TATQA/f6d54f3c-5b39-493c-add7-acd090223c7f/b5096178-b58b-4681-9385-81255b1fbc89",
+          "TATQA/f7182ea8-ae18-4fca-b735-717c6073ca55/774dd35d-4e84-4d49-b18d-248f7b019e70"
+        ]
+      },
+      "displayed_percent_correct": {
+        "gained": 5,
+        "lost": 10,
+        "gained_ids": [
+          "TATQA/a8070fd9-a937-415d-a051-c37d800a1e47/df902f50-0e45-4986-8dbc-d34c984be1a8",
+          "TATQA/d9c619a5-75b7-491d-a5b5-8ce728986ad9/8c9a46b7-7b89-491d-89e6-6c2e96905e3f",
+          "TATQA/ee4536bf-1a58-4986-b749-72709006fe3e/da71bde8-a6cf-4123-a62b-2514ca048508",
+          "TATQA/f236fdd6-92a6-4501-bd35-c28104b49dcd/b6155181-30bb-4bce-8cae-c8468e863742",
+          "TATQA/fd13730d-d76c-4203-a892-0dbf6a83ad26/931e2dbd-7253-4670-be5b-d2d08029629f"
+        ],
+        "lost_ids": [
+          "TATQA/0825f0b4-69a4-43e9-a0f1-63cb41401a36/a17c609e-845e-4311-81ac-880e7b39c44f",
+          "TATQA/603765c5-9aac-4c93-aecb-fd0a94787c25/ee104d96-41bf-41f3-b85e-7c4cb6530594",
+          "TATQA/9ecc5c39-0f22-4c56-bb0f-4253239130c3/8b938f73-ba98-4448-9b96-8220759a92f1",
+          "TATQA/a096539a-da82-4926-8a33-c6218a886d79/59129532-1722-4ef7-946e-bff584968260",
+          "TATQA/a3427789-1ded-48f0-a1fa-d12f23ac7d59/0fefb51c-a0c0-4842-9c4e-557309c87502",
+          "TATQA/ac6c3b86-d8e3-46f6-a73b-409fe18b4e5d/460929d2-9916-4f46-a335-894a04750b5f",
+          "TATQA/bbe1e266-d230-4559-bdfb-d74677fc5775/bd9d571d-adc0-47a9-9dd3-d12ed5a1c1a6",
+          "TATQA/df68e0e5-cf16-407e-994a-8d68e5dad87f/4dc57fb1-018b-4d84-b71f-c93de92839b9",
+          "TATQA/e2ba439f-f1d1-4281-b8af-3a5ba3f61b95/9746a649-9bb7-4694-9408-fa4b88f45a32",
+          "TATQA/f6d54f3c-5b39-493c-add7-acd090223c7f/b5096178-b58b-4681-9385-81255b1fbc89"
+        ]
+      }
+    },
+    "control_to_augmented": {
+      "any_equivalent_candidate": {
+        "gained": 1,
+        "lost": 0,
+        "gained_ids": [
+          "TATQA/e6c3dce7-1f27-4646-9495-395040c4f2ed/9ab4b2e8-f96e-4d6d-b58e-31b51f6a2a89"
+        ],
+        "lost_ids": []
+      },
+      "top_k_equivalent_candidate": {
+        "gained": 1,
+        "lost": 3,
+        "gained_ids": [
+          "TATQA/e6c3dce7-1f27-4646-9495-395040c4f2ed/9ab4b2e8-f96e-4d6d-b58e-31b51f6a2a89"
+        ],
+        "lost_ids": [
+          "TATQA/97a0d99a-feef-41ed-baaa-960b59d23b89/770a106c-25e7-4ca2-9143-8d3f4e92f188",
+          "TATQA/df68e0e5-cf16-407e-994a-8d68e5dad87f/4dc57fb1-018b-4d84-b71f-c93de92839b9",
+          "TATQA/fa0ed823-f4a8-4063-b895-a517f9447dad/105c42a0-d75f-42d7-9809-41bfe373782f"
+        ]
+      },
+      "execution_correct": {
+        "gained": 6,
+        "lost": 11,
+        "gained_ids": [
+          "TATQA/861ec14b-84ef-4ad8-8326-9910e9acd392/e474d265-184e-407c-a961-a7e398a0a1fc",
+          "TATQA/a1b216be-dfad-406d-8082-6e85ccde7d52/cbde27b6-5c33-4d93-a59b-b0881a27da1f",
+          "TATQA/a8070fd9-a937-415d-a051-c37d800a1e47/df902f50-0e45-4986-8dbc-d34c984be1a8",
+          "TATQA/d9c619a5-75b7-491d-a5b5-8ce728986ad9/8c9a46b7-7b89-491d-89e6-6c2e96905e3f",
+          "TATQA/ee4536bf-1a58-4986-b749-72709006fe3e/da71bde8-a6cf-4123-a62b-2514ca048508",
+          "TATQA/f236fdd6-92a6-4501-bd35-c28104b49dcd/b6155181-30bb-4bce-8cae-c8468e863742"
+        ],
+        "lost_ids": [
+          "TATQA/0825f0b4-69a4-43e9-a0f1-63cb41401a36/a17c609e-845e-4311-81ac-880e7b39c44f",
+          "TATQA/603765c5-9aac-4c93-aecb-fd0a94787c25/ee104d96-41bf-41f3-b85e-7c4cb6530594",
+          "TATQA/9ecc5c39-0f22-4c56-bb0f-4253239130c3/8b938f73-ba98-4448-9b96-8220759a92f1",
+          "TATQA/a096539a-da82-4926-8a33-c6218a886d79/59129532-1722-4ef7-946e-bff584968260",
+          "TATQA/a3427789-1ded-48f0-a1fa-d12f23ac7d59/0fefb51c-a0c0-4842-9c4e-557309c87502",
+          "TATQA/ac6c3b86-d8e3-46f6-a73b-409fe18b4e5d/460929d2-9916-4f46-a335-894a04750b5f",
+          "TATQA/bbe1e266-d230-4559-bdfb-d74677fc5775/bd9d571d-adc0-47a9-9dd3-d12ed5a1c1a6",
+          "TATQA/df68e0e5-cf16-407e-994a-8d68e5dad87f/4dc57fb1-018b-4d84-b71f-c93de92839b9",
+          "TATQA/e2ba439f-f1d1-4281-b8af-3a5ba3f61b95/9746a649-9bb7-4694-9408-fa4b88f45a32",
+          "TATQA/f6d54f3c-5b39-493c-add7-acd090223c7f/b5096178-b58b-4681-9385-81255b1fbc89",
+          "TATQA/fa0ed823-f4a8-4063-b895-a517f9447dad/105c42a0-d75f-42d7-9809-41bfe373782f"
+        ]
+      },
+      "execution_and_formula_correct": {
+        "gained": 4,
+        "lost": 13,
+        "gained_ids": [
+          "TATQA/861ec14b-84ef-4ad8-8326-9910e9acd392/e474d265-184e-407c-a961-a7e398a0a1fc",
+          "TATQA/a1b216be-dfad-406d-8082-6e85ccde7d52/cbde27b6-5c33-4d93-a59b-b0881a27da1f",
+          "TATQA/d9c619a5-75b7-491d-a5b5-8ce728986ad9/8c9a46b7-7b89-491d-89e6-6c2e96905e3f",
+          "TATQA/f236fdd6-92a6-4501-bd35-c28104b49dcd/b6155181-30bb-4bce-8cae-c8468e863742"
+        ],
+        "lost_ids": [
+          "TATQA/0142d0c2-3f8c-4d3c-b3a8-b3a7b8f8cf22/a62a3fd2-2f10-413b-9881-cf1efabaed1c",
+          "TATQA/0825f0b4-69a4-43e9-a0f1-63cb41401a36/a17c609e-845e-4311-81ac-880e7b39c44f",
+          "TATQA/603765c5-9aac-4c93-aecb-fd0a94787c25/ee104d96-41bf-41f3-b85e-7c4cb6530594",
+          "TATQA/9ecc5c39-0f22-4c56-bb0f-4253239130c3/8b938f73-ba98-4448-9b96-8220759a92f1",
+          "TATQA/a096539a-da82-4926-8a33-c6218a886d79/59129532-1722-4ef7-946e-bff584968260",
+          "TATQA/a3427789-1ded-48f0-a1fa-d12f23ac7d59/0fefb51c-a0c0-4842-9c4e-557309c87502",
+          "TATQA/ac6c3b86-d8e3-46f6-a73b-409fe18b4e5d/460929d2-9916-4f46-a335-894a04750b5f",
+          "TATQA/bbe1e266-d230-4559-bdfb-d74677fc5775/bd9d571d-adc0-47a9-9dd3-d12ed5a1c1a6",
+          "TATQA/df68e0e5-cf16-407e-994a-8d68e5dad87f/4dc57fb1-018b-4d84-b71f-c93de92839b9",
+          "TATQA/e2ba439f-f1d1-4281-b8af-3a5ba3f61b95/9746a649-9bb7-4694-9408-fa4b88f45a32",
+          "TATQA/f6d54f3c-5b39-493c-add7-acd090223c7f/b5096178-b58b-4681-9385-81255b1fbc89",
+          "TATQA/f7182ea8-ae18-4fca-b735-717c6073ca55/774dd35d-4e84-4d49-b18d-248f7b019e70",
+          "TATQA/fa0ed823-f4a8-4063-b895-a517f9447dad/105c42a0-d75f-42d7-9809-41bfe373782f"
+        ]
+      },
+      "greedy_execution_correct": {
+        "gained": 6,
+        "lost": 11,
+        "gained_ids": [
+          "TATQA/861ec14b-84ef-4ad8-8326-9910e9acd392/e474d265-184e-407c-a961-a7e398a0a1fc",
+          "TATQA/a1b216be-dfad-406d-8082-6e85ccde7d52/cbde27b6-5c33-4d93-a59b-b0881a27da1f",
+          "TATQA/a8070fd9-a937-415d-a051-c37d800a1e47/df902f50-0e45-4986-8dbc-d34c984be1a8",
+          "TATQA/d9c619a5-75b7-491d-a5b5-8ce728986ad9/8c9a46b7-7b89-491d-89e6-6c2e96905e3f",
+          "TATQA/ee4536bf-1a58-4986-b749-72709006fe3e/da71bde8-a6cf-4123-a62b-2514ca048508",
+          "TATQA/f236fdd6-92a6-4501-bd35-c28104b49dcd/b6155181-30bb-4bce-8cae-c8468e863742"
+        ],
+        "lost_ids": [
+          "TATQA/0825f0b4-69a4-43e9-a0f1-63cb41401a36/a17c609e-845e-4311-81ac-880e7b39c44f",
+          "TATQA/603765c5-9aac-4c93-aecb-fd0a94787c25/ee104d96-41bf-41f3-b85e-7c4cb6530594",
+          "TATQA/9ecc5c39-0f22-4c56-bb0f-4253239130c3/8b938f73-ba98-4448-9b96-8220759a92f1",
+          "TATQA/a096539a-da82-4926-8a33-c6218a886d79/59129532-1722-4ef7-946e-bff584968260",
+          "TATQA/a3427789-1ded-48f0-a1fa-d12f23ac7d59/0fefb51c-a0c0-4842-9c4e-557309c87502",
+          "TATQA/ac6c3b86-d8e3-46f6-a73b-409fe18b4e5d/460929d2-9916-4f46-a335-894a04750b5f",
+          "TATQA/bbe1e266-d230-4559-bdfb-d74677fc5775/bd9d571d-adc0-47a9-9dd3-d12ed5a1c1a6",
+          "TATQA/df68e0e5-cf16-407e-994a-8d68e5dad87f/4dc57fb1-018b-4d84-b71f-c93de92839b9",
+          "TATQA/e2ba439f-f1d1-4281-b8af-3a5ba3f61b95/9746a649-9bb7-4694-9408-fa4b88f45a32",
+          "TATQA/f6d54f3c-5b39-493c-add7-acd090223c7f/b5096178-b58b-4681-9385-81255b1fbc89",
+          "TATQA/fa0ed823-f4a8-4063-b895-a517f9447dad/105c42a0-d75f-42d7-9809-41bfe373782f"
+        ]
+      },
+      "greedy_execution_and_formula_correct": {
+        "gained": 4,
+        "lost": 13,
+        "gained_ids": [
+          "TATQA/861ec14b-84ef-4ad8-8326-9910e9acd392/e474d265-184e-407c-a961-a7e398a0a1fc",
+          "TATQA/a1b216be-dfad-406d-8082-6e85ccde7d52/cbde27b6-5c33-4d93-a59b-b0881a27da1f",
+          "TATQA/d9c619a5-75b7-491d-a5b5-8ce728986ad9/8c9a46b7-7b89-491d-89e6-6c2e96905e3f",
+          "TATQA/f236fdd6-92a6-4501-bd35-c28104b49dcd/b6155181-30bb-4bce-8cae-c8468e863742"
+        ],
+        "lost_ids": [
+          "TATQA/0142d0c2-3f8c-4d3c-b3a8-b3a7b8f8cf22/a62a3fd2-2f10-413b-9881-cf1efabaed1c",
+          "TATQA/0825f0b4-69a4-43e9-a0f1-63cb41401a36/a17c609e-845e-4311-81ac-880e7b39c44f",
+          "TATQA/603765c5-9aac-4c93-aecb-fd0a94787c25/ee104d96-41bf-41f3-b85e-7c4cb6530594",
+          "TATQA/9ecc5c39-0f22-4c56-bb0f-4253239130c3/8b938f73-ba98-4448-9b96-8220759a92f1",
+          "TATQA/a096539a-da82-4926-8a33-c6218a886d79/59129532-1722-4ef7-946e-bff584968260",
+          "TATQA/a3427789-1ded-48f0-a1fa-d12f23ac7d59/0fefb51c-a0c0-4842-9c4e-557309c87502",
+          "TATQA/ac6c3b86-d8e3-46f6-a73b-409fe18b4e5d/460929d2-9916-4f46-a335-894a04750b5f",
+          "TATQA/bbe1e266-d230-4559-bdfb-d74677fc5775/bd9d571d-adc0-47a9-9dd3-d12ed5a1c1a6",
+          "TATQA/df68e0e5-cf16-407e-994a-8d68e5dad87f/4dc57fb1-018b-4d84-b71f-c93de92839b9",
+          "TATQA/e2ba439f-f1d1-4281-b8af-3a5ba3f61b95/9746a649-9bb7-4694-9408-fa4b88f45a32",
+          "TATQA/f6d54f3c-5b39-493c-add7-acd090223c7f/b5096178-b58b-4681-9385-81255b1fbc89",
+          "TATQA/f7182ea8-ae18-4fca-b735-717c6073ca55/774dd35d-4e84-4d49-b18d-248f7b019e70",
+          "TATQA/fa0ed823-f4a8-4063-b895-a517f9447dad/105c42a0-d75f-42d7-9809-41bfe373782f"
+        ]
+      },
+      "displayed_percent_correct": {
+        "gained": 6,
+        "lost": 11,
+        "gained_ids": [
+          "TATQA/861ec14b-84ef-4ad8-8326-9910e9acd392/e474d265-184e-407c-a961-a7e398a0a1fc",
+          "TATQA/a1b216be-dfad-406d-8082-6e85ccde7d52/cbde27b6-5c33-4d93-a59b-b0881a27da1f",
+          "TATQA/a8070fd9-a937-415d-a051-c37d800a1e47/df902f50-0e45-4986-8dbc-d34c984be1a8",
+          "TATQA/d9c619a5-75b7-491d-a5b5-8ce728986ad9/8c9a46b7-7b89-491d-89e6-6c2e96905e3f",
+          "TATQA/ee4536bf-1a58-4986-b749-72709006fe3e/da71bde8-a6cf-4123-a62b-2514ca048508",
+          "TATQA/f236fdd6-92a6-4501-bd35-c28104b49dcd/b6155181-30bb-4bce-8cae-c8468e863742"
+        ],
+        "lost_ids": [
+          "TATQA/0825f0b4-69a4-43e9-a0f1-63cb41401a36/a17c609e-845e-4311-81ac-880e7b39c44f",
+          "TATQA/603765c5-9aac-4c93-aecb-fd0a94787c25/ee104d96-41bf-41f3-b85e-7c4cb6530594",
+          "TATQA/9ecc5c39-0f22-4c56-bb0f-4253239130c3/8b938f73-ba98-4448-9b96-8220759a92f1",
+          "TATQA/a096539a-da82-4926-8a33-c6218a886d79/59129532-1722-4ef7-946e-bff584968260",
+          "TATQA/a3427789-1ded-48f0-a1fa-d12f23ac7d59/0fefb51c-a0c0-4842-9c4e-557309c87502",
+          "TATQA/ac6c3b86-d8e3-46f6-a73b-409fe18b4e5d/460929d2-9916-4f46-a335-894a04750b5f",
+          "TATQA/bbe1e266-d230-4559-bdfb-d74677fc5775/bd9d571d-adc0-47a9-9dd3-d12ed5a1c1a6",
+          "TATQA/df68e0e5-cf16-407e-994a-8d68e5dad87f/4dc57fb1-018b-4d84-b71f-c93de92839b9",
+          "TATQA/e2ba439f-f1d1-4281-b8af-3a5ba3f61b95/9746a649-9bb7-4694-9408-fa4b88f45a32",
+          "TATQA/f6d54f3c-5b39-493c-add7-acd090223c7f/b5096178-b58b-4681-9385-81255b1fbc89",
+          "TATQA/fa0ed823-f4a8-4063-b895-a517f9447dad/105c42a0-d75f-42d7-9809-41bfe373782f"
+        ]
+      }
+    }
+  },
+  "by_reference_steps": {
+    "current": {
+      "2": {
+        "any_equivalent_candidate": 116,
+        "top_k_equivalent_candidate": 114,
+        "execution_correct": 105,
+        "execution_and_formula_correct": 104,
+        "greedy_execution_correct": 105,
+        "greedy_execution_and_formula_correct": 104,
+        "questions": 120,
+        "numeric_candidate_available": 117,
+        "equivalent_proposed_but_missed": 12,
+        "no_equivalent_proposal": 4,
+        "errors": {
+          "correct": 105,
+          "operands": 12,
+          "order": 3
+        },
+        "mean_candidate_count": 36.48,
+        "median_candidate_count": 36.0,
+        "p95_ms": 33.78913500055205,
+        "displayed_percent_correct": 105
+      }
+    },
+    "control": {
+      "2": {
+        "any_equivalent_candidate": 116,
+        "top_k_equivalent_candidate": 113,
+        "execution_correct": 105,
+        "execution_and_formula_correct": 104,
+        "greedy_execution_correct": 105,
+        "greedy_execution_and_formula_correct": 104,
+        "questions": 120,
+        "numeric_candidate_available": 117,
+        "equivalent_proposed_but_missed": 12,
+        "no_equivalent_proposal": 4,
+        "errors": {
+          "correct": 105,
+          "operands": 11,
+          "order": 3,
+          "operation": 1
+        },
+        "mean_candidate_count": 36.62,
+        "median_candidate_count": 36.0,
+        "p95_ms": 34.73612501111347,
+        "displayed_percent_correct": 105
+      }
+    },
+    "augmented": {
+      "2": {
+        "any_equivalent_candidate": 117,
+        "top_k_equivalent_candidate": 111,
+        "execution_correct": 100,
+        "execution_and_formula_correct": 95,
+        "greedy_execution_correct": 100,
+        "greedy_execution_and_formula_correct": 95,
+        "questions": 120,
+        "numeric_candidate_available": 118,
+        "equivalent_proposed_but_missed": 22,
+        "no_equivalent_proposal": 3,
+        "errors": {
+          "correct": 100,
+          "mixed": 12,
+          "operation": 7,
+          "order": 1
+        },
+        "mean_candidate_count": 51.21,
+        "median_candidate_count": 52.0,
+        "p95_ms": 39.83328501635697,
+        "displayed_percent_correct": 100
+      }
+    }
+  },
+  "question_count": 120,
+  "table_count": 120,
+  "max_matched_top_k": 10,
+  "questions_with_less_than_k": 3,
+  "verifier_margin": 3,
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "repetitions": 3,
+  "file_sha256": {
+    "current": "79363afd587bcbd349550f8546c5ff6f4fff35e41687a54b75a3bcd7a3fcd18c",
+    "control": "ab22bd53750fbed3193fd9473836b1034e58de9f496eda1a11cd68488b63c875",
+    "augmented": "3ecaafa90bcc05cd98d821d9e469cc67a0d0bd50c75423eef67cc79e9be963ee",
+    "ids": "e5602cc02f218360652a8a5e0db0f2fe3b044f955524f9e2a13e178fd8039417",
+    "external": "025943262fd6224496e43816225f5c93e347e2ff48de22e37ac96d2a721523c7",
+    "training_split": "34fe065c625f177e7e382b107d498a74713e916d9ee1dc326f36f615da9afa71",
+    "verifier": "4f835982724797e5ec467cee06e1e23380612ec61a9456087447c6e817c11298"
+  },
+  "selection": "Frozen numeric verifier; stable generation order for score ties"
+}

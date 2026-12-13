@@ -1,0 +1,178 @@
+{
+  "seed": 73189,
+  "repetitions": 50000,
+  "questions": 189,
+  "unit": "table",
+  "estimand": "paired question-weighted accuracy difference in percentage points",
+  "comparisons": {
+    "control_minus_current": {
+      "any_equivalent_candidate": {
+        "change_pp": 10.582,
+        "ci95_pp": [
+          6.349,
+          15.344
+        ],
+        "reports_positive": 20,
+        "reports_negative": 0
+      },
+      "top_k_equivalent_candidate": {
+        "change_pp": 12.169,
+        "ci95_pp": [
+          7.407,
+          16.931
+        ],
+        "reports_positive": 24,
+        "reports_negative": 1
+      },
+      "execution_correct": {
+        "change_pp": 13.757,
+        "ci95_pp": [
+          6.878,
+          20.635
+        ],
+        "reports_positive": 38,
+        "reports_negative": 12
+      },
+      "execution_and_formula_correct": {
+        "change_pp": 18.519,
+        "ci95_pp": [
+          12.698,
+          24.868
+        ],
+        "reports_positive": 38,
+        "reports_negative": 3
+      },
+      "greedy_execution_correct": {
+        "change_pp": 13.757,
+        "ci95_pp": [
+          6.878,
+          20.635
+        ],
+        "reports_positive": 38,
+        "reports_negative": 12
+      },
+      "greedy_execution_and_formula_correct": {
+        "change_pp": 18.519,
+        "ci95_pp": [
+          12.698,
+          24.868
+        ],
+        "reports_positive": 38,
+        "reports_negative": 3
+      }
+    },
+    "augmented_minus_current": {
+      "any_equivalent_candidate": {
+        "change_pp": 12.169,
+        "ci95_pp": [
+          6.349,
+          17.989
+        ],
+        "reports_positive": 29,
+        "reports_negative": 6
+      },
+      "top_k_equivalent_candidate": {
+        "change_pp": 12.698,
+        "ci95_pp": [
+          6.878,
+          18.519
+        ],
+        "reports_positive": 30,
+        "reports_negative": 6
+      },
+      "execution_correct": {
+        "change_pp": -0.529,
+        "ci95_pp": [
+          -8.995,
+          7.937
+        ],
+        "reports_positive": 34,
+        "reports_negative": 35
+      },
+      "execution_and_formula_correct": {
+        "change_pp": 2.646,
+        "ci95_pp": [
+          -5.82,
+          11.111
+        ],
+        "reports_positive": 34,
+        "reports_negative": 29
+      },
+      "greedy_execution_correct": {
+        "change_pp": -1.058,
+        "ci95_pp": [
+          -9.524,
+          7.407
+        ],
+        "reports_positive": 33,
+        "reports_negative": 35
+      },
+      "greedy_execution_and_formula_correct": {
+        "change_pp": 2.116,
+        "ci95_pp": [
+          -5.82,
+          10.582
+        ],
+        "reports_positive": 33,
+        "reports_negative": 29
+      }
+    },
+    "augmented_minus_control": {
+      "any_equivalent_candidate": {
+        "change_pp": 1.587,
+        "ci95_pp": [
+          -4.233,
+          7.407
+        ],
+        "reports_positive": 17,
+        "reports_negative": 14
+      },
+      "top_k_equivalent_candidate": {
+        "change_pp": 0.529,
+        "ci95_pp": [
+          -5.291,
+          6.349
+        ],
+        "reports_positive": 17,
+        "reports_negative": 16
+      },
+      "execution_correct": {
+        "change_pp": -14.286,
+        "ci95_pp": [
+          -22.751,
+          -5.82
+        ],
+        "reports_positive": 20,
+        "reports_negative": 47
+      },
+      "execution_and_formula_correct": {
+        "change_pp": -15.873,
+        "ci95_pp": [
+          -23.81,
+          -7.937
+        ],
+        "reports_positive": 17,
+        "reports_negative": 47
+      },
+      "greedy_execution_correct": {
+        "change_pp": -14.815,
+        "ci95_pp": [
+          -23.28,
+          -6.349
+        ],
+        "reports_positive": 20,
+        "reports_negative": 48
+      },
+      "greedy_execution_and_formula_correct": {
+        "change_pp": -16.402,
+        "ci95_pp": [
+          -24.339,
+          -8.466
+        ],
+        "reports_positive": 17,
+        "reports_negative": 48
+      }
+    }
+  },
+  "tables": 189
+}

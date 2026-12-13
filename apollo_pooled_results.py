@@ -88,6 +88,7 @@ def summarize():
         counts["p95_ms"] = quantiles([median(r["trials_ms"]) for r in rows], n=100, method="inclusive")[94]
         counts["mean_candidates"] = mean(r["candidate_count"] for r in rows)
         counts["median_candidates"] = median(r["candidate_count"] for r in rows)
+        counts["selected_first_program"] = sum(r["selected_rank_in_generation_order"] == 1 for r in rows)
         metrics[arm] = counts
         for group in sorted({families[r["id"]]["family"] for r in rows}):
             subset = [r for r in rows if families[r["id"]]["family"] == group]

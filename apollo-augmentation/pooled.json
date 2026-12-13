@@ -1,0 +1,203 @@
+{
+  "questions": 309,
+  "distinct_tables": 309,
+  "reference_steps": {
+    "2": 250,
+    "5": 14,
+    "3": 35,
+    "4": 9,
+    "9": 1
+  },
+  "cohorts": {
+    "external-multistep": 120,
+    "external-confirmation": 189
+  },
+  "variants": {
+    "current": {
+      "any_equivalent_candidate": 160,
+      "top_k_equivalent_candidate": 152,
+      "execution_correct": 76,
+      "execution_and_formula_correct": 56,
+      "greedy_execution_and_formula_correct": 56,
+      "p95_ms": 47.708159987814724,
+      "mean_candidates": 53.300970873786405,
+      "median_candidates": 49,
+      "selected_first_program": 306
+    },
+    "control": {
+      "any_equivalent_candidate": 193,
+      "top_k_equivalent_candidate": 186,
+      "execution_correct": 122,
+      "execution_and_formula_correct": 116,
+      "greedy_execution_and_formula_correct": 116,
+      "p95_ms": 30.378799990285188,
+      "mean_candidates": 50.58576051779935,
+      "median_candidates": 48,
+      "selected_first_program": 309
+    },
+    "augmented": {
+      "any_equivalent_candidate": 195,
+      "top_k_equivalent_candidate": 189,
+      "execution_correct": 84,
+      "execution_and_formula_correct": 75,
+      "greedy_execution_and_formula_correct": 74,
+      "p95_ms": 47.304719989188015,
+      "mean_candidates": 53.737864077669904,
+      "median_candidates": 49,
+      "selected_first_program": 308
+    }
+  },
+  "by_reference_family": {
+    "arithmetic_mean": {
+      "current": {
+        "questions": 264,
+        "any_equivalent_candidate": 158,
+        "top_k_equivalent_candidate": 150,
+        "execution_correct": 74,
+        "execution_and_formula_correct": 54,
+        "greedy_execution_and_formula_correct": 54
+      },
+      "control": {
+        "questions": 264,
+        "any_equivalent_candidate": 190,
+        "top_k_equivalent_candidate": 183,
+        "execution_correct": 120,
+        "execution_and_formula_correct": 114,
+        "greedy_execution_and_formula_correct": 114
+      },
+      "augmented": {
+        "questions": 264,
+        "any_equivalent_candidate": 194,
+        "top_k_equivalent_candidate": 188,
+        "execution_correct": 84,
+        "execution_and_formula_correct": 75,
+        "greedy_execution_and_formula_correct": 74
+      }
+    },
+    "other": {
+      "current": {
+        "questions": 45,
+        "any_equivalent_candidate": 2,
+        "top_k_equivalent_candidate": 2,
+        "execution_correct": 2,
+        "execution_and_formula_correct": 2,
+        "greedy_execution_and_formula_correct": 2
+      },
+      "control": {
+        "questions": 45,
+        "any_equivalent_candidate": 3,
+        "top_k_equivalent_candidate": 3,
+        "execution_correct": 2,
+        "execution_and_formula_correct": 2,
+        "greedy_execution_and_formula_correct": 2
+      },
+      "augmented": {
+        "questions": 45,
+        "any_equivalent_candidate": 1,
+        "top_k_equivalent_candidate": 1,
+        "execution_correct": 0,
+        "execution_and_formula_correct": 0,
+        "greedy_execution_and_formula_correct": 0
+      }
+    }
+  },
+  "paired": {
+    "augmented_minus_current": {
+      "any_equivalent_candidate": {
+        "gained": 44,
+        "lost": 9,
+        "change_pp": 11.326860841423947,
+        "ci95_pp": [
+          7.119741100323624,
+          15.857605177993527
+        ]
+      },
+      "top_k_equivalent_candidate": {
+        "gained": 46,
+        "lost": 9,
+        "change_pp": 11.974110032362459,
+        "ci95_pp": [
+          7.44336569579288,
+          16.50485436893204
+        ]
+      },
+      "execution_correct": {
+        "gained": 59,
+        "lost": 51,
+        "change_pp": 2.588996763754045,
+        "ci95_pp": [
+          -3.883495145631068,
+          9.385113268608414
+        ]
+      },
+      "execution_and_formula_correct": {
+        "gained": 58,
+        "lost": 39,
+        "change_pp": 6.148867313915858,
+        "ci95_pp": [
+          0.0,
+          12.297734627831716
+        ]
+      },
+      "greedy_execution_and_formula_correct": {
+        "gained": 57,
+        "lost": 39,
+        "change_pp": 5.825242718446602,
+        "ci95_pp": [
+          -0.32362459546925565,
+          11.974110032362459
+        ]
+      }
+    },
+    "augmented_minus_control": {
+      "any_equivalent_candidate": {
+        "gained": 24,
+        "lost": 22,
+        "change_pp": 0.6472491909385113,
+        "ci95_pp": [
+          -3.559870550161812,
+          4.854368932038835
+        ]
+      },
+      "top_k_equivalent_candidate": {
+        "gained": 25,
+        "lost": 22,
+        "change_pp": 0.970873786407767,
+        "ci95_pp": [
+          -3.236245954692557,
+          5.17799352750809
+        ]
+      },
+      "execution_correct": {
+        "gained": 32,
+        "lost": 70,
+        "change_pp": -12.297734627831716,
+        "ci95_pp": [
+          -18.446601941747574,
+          -6.148867313915858
+        ]
+      },
+      "execution_and_formula_correct": {
+        "gained": 28,
+        "lost": 69,
+        "change_pp": -13.268608414239482,
+        "ci95_pp": [
+          -19.41747572815534,
+          -7.119741100323624
+        ]
+      },
+      "greedy_execution_and_formula_correct": {
+        "gained": 28,
+        "lost": 70,
+        "change_pp": -13.592233009708737,
+        "ci95_pp": [
+          -19.741100323624597,
+          -7.44336569579288
+        ]
+      }
+    }
+  },
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "bootstrap_draws": 50000,
+  "bootstrap_seed": 93156
+}

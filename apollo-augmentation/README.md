@@ -1,5 +1,29 @@
 # Training FinQANet on equivalent multi-step formulas
 
+## Results on 309 new questions
+
+Training on equivalent programs raised candidate coverage from 160 to 195 questions compared with the archived model. A retrain on the original targets already reached 193. That control produced 122 correct final values, compared with 84 after augmentation. The archived system produced 76. All three used the same frozen numeric verifier.
+
+| Generator | At least one equivalent candidate | Correct final value | Correct final value and formula | End-to-end p95 |
+|---|---:|---:|---:|---:|
+| Archived current model | 160/309 | 76/309 | 56/309 | 47.71 ms |
+| Retrained, original formulas | 193/309 | 122/309 | 116/309 | 30.38 ms |
+| Retrained, equivalent formulas | 195/309 | 84/309 | 75/309 | 47.30 ms |
+
+Compared with the archive, augmentation added a correct candidate on 44 questions and lost it on nine. Final numeric accuracy gained 59 answers and lost 51. That net gain of eight came from nine more correct answers on the first 120 questions and one fewer on the 189-question confirmation set. Compared with the fresh control, augmentation gained 24 and lost 22 on candidate coverage and gained 32 and lost 70 on final numeric answers. The paired 95% interval for the coverage change against the control was −3.56 to +4.85 percentage points. For final numeric accuracy it was −18.45 to −6.15 points. Intervals resample tables within each cohort and describe uncertainty over questions in these runs. [Pooled counts, latency and intervals](pooled.json) · [First 120](external-multistep/summary.json) · [Further 189](external-confirmation/summary.json)
+
+On the 264 arithmetic means, the augmented generator offered an equivalent formula on 194 questions and returned 84 correct final values. On the 45 other calculations, it offered an equivalent formula once and returned zero correct values. The original-target retrain returned 120 correct means and two correct answers to the other calculations. With an equal budget of at most ten candidates per question, candidate coverage was 152 for the archived model, 186 for the control and 189 after augmentation. The verifier retained the augmented generator's first program in 308 of 309 cases. It had been trained using the archived model's candidates. [Per-family and matched-budget results](pooled.json)
+
+## Separate percentage-change challenge
+
+| Generator | At least one equivalent candidate | Correct final value | Correct final value and formula | End-to-end p95 |
+|---|---:|---:|---:|---:|
+| Archived current model | 116/120 | 105/120 | 104/120 | 33.79 ms |
+| Retrained, original formulas | 116/120 | 105/120 | 104/120 | 34.74 ms |
+| Retrained, equivalent formulas | 117/120 | 100/120 | 95/120 | 39.83 ms |
+
+The one-question increase in full-list coverage came with more candidates per question, about 51 after augmentation and 36 for the archive. Comparing the same budget of up to ten per question, coverage fell from 114 to 111. The augmented model gained five final numeric answers and lost ten relative to the archive. Its 100 numeric successes also matched the displayed signed percentage at two decimal places. The result gives little reason to replace the numeric verifier's current generator with the augmented checkpoint. The original-target retrain is a stronger comparator on the mean-heavy set and matches the archived model's percentage-change accuracy. [Paired predictions, counts and latency](external-percentage-change/summary.json)
+
 ## Experiment design
 
 Can changing the examples a generator learns from increase the chance that its candidate list contains a correct calculation? We adapt the target-program augmentation idea in APOLLO. Two algebraically equivalent calculations can use different intermediate steps. Training on both lets the generator learn another valid route from the same question and evidence. The original paper also studies retrieval and reinforcement learning. This experiment isolates supervised training with equivalent programs. [Sun et al., APOLLO, section 3.3](https://arxiv.org/html/2212.07249#S3.SS3)
