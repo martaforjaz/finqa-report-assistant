@@ -17,6 +17,7 @@ EXPORT = ROOT.parent / "tmp/apollo-multistep-finqa.json"
 MANIFEST = ROOT / "apollo-augmentation/new-multistep.json"
 CONFIRM_EXPORT = ROOT.parent / "tmp/apollo-confirmation-finqa.json"
 CONFIRM_MANIFEST = ROOT / "apollo-augmentation/new-confirmation.json"
+FAMILIES = ROOT / "apollo-augmentation/reference-families.json"
 SEED = 816193
 LIMIT = 120
 
@@ -73,6 +74,26 @@ def previous_data():
         for context in checked_source(path, digest):
             previous.add_tatqa(context)
     return previous
+
+
+def reference_family(item):
+    """Mark literal arithmetic means from the annotated expression tree only."""
+    tokens = program_tokenization(item["qa"]["program"])
+    terms = []
+    steps = [tokens[i:i+4] for i in range(0, len(tokens)-1,4)]
+    def leaf_count(arg):
+        if arg.startswith("#"):
+            return terms[int(arg[1:])]
+        return None if arg.startswith("const_") else 1
+    for op, a, b, _ in steps:
+        left, right = leaf_count(a), leaf_count(b)
+        terms.append(left+right if op == "add(" and left and right else None)
+    op, a, b, _ = steps[-1]
+    total = terms[int(a[1:])] if a.startswith("#") else None
+    arithmetic_mean = (op == "divide(" and total is not None and b == f"const_{total}"
+                       and all(step[0] == "add(" for step in steps[:-1]))
+    return dict(family="arithmetic_mean" if arithmetic_mean else "other",
+                reference_steps=len(steps), evidence_rows=len(item["qa"]["gold_inds"]))
 
 
 def main():
@@ -139,6 +160,8 @@ def main():
         meta_path.write_text(json.dumps(manifest, indent=2)+"\n",encoding="utf8")
         data_path.write_text(json.dumps(items),encoding="utf8")
         print(meta_path.name, len(items), dict(lengths))
+    family = {item["id"]: reference_family(item) for item, _ in chosen}
+    FAMILIES.write_text(json.dumps(family, indent=2)+"\n",encoding="utf8")
 
 
 if __name__ == "__main__":

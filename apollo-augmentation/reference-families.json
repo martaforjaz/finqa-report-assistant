@@ -1,0 +1,1547 @@
+{
+  "TATQA/6c4a1642-8251-4fce-a2bc-86b420b485e9/a1f65480-cd03-40cd-9ea0-98ece01168ab": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/4c0023fe-f2df-49a5-babf-bc9bcf5367ba/4da528cb-234d-4e27-9b81-6a10d6644912": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/b1f74b97-7e69-4d31-8749-be8e0e0517a1/3a828581-704c-48a6-ad09-e133b1f5547e": {
+    "family": "other",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/f797f826-798e-47e5-b9e2-97429e9d462d/461212ef-7ebf-4333-b22e-feddc921ed1a": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 2
+  },
+  "TATQA/83a9971a-84bf-411a-b87b-f4e6b1642831/10f91d03-c425-4625-9fe4-06a1987c7c9e": {
+    "family": "other",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/bf3913ba-48b6-4352-8e61-9d97d12aefaf/11578c6c-3cf1-4fae-b258-9308138746d2": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/dff7c464-1987-4457-ba86-768e56a4cb7c/ae8b6244-7b35-41ac-8f06-1a9132d9f2c4": {
+    "family": "arithmetic_mean",
+    "reference_steps": 5,
+    "evidence_rows": 1
+  },
+  "TATQA/040b7804-7df9-46cf-8d4e-ce0c7f4c407f/a7b4a93d-bd09-49aa-8c01-db02d49e2bfb": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/f6ed3a85-03eb-442f-8538-4a24a6719061/1e19b554-2a40-41f5-bd9d-38d0a03ebc24": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/20ea76f7-c1e1-4df0-8e22-6223a73a23ec/87d1dc85-d372-4ddd-bf18-8aca923cffbb": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/ca73ede8-ae66-464c-b450-ce8eaea0e573/5a39d62b-1f88-4676-9538-88f33d864d24": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/557c8f78-e01a-4249-b943-aa8ead092847/9d288ed7-29ad-4828-9eff-fb0c67c79eb6": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/c5cb8752-0e46-4b4d-89d7-9bf2843c72a9/3a38621b-fafa-4b2e-b0bd-8b0ea0f1ae9a": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/52246c49-d7cb-405d-bab9-384a276940cd/413ed84b-b6b6-4c66-9112-3dd3e29f96ac": {
+    "family": "other",
+    "reference_steps": 2,
+    "evidence_rows": 3
+  },
+  "TATQA/84d20cef-b5ff-42df-80fb-b6b280d13da6/bbc1800b-51f6-40f3-a1c0-8b18a19e02cc": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/b9fc53eb-b8db-441b-81cb-fd0f590b54e9/1cdda35d-c262-4d80-994b-e1b91eeda68b": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/9520f5d2-c9b5-4def-8958-c4a636501df0/554142ce-0a7e-411d-851a-1ce73ca7693b": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/ab75ee9c-8e53-45ba-8905-dada394aad04/744aa442-c1f1-4a54-8873-f00f757ea233": {
+    "family": "other",
+    "reference_steps": 2,
+    "evidence_rows": 3
+  },
+  "TATQA/27f38a5f-25ad-4dab-9ba4-c34ed1e7b462/4632abe0-a877-48aa-996d-8d0537846d8c": {
+    "family": "arithmetic_mean",
+    "reference_steps": 3,
+    "evidence_rows": 1
+  },
+  "TATQA/b0eadc0e-413f-440f-8787-c860d7642a31/0a91c412-ea8e-4f69-a073-2ef3351aaf27": {
+    "family": "arithmetic_mean",
+    "reference_steps": 5,
+    "evidence_rows": 1
+  },
+  "TATQA/5e2b5b29-e0c9-4abb-935e-a3fc13d18285/67fa166c-fc69-470f-b03e-26a8d560f53b": {
+    "family": "other",
+    "reference_steps": 2,
+    "evidence_rows": 3
+  },
+  "TATQA/42cb303d-a8cb-4600-bc77-57269d661bbc/28e64cdf-04c3-494a-9f87-200df21380a9": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/735ba0a0-60c8-452f-96a2-c6fc50cce80d/1b605990-9eb8-4414-aa2c-3ada36b3676a": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/c09116e6-bb36-40cd-a3db-78d877de1f16/523ee61c-6032-4b60-83a5-d2a1a6f50ea1": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/95ee91d4-2759-4826-b682-749e7a531a89/ba968d20-ddb8-4bc3-ac02-c8675825794a": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/568258e1-ddbe-4e8d-ad89-9b8c826611ce/e6a5ab85-db57-437b-9b24-74d32c90d75e": {
+    "family": "arithmetic_mean",
+    "reference_steps": 3,
+    "evidence_rows": 1
+  },
+  "TATQA/3f29c754-223a-4d53-8d7b-6fb40ee0774f/fda1ca69-b6a7-417a-b423-863103505937": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/e41b25f4-b3a0-458c-ad89-5ffb519c5641/558e978c-b739-4f25-8906-30c2ed5479e3": {
+    "family": "arithmetic_mean",
+    "reference_steps": 5,
+    "evidence_rows": 5
+  },
+  "TATQA/a4c414d6-3a17-4b5e-bcbc-9fdf9f5990dd/0907b5dc-b545-4604-afc4-624de1be9e2e": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 2
+  },
+  "TATQA/2314a3e5-db44-4c73-aa09-7d8335c850b3/2c32dc60-4c4d-460d-befa-c8e10a5d9433": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/2db76a42-76bc-4d3e-889f-d70b7bf337d3/d678be8b-e930-445e-b0d0-e3d4d6f7768b": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/ca1a4cf0-786e-4e3a-a675-95c497f177c1/10d2c57e-bfa7-4728-9768-03c53e7f090c": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/0516a598-793e-437c-9f0f-ba9de7ae6720/60cbee5b-e223-49ee-90b5-2d0f7db49deb": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/78d4317b-87c6-4c31-b1d1-d41933eebdaf/385e0142-376b-43c0-ad92-ed44c6626f7c": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/7f9c992e-eb76-450e-a304-71a7370793f5/615a4af5-a093-4daa-a141-407cf81400dc": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/2f7f975b-f12c-4c92-a36b-17d6f7e630e0/f637bb11-586c-40b7-8820-6d3f0128f847": {
+    "family": "arithmetic_mean",
+    "reference_steps": 3,
+    "evidence_rows": 3
+  },
+  "TATQA/481dd318-a69d-498e-aa28-869093371f0a/9bdf7d67-3e43-4671-a9d5-c3fbd042358a": {
+    "family": "other",
+    "reference_steps": 4,
+    "evidence_rows": 5
+  },
+  "TATQA/138c9632-1464-4ede-8b8c-bf5c2cfb4281/229e9838-0dc1-4ab0-af2a-09f5b4609eec": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 2
+  },
+  "TATQA/7750cc2b-7e35-4dab-a908-acbfd5e0e11e/4c5301e0-fd04-4182-8a16-b41b7bbf8e57": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/cb253fec-eb79-4d5e-93c4-2dc8ab45b149/30443ba2-1e01-4b9a-8b4b-b8932ee0b8c6": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/cf8269cb-4483-42f3-bb1f-1896c9e15ef4/af03f83b-9c29-41af-9acb-975982aadef9": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/32d96f71-57f5-4ff8-97a9-22678afc98e1/8c15a0f1-24e6-4331-8cad-14cb4be24f5b": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/8ec9ac31-78ec-496a-be55-2334b4d367a6/fd17129c-abe9-4921-b700-c7c76429b11b": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/4b999f4a-ed44-4283-b46d-0c4d1cbf194a/d9218c5e-78b9-436c-b54f-e41ab63515b4": {
+    "family": "arithmetic_mean",
+    "reference_steps": 3,
+    "evidence_rows": 3
+  },
+  "TATQA/4c2c23e7-0c61-492d-bdb3-1c2e2f2347fa/204e680d-4942-4c55-be44-79b85a5acd02": {
+    "family": "other",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/804a54f3-f276-4ace-94d8-fd3919b47d2c/0be57016-dd93-4fa4-9aa5-feba6a57587d": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/ce7ad0c4-5948-4633-951e-cf2ae978616e/5077ccdf-e702-4e5f-b994-59251a9784a1": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/80beb728-62aa-4f69-89f8-2d7cb5589819/74dd2a08-2266-4767-8f60-005212be2d04": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/48eb64be-428f-429d-afd5-39cdbc4e4dde/cbb6f85d-1e46-4fa3-8265-6ac878dd09ed": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/1a8b131f-b561-4b48-aa9a-2282f6518da2/8bfb693a-b0fd-4fef-9d2d-6a985d54a0ec": {
+    "family": "arithmetic_mean",
+    "reference_steps": 5,
+    "evidence_rows": 5
+  },
+  "TATQA/d9764656-6f2f-4f49-ba07-fdb52990250c/6ab22849-cf78-4122-8be3-754f0bb0599d": {
+    "family": "arithmetic_mean",
+    "reference_steps": 3,
+    "evidence_rows": 1
+  },
+  "TATQA/97c80164-92cd-4edc-a1f7-e240e5f043f9/c46bf494-82de-4941-ba2a-7543e5de0a94": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/ee234fba-b422-4f1e-b383-721e1fbf8a1f/82233a8d-8e3d-4d17-ae97-ba62b4a8ba70": {
+    "family": "other",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/2c292b9c-0a46-4d75-9bf4-0015721578ce/068f7713-3a35-4b27-94ef-37f8d58f8f67": {
+    "family": "arithmetic_mean",
+    "reference_steps": 3,
+    "evidence_rows": 1
+  },
+  "TATQA/f5790c6f-c18e-4224-ad8e-e0f1de3493ca/e1f46bda-bd92-4eb9-8b24-2f6a402d3149": {
+    "family": "arithmetic_mean",
+    "reference_steps": 3,
+    "evidence_rows": 1
+  },
+  "TATQA/6ecaa1e2-aaca-48c1-ab2b-6bd5cc9b0249/28133084-8834-4c12-9fcb-da6b6d65dfc5": {
+    "family": "other",
+    "reference_steps": 2,
+    "evidence_rows": 3
+  },
+  "TATQA/f4061f8a-3289-4a66-842c-ea45c797683b/4ff8914a-e787-4eaa-9fcd-83e47651b21a": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/41fa65cd-7d95-4667-83eb-dd539f173393/a247a0e5-3597-41af-8a9a-6d04d7553f62": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/19710c20-b2e4-4be2-bc4f-b9eee7d4d6f7/351d5122-11e0-4f91-89ec-2236d44ca01c": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/d702aa37-9728-4e68-9d0d-1750455debd5/79200c41-c61c-40c7-b739-37ea656b4546": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/cdf0131b-fabe-411a-9030-d6bc3f10c228/1403ec15-db68-4c60-8b5c-243178ca4104": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 2
+  },
+  "TATQA/42fc439f-c35f-45fb-992e-5a18da4ece83/f1624763-ef98-4c04-a239-9f6d9ca17416": {
+    "family": "arithmetic_mean",
+    "reference_steps": 3,
+    "evidence_rows": 1
+  },
+  "TATQA/514115ec-6e2f-468b-9f7c-405f63041720/4b7f0d44-b976-4e71-9e11-a8186788f749": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 2
+  },
+  "TATQA/3c04f244-4215-47ab-8282-433f4be62896/4b5c258f-ee7b-49d6-8ca8-1d2ec6481142": {
+    "family": "arithmetic_mean",
+    "reference_steps": 3,
+    "evidence_rows": 1
+  },
+  "TATQA/ace25e12-5764-4c00-8b6e-60abb62f283a/cc27f7b7-532b-491e-9c6c-981dbaca11c7": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/28574802-614b-4f11-9946-0ca726ecc008/5c06bac2-e5e8-4c11-8a7b-8166b09893dc": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/bcc21e7e-fd0e-4232-9bdb-c9afe15ab541/f9b6882d-dbcb-4c9c-b959-14918fb6c62a": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/35e7fcf9-1282-4bf5-ab43-dc5e32fa0cab/bb5469c2-81f9-4549-88c8-4b40ce59d062": {
+    "family": "other",
+    "reference_steps": 4,
+    "evidence_rows": 5
+  },
+  "TATQA/cc2d9e6f-6432-4db3-ad0f-273bd56c2a19/15b354a3-e62f-4fee-8d3e-b2d53185cdb3": {
+    "family": "arithmetic_mean",
+    "reference_steps": 3,
+    "evidence_rows": 1
+  },
+  "TATQA/9ad817f7-ec8f-4ef2-b161-5099a5e99dda/e9d3b542-75b1-43f3-87fe-89dec1d9cc42": {
+    "family": "arithmetic_mean",
+    "reference_steps": 3,
+    "evidence_rows": 1
+  },
+  "TATQA/6fe8e9da-eca4-4fe1-876e-57c72ad5f719/c20082aa-24b5-4360-b6e4-c68393a043b4": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/a824b7af-61e8-4800-83c6-72e56e64a36d/b9a4863a-9ac6-4e85-9027-d488ec85a557": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/55a6d4e1-749a-4f1f-a17f-057574f0a67b/c992503d-385a-4458-9623-9d5988e17bc9": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/1053a878-c354-49ec-b29c-2f3ee0a0295a/caea4192-c0e6-4492-afa7-cb92c7daa4e6": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/8f49def6-7c9b-4919-be12-b3a461fe3f71/158ecf4b-d9b0-448e-946a-c7b09d5a3b98": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 2
+  },
+  "TATQA/74509a86-77cf-48ee-92f4-f4cd19ad1610/8ed1b791-be9a-47b5-a38e-e4390e7be903": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/51cd045e-e91b-4289-9397-341538e9739b/13026d09-600d-4268-8f3a-9521bec907c4": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/e12596e7-eeb6-4c15-b7fb-10e72811b3f6/233ec8b6-d99c-445f-9735-d329c459287c": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/8df5c241-c68c-427a-99af-30c44214199b/191a2e38-8a93-4f56-a7a5-50b371ebdc71": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/9e82aea5-22e5-4b86-a5f8-a2f19efa9e17/65e5e651-2920-4b6f-bbf9-16a497a945ce": {
+    "family": "other",
+    "reference_steps": 3,
+    "evidence_rows": 4
+  },
+  "TATQA/946b562b-2f3e-44e5-bdb2-8c9b8feea793/3bace59e-40b0-43d3-a5f4-05f4b04f8ad2": {
+    "family": "other",
+    "reference_steps": 3,
+    "evidence_rows": 2
+  },
+  "TATQA/ee49c02c-cab8-480a-9ecb-4ca31a69b696/6e9e8952-eb5b-4b5f-86c7-7b4a9d0e1cd0": {
+    "family": "arithmetic_mean",
+    "reference_steps": 4,
+    "evidence_rows": 1
+  },
+  "TATQA/57c4c832-c9de-4908-a7f2-1b350db60c7f/49a6eaa6-b2b4-4d70-b4d3-b22f0373e0f3": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/14f3bbae-ef8f-4545-ae4b-f043372d8c3c/599ea973-0d73-4bfc-9271-3cda2408937e": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/fe43a9a2-af0e-4e8d-be41-0b3a0ebe8025/1acea410-76e4-4010-9af9-23fb55993145": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/3c3d8823-d6cc-49ec-984c-a70f36be23e2/6a36e225-dabc-4f6e-9fad-b96f32ad17cd": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/406886dc-3b5d-44f8-b176-bc8952ba30aa/915c355b-d427-4d79-b485-b0cc412df532": {
+    "family": "arithmetic_mean",
+    "reference_steps": 3,
+    "evidence_rows": 1
+  },
+  "TATQA/4443bec8-00c4-45ed-b3c5-af6b66ac3528/5443a786-0c60-43f1-a371-82ff0ccf26bc": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/f7f5d717-4fa6-4f4d-99b8-38fe343fae40/fec1219a-e4e2-47c0-9d4f-c7ffbfef2a57": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/9660d82d-c76a-4afd-b56a-cfb62b051f56/9299c995-8f36-4552-aff6-9353cfc415bc": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/ddc37cd0-abce-4ba4-a847-bb52750315d3/538b3421-7482-4201-9721-07edafff1e99": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/e8bd9099-e6f5-43b0-b354-4098adb5ad13/aff7781e-c40b-44f3-8a34-a10f09be804a": {
+    "family": "arithmetic_mean",
+    "reference_steps": 5,
+    "evidence_rows": 5
+  },
+  "TATQA/e9730ea3-e003-4db6-a513-9c9e6f40e371/885febb2-74f0-4134-9777-4f3689e7c3b1": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 2
+  },
+  "TATQA/8bf1a1fb-519c-4d49-a4d1-25b9fa2dd6a8/2d44b9a9-d06d-4cab-8820-407934d60ba9": {
+    "family": "arithmetic_mean",
+    "reference_steps": 3,
+    "evidence_rows": 1
+  },
+  "TATQA/8634831d-011c-4b6f-8416-fcd5a05146f4/be2e3427-94ab-4c3a-8cff-a392a8fa32ad": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/07a9c21a-55dd-4158-a16e-c401e13fd6da/4cb0a036-f74b-4081-82d5-99a6d56d231d": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/56a05d1e-7492-47bb-b757-459f4b0065b7/8db89d9c-22bb-4486-87c8-6c19b9191bc2": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/5b5ffbf6-3d3b-4d3f-b37d-4ffa094b3d27/502c730c-e77d-437a-87f4-43ae5e395f77": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/5a1fa80c-fb78-43ae-b606-00bc03b0e72d/65b61366-4af1-4fd0-962a-0347024112db": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/8bda06ab-e5b3-49c7-a2e9-f87283eb9121/45e71f82-1660-46b0-8762-47bec45bbf80": {
+    "family": "arithmetic_mean",
+    "reference_steps": 3,
+    "evidence_rows": 1
+  },
+  "TATQA/600c9d86-ab9a-438a-8e77-27f9ea6399d4/25f86de2-aa95-4872-afc3-4a3fb3ebbb90": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/3e4f4b3e-0aa6-4e5f-9103-5f1155d27e75/cb319db3-5349-466d-9162-fd85e498127a": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/da8188b7-4efe-45c1-947d-190ffd561d63/12982ad8-3a19-421b-9806-b5406bd7a699": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/b6cb7dc8-bde8-4e96-8498-70502e23ed39/3224d287-7619-431f-9595-fe831caefbd6": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/cbd56a8f-e345-4460-9399-5e7de8af6173/2b724e6f-bc5f-43ca-b810-fc12de185d88": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/f18c9356-beed-4d7f-b31f-3c46bf436587/954d755e-4bb7-44d7-9bee-2a6435e318f5": {
+    "family": "other",
+    "reference_steps": 2,
+    "evidence_rows": 3
+  },
+  "TATQA/14b78dc3-ad9c-46cd-beb0-ecb222567694/9c3f4565-43c7-41b6-938b-a5fbef7aba2f": {
+    "family": "other",
+    "reference_steps": 2,
+    "evidence_rows": 3
+  },
+  "TATQA/3155c255-bfc9-452d-bb0d-d0d370a46c13/73dc9cc7-b915-40bc-a9d8-cfd4fa0945e2": {
+    "family": "arithmetic_mean",
+    "reference_steps": 3,
+    "evidence_rows": 1
+  },
+  "TATQA/39427541-ff37-421f-8101-3c81b5846700/bc012d28-d692-4c81-bf38-ba522521a229": {
+    "family": "arithmetic_mean",
+    "reference_steps": 3,
+    "evidence_rows": 1
+  },
+  "TATQA/4ffb5e39-2974-4ec9-96d9-b5952dc936a7/63443003-a1b0-4d11-a048-f376863556d1": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 2
+  },
+  "TATQA/ef1bb586-08a6-4a28-b556-191841742424/1c54669e-2f75-4c5b-85fa-df37ad085170": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/8bdf2aac-857c-4b3e-a984-1594e740d0f4/a6103c9c-40bd-47a4-9d78-eb00d88e97b9": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/8ab9dff4-2b3e-4a0b-ac49-a628608ccdf5/aab43daa-1ef0-4b71-8803-5f5dfdd7ff85": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/5f46a008-12b7-4c0d-b9e5-4b8e31cb0ba8/af742fab-b68a-43ac-bb2b-77ef9f2fdbdf": {
+    "family": "other",
+    "reference_steps": 5,
+    "evidence_rows": 1
+  },
+  "TATQA/3093b295-26e0-4634-a9ab-6d2d6cd97861/a9315277-577a-4389-821a-26fae24cdbcf": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/df8e1a40-2e81-430f-86a9-4f3e17d19700/7bc9ac38-5e95-458e-af79-6e31c8d64074": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/bf203086-ab57-4b6c-9ce6-34bf399ddd90/8069bc31-27fe-4cf1-9b99-98dea4e4c29c": {
+    "family": "arithmetic_mean",
+    "reference_steps": 3,
+    "evidence_rows": 1
+  },
+  "TATQA/1cccc413-362e-448a-b759-ec17ce9b7082/d9261ef8-020b-4477-bb49-3240cbf9c708": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/e351b29f-db9a-4d88-85ca-c8a168167669/40011d42-5788-491f-a6cd-ceddc15b2a16": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/a8f71349-1383-41c2-a5cd-c4b347223e56/86482c4a-b689-4548-9170-9d3dcc202aeb": {
+    "family": "other",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/21781d6f-d4cf-41cf-b7af-0a4656b96591/2b43dd08-1c06-4a7e-900c-7ba02b45bcb7": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/cb8b0774-53b1-4e33-9cf1-a7c1dac2f224/59783339-da91-4880-92f8-c549fcb2c5df": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/5010890f-8722-4b3f-8bf2-de19ef04bdec/98a85737-b332-409d-ae75-028875029e6f": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/d47c7d14-3854-4375-a75e-eb424599d112/30b5d4be-e894-4820-90cf-9dc920f6146a": {
+    "family": "arithmetic_mean",
+    "reference_steps": 4,
+    "evidence_rows": 1
+  },
+  "TATQA/379e721a-9645-438c-8139-4dea0365043e/fa542d01-cfd7-4400-8793-cc16c906a868": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/96d014d1-9f4d-4002-85ac-cd19412fb4d0/4e16f851-cbfa-4309-bfb5-e6150bf8f496": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/d17ec6e0-0d83-453e-b9c9-aeb795802ef4/90725f22-5091-4a89-9f04-da496ec2f311": {
+    "family": "other",
+    "reference_steps": 5,
+    "evidence_rows": 1
+  },
+  "TATQA/d22dec82-2e7b-4422-bef4-a07dfe89ef8b/bdc7abe2-1286-47c4-8453-1120472b7b20": {
+    "family": "other",
+    "reference_steps": 3,
+    "evidence_rows": 4
+  },
+  "TATQA/e0dcecd8-133a-4ad8-bed4-9702b37e0e04/063a359d-697d-4bb6-9d3d-5b904ffb8065": {
+    "family": "other",
+    "reference_steps": 5,
+    "evidence_rows": 2
+  },
+  "TATQA/f8b528ee-dbae-4dbb-8809-0bc2203aae9a/19652146-77e7-4395-8c64-486ff0e87917": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/29f10f58-87bb-43b0-b98a-1e4f329b600a/2a4f9d5a-f85d-4eb1-8869-d60256a99b59": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/36011ac8-864c-4186-8a4d-c18476ea33af/9f3bbba0-6c8b-4c55-9b9c-ea2eb0d76116": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/74f23648-43db-4253-9f5c-f544f454ddb2/918bcaa0-d88b-4e5f-b5bf-9149c7574e42": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/7d9f4d88-98b7-49cb-9844-69fa990c1563/874f9ba2-187d-4528-a4c5-3bd32f1bd021": {
+    "family": "other",
+    "reference_steps": 4,
+    "evidence_rows": 5
+  },
+  "TATQA/9b05277d-eaf6-4ba4-8662-d6a76028cf72/eabd31d1-dd6a-4501-8bf0-8341f27e8cfa": {
+    "family": "other",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/0ee5b7ae-281e-4761-ba7d-79fc908481ad/9a52b937-14f4-4a2b-8685-524ff2187057": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/927cb78d-2b15-4987-a062-53532ef78575/69ae40c7-29de-4bf0-bf0a-d3710013daa3": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/9e50f02e-3b82-4e00-8628-71647b290e36/bad333e9-3596-4ad5-a294-e01ef9d27066": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/b33b880b-c7ef-4f74-90f9-5cdbdac40170/06b85a55-207e-4fa5-bbfe-c5363b33c953": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/2cf2d695-8f2f-40a8-b95b-e07ed6ba18f0/559d78bf-90e7-4833-8abd-8da306059c36": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/15a7b316-c36d-4d3d-870a-d70645e90e02/0281cac8-0a38-4d60-95a1-226c763136aa": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/50e78448-3cf5-439c-a609-ee866bd1f05a/c460106d-d3ba-41af-9e34-7af1ef7415f2": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 2
+  },
+  "TATQA/930480ad-77a2-4f25-94e6-2f21a4778178/8ecff820-03a3-4805-a180-7f01e1b1bf31": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/a557ade3-c5f3-4326-9fd3-12012d9717e4/e1280d98-5529-4dd6-83c2-29460e38a76d": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/047e02b1-4379-4774-9cb4-8428498c677f/37c7453b-1591-49b3-8d40-082237cdb3dd": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/d325ba95-604a-474e-b323-d6daee216a2c/f92c024b-a798-4aeb-90f3-35654ee46df4": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/42adc39b-2122-4760-aa81-ae8c6d25d3d0/1d630150-7b43-4cbc-a99a-32a8c63ce638": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/72b79d03-72a0-42ec-8b86-eaec5b850e29/ac1a17d9-81e5-4ad1-90fc-e63c624788cc": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/c7143215-25a8-44a2-b91f-4cbbfea16865/7f4c2f20-398c-4bb9-839c-a4ab307570fa": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/8b41b565-8033-4f36-a054-5aabe40966b5/9711a877-d567-4066-b75b-891ab8a1361a": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/27349453-566a-48c5-8468-b03046ffba26/22a70b7a-2a19-4528-9176-f4539435ae2c": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/00842ff1-169b-4246-9208-7cfef29a4363/ceb16efd-a34c-44f6-877f-bc61dc7ac6e7": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/63563a68-3464-4290-bb30-f40009fc88cd/6128bca4-db25-4dd2-9f34-96b41e1dfd81": {
+    "family": "arithmetic_mean",
+    "reference_steps": 3,
+    "evidence_rows": 1
+  },
+  "TATQA/c42b5eeb-4a17-4f90-b0ac-bc79b5a46a0a/95821c7c-d429-4ecc-b634-ffc10845f328": {
+    "family": "other",
+    "reference_steps": 3,
+    "evidence_rows": 2
+  },
+  "TATQA/d34f5a48-3d43-4dd6-88bb-9717710da038/fb399e01-76dd-476f-b435-f188ff49c787": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/6abb170c-ca67-4b40-9b66-5cee89019980/4c7b4651-2c9e-4662-9d06-2728930f50ed": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/02de36cb-deb6-4b83-acf0-79edca90c728/5d59592c-b8e4-4fdb-b3eb-2a9acf40fabd": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/a307e0a5-119a-467f-93b3-fed0911782a8/e28aa575-4699-422b-9354-21003eb9a476": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 2
+  },
+  "TATQA/c681ce62-1abc-4519-8032-6c5cc607fed0/52b72c6d-61a4-4a63-a9cb-e1d1332f9cae": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/6009d8f4-a6c6-4f60-8638-2b5ca26c1d2f/24e2d725-f56e-4b3b-8be7-029b62a7c7b4": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/4baa634b-d3cc-4d08-b7a2-a003c2ff6655/d54d44a3-97bb-451a-86a5-4929b59c32eb": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/0f6d0f95-5bbd-4c89-ac0f-bf3e4a319a49/eda72068-7f51-4167-be0d-e685a748ec47": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/15e37952-d8c6-4b92-89c2-fa8004aa4e03/16bd9fb7-2c6a-4763-83db-8c2b9b3c745b": {
+    "family": "other",
+    "reference_steps": 5,
+    "evidence_rows": 1
+  },
+  "TATQA/310ce8ba-2d58-4de3-9ce4-01f84cf304b4/31f011e0-4eac-45ff-bb2e-3df25612f69a": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/ee624ae2-cbaf-48f2-ac50-36fe403d13f7/99859a5f-d898-4d5f-b634-eb5c312e0e69": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/2b637a14-e1b6-4004-bb95-b3f980c1f48d/635ac5cf-c56e-4f20-bd96-ffbf75f777fd": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/5cd7cb10-71d0-4a87-9a46-e5faeb899258/17ae9be3-ae00-4d37-b607-5109ac6e08d6": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/616f3e4e-7eac-46c2-8d26-b6a26fa849ca/a29e7e73-db61-4388-9b58-d8a8f2936230": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/a7bf3ef6-3129-493c-99c6-fecd7dea50fa/b476e330-13dd-473a-9af4-6cd4795d6bf5": {
+    "family": "other",
+    "reference_steps": 3,
+    "evidence_rows": 4
+  },
+  "TATQA/b186b03f-9ed7-4fbd-9e94-8a479edc674d/59ff96c9-c32a-49fa-a4cb-6508d077c032": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/40699a85-9f72-4444-a2b5-e6bef84141ff/94ea10d2-bb73-458b-b46b-3c5364c88695": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/b53a1677-afe3-49cb-9878-dc93655eac4f/92eba69c-0576-4a9c-b258-a13d3a18486c": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/f96da0e8-9fa6-4da0-a71f-193dc319d8ec/8822f4db-c66e-423d-8e77-111742a6e7ed": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 2
+  },
+  "TATQA/03056f8d-6d6f-4853-8e1a-3ced6e72a853/a3e7d4cb-50a7-4ac0-aa1b-e6f261712769": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/bb85226d-ca0a-4996-b3f6-09b886451ea9/3363d97f-1e9d-4b22-a2df-23bc014e3c39": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/e9e1a356-ea2a-4573-8b3d-9e4ba0dbac2e/bace95a0-a533-497c-84e5-8990e28972e9": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/fc8bffeb-73ca-4114-ac51-865276308b3d/822ddb5b-ce4c-465c-ae78-60c3ce7b3e85": {
+    "family": "other",
+    "reference_steps": 2,
+    "evidence_rows": 3
+  },
+  "TATQA/295d9a1d-a2c6-4020-9aa2-86e473b2a769/4440f8e2-5161-41a0-9b59-935be6e563f5": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/954716db-8169-4bac-b378-604a41d37834/7638ce3d-bc5c-4117-a25c-98974f736701": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/cede49ab-ac4a-4e41-8393-19d238b883c1/fe2b55c9-b7e6-470e-9794-ee3ea2282f04": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/730956bf-1fe1-42a0-8230-1af5ed1284c9/64aefd16-7d2d-41ba-90a1-8caed9aa2c9d": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/4debb9bc-9ea7-4ef5-95d0-05acf8f6c517/4842c7d5-9f2f-48b6-979c-5dbdba2ba3f6": {
+    "family": "arithmetic_mean",
+    "reference_steps": 3,
+    "evidence_rows": 3
+  },
+  "TATQA/70d631e9-6ea9-45eb-91c0-c4ef22b5f9a5/43e57d92-6387-4cf0-b3a2-3669e6fdc8d6": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/30ef4cd3-3ee5-4c4f-804a-959864f644e9/fb2b31ad-d398-4e78-a6ca-ed2e1d9cd878": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/0b9b3fac-f157-4299-be79-e0f23209d378/c3d537d2-b03d-467d-a808-494d6c8a8a01": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/cb307b56-aceb-47ad-9a8f-358bb8dfe083/c7b72858-b9ce-4cc1-b13d-af9375338ca0": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/28f9a92f-7b79-4cd7-ae29-2b712e0856e5/ce84aacd-433f-4f93-ab20-5294f679ad07": {
+    "family": "other",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/ecebd07a-3a0f-4325-9c5b-c256da948a1f/6312bb92-649b-4232-a9ef-bd60da588895": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/b16e2727-8b2f-4ebd-a062-051ef9df9da5/b4532cea-6433-45a6-bb76-13ffa10d203c": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/830458f0-fca8-46e8-99c7-bf6fabcf928e/f8102b8c-623c-4fd7-905d-45ca79260127": {
+    "family": "other",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/e1aafbb6-ca00-4d8b-9b5d-d6d62293c28c/2c14a600-9ddf-4f31-8703-319bde68f624": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/f55857e5-8bc1-4abd-8ffd-6ada965edd87/669a63bd-6697-4361-a726-535e6874ef48": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/7012ea63-7269-488a-a09d-76d9f9edc721/b34a434f-72ff-4b3c-a77b-d4b6b3aa386c": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/1770b431-5b3f-4374-a3c3-87d8a79bab5c/1563437d-9717-4741-bb98-b25d2690b750": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/20bbb8fd-663a-4cf5-ae24-0c8adfe69ad0/dc847e07-4a2a-4514-8291-9a702b342f0f": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/6651cfa6-fe03-41a5-8713-32eb0e3b704a/4418aaa6-b3e2-4fda-9a20-7a9cca4b221c": {
+    "family": "other",
+    "reference_steps": 2,
+    "evidence_rows": 3
+  },
+  "TATQA/515261d9-4f12-414f-b224-7f20883c91a5/714d2b13-5b38-4144-8047-443f69b30390": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/b79cd05c-76c5-41ae-9bf9-3bf399507b46/7ee8c8e6-e022-4923-86d1-9b5e010d44a3": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/e7c72943-1001-402f-86cf-b80bf3afef73/65ed7b90-a53a-42d5-9c37-b2c8bac10c6f": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/171ae33a-20c0-4a7a-a98c-af15a87b0853/3ff34871-9ce4-470a-b81e-78ed1364ead7": {
+    "family": "other",
+    "reference_steps": 4,
+    "evidence_rows": 2
+  },
+  "TATQA/3228647f-d19c-4b6d-9677-3452f023c812/29243dc0-76da-4508-ae60-235513778716": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/04b0b64e-7f90-44c9-a899-9bfbd6400fe9/c36bb568-874d-4858-b357-5b1d5c641028": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/d4fd3741-6be4-4798-b17c-4a81661c17c5/7e3f3845-651b-457a-9a67-50f6881a6ace": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/87b1471c-a0d0-4bec-aab5-4d515d75c565/b881c3f7-4a7e-48c9-b10e-5efe42090615": {
+    "family": "other",
+    "reference_steps": 9,
+    "evidence_rows": 10
+  },
+  "TATQA/257fdf4c-1a3a-4e5c-bbf3-3adc28dfb5ea/de220cc4-42cb-43a4-8e58-3c30da99e46b": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/004dd600-f3df-4212-8ef9-e3b16ced923e/f845a2c4-6d37-4fbf-b2e9-1b458b6e2150": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/6b781893-49ae-4030-b80d-eebc60d4c04d/b03b5710-968d-4d75-b731-9357ae20b9fd": {
+    "family": "other",
+    "reference_steps": 5,
+    "evidence_rows": 2
+  },
+  "TATQA/a77e724f-fefb-435a-a591-ea44fcdaae1f/901303bf-36b7-434d-a8fb-f5931e6d2f91": {
+    "family": "arithmetic_mean",
+    "reference_steps": 5,
+    "evidence_rows": 1
+  },
+  "TATQA/7ed029b9-1a15-4fba-a37d-6809693e1898/1c95ff79-f0ed-4beb-ac28-2767db384b67": {
+    "family": "arithmetic_mean",
+    "reference_steps": 5,
+    "evidence_rows": 1
+  },
+  "TATQA/587617e9-008e-4064-b9bf-16ddbc1559c0/9fb21da5-ca15-4ee1-a27f-a26f3eb453f9": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/8b8d215c-987a-4935-bf19-c71530b81b63/8055537c-2b9c-4e17-91d6-9cc7429ed486": {
+    "family": "other",
+    "reference_steps": 5,
+    "evidence_rows": 2
+  },
+  "TATQA/8c1367c2-cbb5-46c4-81c6-7259abd35359/15ca1919-a798-4a0a-8a79-ed0d8754e236": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/304d371c-05ee-481d-af74-9986e287078b/e12b5bf8-fe91-47e1-9cfc-8df2c4e0412b": {
+    "family": "other",
+    "reference_steps": 3,
+    "evidence_rows": 4
+  },
+  "TATQA/0e4b8f6a-c5bd-4242-a805-7c14c40f5668/c50ed996-e0a2-44c4-8db2-3fbf458ea0d8": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/6fb10435-c109-4030-8c33-38e2a5c1a7f7/0dd5ef8a-605c-4827-9446-f1fa49d78a7a": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/8d011065-670e-463d-84a4-c722a82b8abb/4e293afe-6c04-4be9-9f4d-f58f77042c0f": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/167c3469-e980-4380-bad7-562e6e75c041/574acf3f-b74c-48f2-9f08-990e2c6086ec": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/4052daca-04a6-46c9-9c7f-0a005de3aa05/e77a31a7-978d-41f9-887a-131af362e8cf": {
+    "family": "other",
+    "reference_steps": 2,
+    "evidence_rows": 3
+  },
+  "TATQA/86d86884-ffec-48ae-bb29-a94cd773c029/d5a668d9-4665-4980-a4b9-5d56cdeed2ba": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 2
+  },
+  "TATQA/59a8b2ae-d525-4da7-9364-95a03253a5e5/d732cdfb-0559-487a-bee5-5dc1658d6110": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/33bfb6f5-769a-4bc9-8f6d-77fe5c584715/d6c9adf1-12aa-41b9-ac35-f3ebc145869f": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/2ebbbee8-7db0-4c12-b466-43804a4944dd/639ff7be-b1c7-4ab7-a6d4-8f55266b65ee": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/c18b2559-749f-4a85-af29-b6d174d88d7f/f0d00357-effe-4ddd-8200-a4e7e24ebd9a": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/2602c5b3-8ecd-47af-a3b4-56ecd4870928/af832c0e-906e-4c0c-b323-96fcc00511d6": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/5a9f9164-9909-4efd-a14d-33289a6d06a0/838bc0a9-9b69-4bb2-b146-a8060cb56fdf": {
+    "family": "arithmetic_mean",
+    "reference_steps": 3,
+    "evidence_rows": 1
+  },
+  "TATQA/05c38b31-a20d-49c7-b4da-9d5d9aac6e53/a2db60b6-d9cb-466b-b648-65009d9d1031": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 2
+  },
+  "TATQA/b0a0c69e-1216-4632-b09f-3d9c96abdfd5/2892fc21-7f00-48d6-8b39-a752a2eed7c6": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/6936f269-6662-4fd3-b169-74e2c717d5d3/5190c589-3ef7-4045-a61a-6c437518dd3a": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/ee2ff283-1ced-4efa-8b48-9b2768d80e07/da74c169-ba1f-48d1-9fe7-67c83775c251": {
+    "family": "arithmetic_mean",
+    "reference_steps": 3,
+    "evidence_rows": 1
+  },
+  "TATQA/82d4181f-41a0-47a7-9f99-c9d17ecd7445/b42a2eb9-5aec-4ca2-82a9-6c1802c603e7": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/0eb83f83-1250-44b5-bc10-26282f6781a8/03962029-7a58-4d44-9f1c-18a5a6631be9": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/0eaade9d-65f5-4c2a-af19-7681a12b3ad6/38b0a6c8-5798-4700-9770-e3d4c494aa98": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/2264b39d-bdce-43db-8fc2-23ed0012d6bc/46bf3860-9f82-4ca1-a708-a3f2c18af3c1": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/5ea1999e-5077-4062-90a6-c787849578d8/c373a193-2c31-4d7c-91e0-b326dfbbca56": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/bd43aee5-91b4-46f2-b1a7-e91b3a6f9eb2/cdece5c2-7824-4702-91b5-b6361a4acc6f": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/95829c92-4ee2-48fa-b626-51ab6518e94a/56ab3bfd-9033-44f2-a18d-d79295edbeb7": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/0fc62be3-4fbf-4fd0-bf71-5312d8c49aae/c8cd8cf1-8e02-4207-a011-e65c7a66d9a1": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/14ac5755-27ec-4065-84b7-02ed27c236e7/1d1587fc-acac-482b-a5b5-3710b00ebea4": {
+    "family": "other",
+    "reference_steps": 3,
+    "evidence_rows": 4
+  },
+  "TATQA/a7f4861a-8310-4eed-ae15-65c708f39511/bb8e40ba-814b-4e93-9def-4d713369f1da": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/bad5561f-b192-4bde-a8c3-5039d2bc2d46/0f269307-37e1-4472-b86a-a74529a8b70f": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/0c24f4dc-3530-411b-bdc9-6fbb3c04fa5c/32f427d7-850f-4602-ae0a-04b1e66f90f8": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/809641c1-5043-4081-a15b-58642ddad640/eaddfef7-d95b-4083-9c0e-4ee85d166574": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/673707a3-c628-4ff7-be61-16ab9ff1eb7a/6043e270-40b7-4687-9c22-c23f797cc4c2": {
+    "family": "other",
+    "reference_steps": 2,
+    "evidence_rows": 3
+  },
+  "TATQA/d163dd86-2f99-48e6-a14b-5f5035477f81/945dd7e0-c567-450c-a9a5-b7d51327a05d": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/b06d61e6-526f-48b4-8848-545a09042c36/36915333-341a-49b2-a1de-8ce136c1e87c": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/f539aaba-6b35-4843-a68e-67b2afaba9ad/063e77b5-3206-4269-88b4-2ea433fe2a61": {
+    "family": "other",
+    "reference_steps": 2,
+    "evidence_rows": 3
+  },
+  "TATQA/2bf7faf0-1493-4ab2-94b4-b3aa0c134193/d8460a0e-4386-4ca9-b227-e35262c3bb5e": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/0b38644d-c7f2-40d6-a17d-ecd342fb43d3/a34c049e-f1ca-4d00-972d-86f4d1b11258": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/9aa8e17d-e2f1-4633-a4d8-737853b4010c/32544798-f99e-436c-9b48-8eb31dd74237": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/8da9eb14-c639-44f7-8730-2213d34f050d/782d78e9-38d1-4f12-9b3b-e2c58f5f113b": {
+    "family": "other",
+    "reference_steps": 2,
+    "evidence_rows": 3
+  },
+  "TATQA/2a8bc35d-373f-41f5-bf6c-eceb9ab7d92f/ebd0b746-f2e9-4985-88da-36ec19e946ce": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/265bf2e8-bf04-4313-afe9-e5ceca068db7/066f13ac-962d-429e-b945-5b071d88848e": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/e67f7bf2-fc15-4a7a-9856-febb066998fd/7cc95455-6772-43c2-a2d7-1cf91971a179": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/cd19d6bc-f08e-452d-b682-4af9082ec82c/edfade0f-df94-4bdb-85b2-0b9862dae1ee": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/ccff1697-ea58-4bee-8733-6365f78f6664/82483844-3b29-4707-8cb6-f25ac2644ef3": {
+    "family": "arithmetic_mean",
+    "reference_steps": 3,
+    "evidence_rows": 1
+  },
+  "TATQA/5cb4d13e-4134-4450-ac23-0a0ac27a423d/a38a3eb6-aa72-4ea7-a0c8-f43b168a5f3f": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/808ea5b8-f097-4094-a893-e3f4bbe56918/eba7d194-d823-428c-b9b8-18f51a8acad2": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/762cb645-2411-4c6e-a6a0-121557d8a9d3/65ea29cb-7794-4f85-80d0-b6ecff44fe0f": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/ef1ba2d7-da48-4e0b-85a3-d710913a31d4/eb105dbe-0df0-423e-ab03-66fc0cde871a": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/3b5912e7-22bc-4bfa-9fe2-a283693001f2/675a3afe-7e80-41e4-9594-0289f45a23ff": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/0c4443bf-216b-4d54-88b5-a2f9b9a473a8/f042ba80-691c-42e1-8290-ae391655c533": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/20f6a752-a13e-4dfc-b55f-a21aad5682e1/2dbad99e-b076-4c31-9e66-921f51aa571a": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/46c8681d-4a11-4782-9cae-88c1c0cf8d75/ed2fb716-5428-4875-970a-e42f781af4e0": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 2
+  },
+  "TATQA/942f0062-c5fc-4750-b59f-93bc2adb0626/4fc43434-43ec-4073-bc93-25e628d55088": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/3e109c2f-13e5-436c-970b-08679db63bb7/a09a2bb0-da2b-4f1b-b502-24f546d152d9": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/254c5f8d-d4cd-4454-b267-57678810f075/d2215e01-f3d2-4bd3-ade7-227ea08a83c1": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/5802649e-d142-42fc-8150-2b8a908d0b87/8586536c-389a-4f12-90c2-1aef76782970": {
+    "family": "arithmetic_mean",
+    "reference_steps": 5,
+    "evidence_rows": 1
+  },
+  "TATQA/964a6470-3cb0-4520-b096-8176bca8ed1d/5af3105e-ad8d-40e7-9845-851b45cfcd92": {
+    "family": "other",
+    "reference_steps": 4,
+    "evidence_rows": 5
+  },
+  "TATQA/235778bf-8ef9-4daa-b0d2-382d84fce0d4/96be48fe-a8ae-4a43-a8ec-e09121053df7": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/adb3a226-3863-454e-a552-377b74a1791b/1538ad85-dec0-4047-8242-0d194ff30942": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/df8d573b-af45-40d9-9273-a3bfb7301dc4/aff70a7a-df45-4cf2-980e-ebb1e9099649": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/507a3949-1e6a-44f9-8ed7-880c2a4e5f10/9fa2eb2f-a184-4a4c-9c56-d9a1111f44ab": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/451b2aa7-57ae-4623-b945-bf312af57f48/186af529-9099-41ef-a925-714e52b6f729": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/785a771a-5024-4ae5-959c-579b9830dea7/7f566cd0-55ee-417b-a064-f7b67c749f69": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/782b13dd-168e-4602-94aa-af6d9c112a71/d2c87547-28ed-47ad-8a47-99f334105396": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/e1f014af-a8d8-4c0f-b2fa-8cdfd66197dd/e52269d0-79db-4088-ab81-81760422000e": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/50ef8d7f-f97c-416b-b345-4cd4a1d62f2d/a9922b2d-c141-4722-bdb0-f97f3dc4aea7": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 2
+  },
+  "TATQA/aa7905ed-6933-46f1-b1f3-040019d02cb4/3257598a-e0b7-4e35-844c-cf5868d12a08": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/db983b4c-62e1-42b9-8569-6b5bee37595b/86546245-d439-465d-af71-fdc911bd40d6": {
+    "family": "other",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/0630753e-80fa-451c-802b-69997de1b62f/3adf5157-4e26-4fd6-bcba-3cb0f6b98f31": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/4fe6007e-f8ce-4d7d-889b-0da033bed89b/31b656b3-0207-4977-89f0-7468c3516e08": {
+    "family": "arithmetic_mean",
+    "reference_steps": 3,
+    "evidence_rows": 1
+  },
+  "TATQA/fe91e866-589d-4877-a19e-32638441b69c/717d109d-1835-444b-9d6a-d3e91a4d518c": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/f5ebd580-178e-40e9-bb18-cc288e931654/350653b5-4037-439c-b05b-15dcb67b1052": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/3719c279-e6db-4ce6-ae0e-9102ba335f74/60024941-d26d-4960-ae82-d3667a52a507": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/ba7ad32a-4f39-4eb3-a1ae-2aac19ca9325/5b2212db-9bce-46b7-895d-57d5e4cb8ac9": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/2964e7aa-eecf-4c14-a4de-7a8ae1758186/1afc8348-dfa6-417d-b516-495a25695326": {
+    "family": "other",
+    "reference_steps": 4,
+    "evidence_rows": 5
+  },
+  "TATQA/b9e0a593-dc47-461e-beff-ee29cec5c92a/a4f7e18c-2d06-46d7-a868-f5d8352bd80f": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/e9de605a-a394-48cb-b194-af23b0449b84/07459b14-9ad1-4f9b-80f2-2232a42e9082": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/10e46d24-413a-4fd1-9e96-56da277f6ba9/d19065ed-d0a0-4f2b-b82d-990170fb740e": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/24a531c9-16ed-4c03-a9e4-600b503feb3f/f437dee8-be0b-4d47-9659-c24515952b1d": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/7bfde19c-28cf-4929-8f33-04d1a9a26fce/a61a4e1f-b96c-4b54-a7f9-7bc53eb17c6d": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/dcf45ad0-abbd-4bc8-a92a-529b169efb3e/a32111bf-7309-4508-ab2a-7c4c17519ac3": {
+    "family": "arithmetic_mean",
+    "reference_steps": 3,
+    "evidence_rows": 1
+  },
+  "TATQA/10708b14-3f01-44b7-ba75-6da6da8cbbac/4130346a-1575-43b3-9783-bc3596f6e85e": {
+    "family": "arithmetic_mean",
+    "reference_steps": 3,
+    "evidence_rows": 1
+  },
+  "TATQA/89157c94-ab57-4a48-817c-d5b32d20862f/372e9248-717a-4d90-9e96-9e8d9c73e9b8": {
+    "family": "other",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/77f00ddc-b25a-4a0f-b33d-a27fa465cb28/8196590b-84e7-4ec2-8ea6-905d637161fb": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/0fca9b08-2f12-4404-a5b6-888539a1184a/f5ee38c0-e747-4377-afa2-2a691ac11057": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/c66e5d6e-947b-4bc4-bfe2-d6015fc23bb7/8e14050a-c4f5-40c0-8d57-d613830b1698": {
+    "family": "arithmetic_mean",
+    "reference_steps": 4,
+    "evidence_rows": 1
+  },
+  "TATQA/9e728855-be02-47bd-9889-d6e5f5fc14e6/3823c86e-0923-425c-bb6f-1160aa31a882": {
+    "family": "other",
+    "reference_steps": 3,
+    "evidence_rows": 1
+  },
+  "TATQA/de1c7388-c0ab-45d5-9c5a-259273d3f42c/e7ec2691-9b9b-4ee2-977d-d02c380d23d8": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/67c8f293-ec58-4b02-a0bc-d1abadcbbede/1ce04373-2a23-4deb-a4de-ab5c771d34a9": {
+    "family": "other",
+    "reference_steps": 3,
+    "evidence_rows": 1
+  },
+  "TATQA/0ff0244d-7a27-4650-94ab-9cd26268e656/d470e917-5604-419c-bbd5-4b052877b96b": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/b6775f6f-36a7-4cf2-90bb-4b31fc346571/3d19f839-c48e-4d3c-a86a-d2187caf1c44": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/a10921c3-2206-4e1e-add7-4e5ff85b1d7f/e6b992c7-e4c6-4318-ad1d-108e51a61403": {
+    "family": "arithmetic_mean",
+    "reference_steps": 3,
+    "evidence_rows": 3
+  },
+  "TATQA/2002c085-baf7-464e-a355-dbb50824d407/4c603930-fc71-4924-8495-f25c8b6125e9": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/aea2257f-c275-4c9f-a4fe-81b0b39693eb/bad87e72-e0a5-47ec-8597-ede7309df174": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 2
+  },
+  "TATQA/67111519-017b-4638-9a74-41eb792c2f0f/897c5ed0-edb7-43a1-95a1-a693b827535a": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/de28d179-e91f-4453-a50b-5697dc080bee/981ed245-d879-42de-b1f6-f494f4ed106a": {
+    "family": "other",
+    "reference_steps": 2,
+    "evidence_rows": 3
+  },
+  "TATQA/d45efeed-2a80-463d-bca5-986a9c8774bd/123755c3-b501-4e2b-bbff-9704b0195b14": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  },
+  "TATQA/789a37d0-5d7f-422b-9bd4-46293cea01ca/0c703497-f7b7-4ed0-80fb-1ad2c7bee176": {
+    "family": "arithmetic_mean",
+    "reference_steps": 2,
+    "evidence_rows": 1
+  }
+}
