@@ -1,0 +1,62 @@
+{
+  "fresh": {
+    "questions": 30,
+    "correct": 25,
+    "equivalent": 24,
+    "p95_ms": 1115.7182349765203
+  },
+  "fresh/relative_change": {
+    "questions": 24,
+    "correct": 22,
+    "equivalent": 21,
+    "p95_ms": 1167.9247449908867
+  },
+  "fresh/ratio_of_amounts": {
+    "questions": 6,
+    "correct": 3,
+    "equivalent": 3,
+    "p95_ms": 978.8707249826984
+  },
+  "previous": {
+    "questions": 104,
+    "correct": 78,
+    "equivalent": 72,
+    "p95_ms": 1139.1692950157446
+  },
+  "previous/total": {
+    "questions": 29,
+    "correct": 25,
+    "equivalent": 23,
+    "p95_ms": 850.2144999918528
+  },
+  "previous/ratio_of_amounts": {
+    "questions": 32,
+    "correct": 16,
+    "equivalent": 16,
+    "p95_ms": 1097.2490649932297
+  },
+  "previous/relative_change": {
+    "questions": 32,
+    "correct": 31,
+    "equivalent": 27,
+    "p95_ms": 1082.4491749954175
+  },
+  "previous/combined_ratios": {
+    "questions": 6,
+    "correct": 5,
+    "equivalent": 5,
+    "p95_ms": 1346.3933000166435
+  },
+  "previous/net_amount": {
+    "questions": 3,
+    "correct": 0,
+    "equivalent": 0,
+    "p95_ms": 1025.7304600032512
+  },
+  "previous/sum_with_products": {
+    "questions": 2,
+    "correct": 1,
+    "equivalent": 1,
+    "p95_ms": 1042.1133049967466
+  }
+}

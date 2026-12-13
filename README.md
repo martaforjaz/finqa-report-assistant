@@ -144,3 +144,7 @@ See audit.csv for every prediction and summary.json for paired changes and disjo
 ### Frozen comparison on six arithmetic families, excluding means
 
 On 104 previously unused TAT-QA tables (one multi-step question per table, gold evidence supplied), the current system proposed an equivalent formula on 29 questions and returned 28 correct answers. Retraining on original formulas raised proposal coverage to 31 and returned 28 correct answers. Both selected an equivalent formula on 27 questions. The retrain gained two totals and lost two relative changes. Neither proposed an equivalent formula for any of the 32 ratios of calculated amounts. End-to-end p95 after evidence selection was 46.2 ms and 27.7 ms respectively on an RTX 5090, using the per-question median of three interleaved runs. The sample is intentionally stratified and several families are small. [Locked sample](diverse-evaluation/manifest.json) · [Paired results by family](diverse-evaluation/results/summary.json)
+
+### Transfer with a published FinQA LoRA
+
+With annotated evidence rows, the published Qwen3-4B FinQA adapter returned 78/104 correct answers (72 equivalent formulas) on the six-family test, versus 28/104 (27 equivalent formulas) for both prior systems. On 30 new tables it returned 25/30 (24 equivalent formulas), versus 17/30 and 16/30 for the frozen baselines. Of the new examples, 24 were relative changes. The adapter took about 1.1 seconds per question at p95 on an RTX 5090. [Methods, model credit and per-question results](lora-transfer/)
