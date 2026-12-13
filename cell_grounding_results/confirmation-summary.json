@@ -1,0 +1,30 @@
+{
+  "base": {
+    "errors": {
+      "correct": 50,
+      "mixed": 18,
+      "operation": 10,
+      "operands": 21,
+      "unresolved": 9,
+      "scale": 5,
+      "invalid": 2,
+      "order": 5
+    },
+    "p95_ms": 43.722280001384206
+  },
+  "cell": {
+    "errors": {
+      "correct": 50,
+      "mixed": 18,
+      "operation": 10,
+      "operands": 21,
+      "unresolved": 9,
+      "scale": 5,
+      "invalid": 2,
+      "order": 5
+    },
+    "p95_ms": 45.56004001351539
+  },
+  "gain": 0,
+  "loss": 0
+}

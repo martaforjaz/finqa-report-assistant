@@ -1,0 +1,184 @@
+{
+  "counts": {
+    "verifier": {
+      "questions": 120,
+      "correct_answer": 46,
+      "correct_answer_and_equivalent_program": 42
+    },
+    "base": {
+      "questions": 120,
+      "correct_answer": 45,
+      "correct_answer_and_equivalent_program": 41
+    }
+  },
+  "numeric_only": [
+    {
+      "id": "IQV/2016/page_65.pdf-3",
+      "variant": "verifier",
+      "program": [
+        "subtract(",
+        "815",
+        "781",
+        ")",
+        "divide(",
+        "#0",
+        "781",
+        ")",
+        "EOF"
+      ],
+      "reference": [
+        "divide(",
+        "34",
+        "781",
+        ")",
+        "EOF"
+      ]
+    },
+    {
+      "id": "IQV/2016/page_65.pdf-3",
+      "variant": "base",
+      "program": [
+        "subtract(",
+        "815",
+        "781",
+        ")",
+        "divide(",
+        "#0",
+        "781",
+        ")",
+        "EOF"
+      ],
+      "reference": [
+        "divide(",
+        "34",
+        "781",
+        ")",
+        "EOF"
+      ]
+    },
+    {
+      "id": "MA/2018/page_34.pdf-1",
+      "variant": "base",
+      "program": [
+        "subtract(",
+        "103.73",
+        "100.00",
+        ")",
+        "divide(",
+        "#0",
+        "100.00",
+        ")",
+        "EOF"
+      ],
+      "reference": [
+        "subtract(",
+        "103.73",
+        "const_100",
+        ")",
+        "divide(",
+        "#0",
+        "const_100",
+        ")",
+        "EOF"
+      ]
+    },
+    {
+      "id": "MA/2018/page_34.pdf-1",
+      "variant": "verifier",
+      "program": [
+        "subtract(",
+        "103.73",
+        "100.00",
+        ")",
+        "divide(",
+        "#0",
+        "100.00",
+        ")",
+        "EOF"
+      ],
+      "reference": [
+        "subtract(",
+        "103.73",
+        "const_100",
+        ")",
+        "divide(",
+        "#0",
+        "const_100",
+        ")",
+        "EOF"
+      ]
+    },
+    {
+      "id": "JKHY/2018/page_16.pdf-3",
+      "variant": "verifier",
+      "program": [
+        "subtract(",
+        "297.44",
+        "const_100",
+        ")",
+        "EOF"
+      ],
+      "reference": [
+        "subtract(",
+        "297.44",
+        "100.00",
+        ")",
+        "EOF"
+      ]
+    },
+    {
+      "id": "JKHY/2018/page_16.pdf-3",
+      "variant": "base",
+      "program": [
+        "subtract(",
+        "297.44",
+        "const_100",
+        ")",
+        "EOF"
+      ],
+      "reference": [
+        "subtract(",
+        "297.44",
+        "100.00",
+        ")",
+        "EOF"
+      ]
+    },
+    {
+      "id": "ZBH/2018/page_61.pdf-3",
+      "variant": "base",
+      "program": [
+        "divide(",
+        "31.3",
+        "187.4",
+        ")",
+        "EOF"
+      ],
+      "reference": [
+        "divide(",
+        "-31.3",
+        "-187.4",
+        ")",
+        "EOF"
+      ]
+    },
+    {
+      "id": "ZBH/2018/page_61.pdf-3",
+      "variant": "verifier",
+      "program": [
+        "divide(",
+        "31.3",
+        "187.4",
+        ")",
+        "EOF"
+      ],
+      "reference": [
+        "divide(",
+        "-31.3",
+        "-187.4",
+        ")",
+        "EOF"
+      ]
+    }
+  ]
+}

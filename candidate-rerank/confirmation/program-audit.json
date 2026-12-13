@@ -1,0 +1,182 @@
+{
+  "counts": {
+    "verifier": {
+      "questions": 120,
+      "correct_answer": 54,
+      "correct_answer_and_equivalent_program": 50
+    },
+    "base": {
+      "questions": 120,
+      "correct_answer": 50,
+      "correct_answer_and_equivalent_program": 47
+    }
+  },
+  "numeric_only": [
+    {
+      "id": "MO/2017/page_79.pdf-1",
+      "variant": "verifier",
+      "program": [
+        "add(",
+        "92",
+        "4",
+        ")",
+        "add(",
+        "#0",
+        "4",
+        ")",
+        "EOF"
+      ],
+      "reference": [
+        "add(",
+        "92",
+        "4",
+        ")",
+        "add(",
+        "#0",
+        "1",
+        ")",
+        "add(",
+        "#1",
+        "3",
+        ")",
+        "EOF"
+      ]
+    },
+    {
+      "id": "MO/2017/page_79.pdf-1",
+      "variant": "base",
+      "program": [
+        "add(",
+        "92",
+        "4",
+        ")",
+        "add(",
+        "#0",
+        "4",
+        ")",
+        "EOF"
+      ],
+      "reference": [
+        "add(",
+        "92",
+        "4",
+        ")",
+        "add(",
+        "#0",
+        "1",
+        ")",
+        "add(",
+        "#1",
+        "3",
+        ")",
+        "EOF"
+      ]
+    },
+    {
+      "id": "ZBH/2018/page_61.pdf-4",
+      "variant": "verifier",
+      "program": [
+        "divide(",
+        "177.0",
+        "187.4",
+        ")",
+        "EOF"
+      ],
+      "reference": [
+        "divide(",
+        "-177.0",
+        "-187.4",
+        ")",
+        "EOF"
+      ]
+    },
+    {
+      "id": "ZBH/2018/page_61.pdf-4",
+      "variant": "base",
+      "program": [
+        "divide(",
+        "177.0",
+        "187.4",
+        ")",
+        "EOF"
+      ],
+      "reference": [
+        "divide(",
+        "-177.0",
+        "-187.4",
+        ")",
+        "EOF"
+      ]
+    },
+    {
+      "id": "AAPL/2018/page_23.pdf-2",
+      "variant": "verifier",
+      "program": [
+        "subtract(",
+        "359",
+        "const_100",
+        ")",
+        "divide(",
+        "#0",
+        "const_100",
+        ")",
+        "EOF"
+      ],
+      "reference": [
+        "subtract(",
+        "359",
+        "100",
+        ")",
+        "divide(",
+        "#0",
+        "100",
+        ")",
+        "EOF"
+      ]
+    },
+    {
+      "id": "AAPL/2018/page_23.pdf-2",
+      "variant": "base",
+      "program": [
+        "subtract(",
+        "359",
+        "const_100",
+        ")",
+        "divide(",
+        "#0",
+        "const_100",
+        ")",
+        "EOF"
+      ],
+      "reference": [
+        "subtract(",
+        "359",
+        "100",
+        ")",
+        "divide(",
+        "#0",
+        "100",
+        ")",
+        "EOF"
+      ]
+    },
+    {
+      "id": "TFX/2006/page_50.pdf-2",
+      "variant": "verifier",
+      "program": [
+        "subtract(",
+        "0.1",
+        "5%",
+        ")",
+        "EOF"
+      ],
+      "reference": [
+        "divide(",
+        "0.1",
+        "const_2",
+        ")",
+        "EOF"
+      ]
+    }
+  ]
+}

@@ -15,6 +15,33 @@ For the second row, the generator was retrained with validation and test reports
 
 A later operand-only GRPO experiment corrected six answers and lost five. Its held-out score moved from 45 to 46 out of 120 and its validation accuracy fell. The supervised model is the reference for subsequent comparisons. [Training, audit and timings](operand-grpo/README.md)
 
+## Ranking alternative programs with table evidence
+
+The strongest of the new program-selection methods on the additional questions was a trained verifier that checks how candidate numbers line up with the table. It combines candidate programs from FinQANet with formula patterns retrieved from similar training questions. The verifier uses row labels, calendar years in the column headers, the decoder's scores for each number, and properties of the executed result. We independently implemented these ideas drawing on Wang et al.'s work on fine-grained evidence and prior work on retrieving similar question/program pairs. [Wang et al.](https://arxiv.org/abs/2206.08506) · [Case-Based Reasoning Approach for Solving Financial Question Answering](https://arxiv.org/abs/2405.13044)
+
+| Evaluation | Base → verifier, correct answers | Correct answers with equivalent programs | Gained / lost answers | p95, base → verifier |
+|---|---:|---:|---:|---:|
+| Original 120 held-out questions | 45 → 46 | 41 → 42 | 1 / 0 | 41.7 → 45.1 ms |
+| Further 120 questions on 115 of the same reports | 50 → 54 | 47 → 50 | 4 / 0 | 41.4 → 44.2 ms |
+
+All 120 original baseline programs matched the archived supervised predictions. The verifier was trained on candidates for 2,600 training questions. A 120-question validation set determined how strongly to favor the original prediction. The same verifier and selection rule were used in both evaluations. Both versions received annotated evidence. The tests measure numerical reasoning given that evidence. Program agreement was checked separately with the official FinQA symbolic evaluator. [Test predictions](candidate-rerank/predictions.jsonl) · [Further questions](candidate-rerank/confirmation/predictions.jsonl) · [Symbolic audit](candidate-rerank/confirmation/program-audit.json)
+
+The confirmation gain includes three newly correct formulas and one coincidental answer. For a Teleflex question, the reference calculation was 0.1 divided by 2. The selected program subtracted 5% from 0.1. Both yield 0.05. Pure operand errors also rose from 21 to 23 on this set. Across the 66 remaining errors, 35 had an answer-correct program among the candidates and 31 had none. These counts suggest evaluating candidate selection and generation separately, and training the verifier to recognize the correct calculation as well as the correct number. [Coverage by question](candidate-rerank/confirmation/coverage.json) · [Code](candidate_reranker.py)
+
+We also trained a separate operand scorer on 27,321 numeric source occurrences, using the question, row text, column header and operand position. Its best active setting tied the base on validation (62/120), then tied on both test sets (45/120 and 50/120). The validation rule retained the base. [Cell-scoring experiment](cell_grounding.py) · [Validation](cell_grounding_results/validation.json) · [Confirmation](cell_grounding_results/confirmation-summary.json)
+
+To reproduce, first train the supervised checkpoint using the [environment and base training command](operand-grpo/README.md). Run these commands from the repository root.
+
+```sh
+python candidate_reranker.py cache
+python candidate_reranker.py fit
+python candidate_reranker.py test
+python candidate_reranker.py coverage
+python candidate_reranker.py test --ids operand-grpo/confirmation-ids.json --output candidate-rerank/confirmation
+python candidate_reranker.py coverage --ids operand-grpo/confirmation-ids.json --output candidate-rerank/confirmation
+python check_program_equivalence.py candidate-rerank candidate-rerank/confirmation
+```
+
 ## Selecting programs by their executed values
 
 Inspired by Shi and colleagues, we tested whether multiple generated programs agreed on the same financial answer. We took the corrected greedy program and 16 operand-sampled programs from the frozen supervised model, executed them on the supplied evidence, and chose the most frequent valid numeric answer, breaking ties in candidate order. This is a single-input adaptation of execution-based selection. The original MBR-EXEC method also compares programs on multiple inputs. [Shi et al., EMNLP 2022](https://aclanthology.org/2022.emnlp-main.231/)
@@ -24,7 +51,7 @@ Inspired by Shi and colleagues, we tested whether multiple generated programs ag
 | Previously evaluated 120 questions on held-out reports | 45 | 45 | 59 |
 | 120 further questions on 115 of those held-out reports | 50 | 50 | 65 |
 
-On the further questions, voting gained four answers and lost four. The 65 counts questions where a candidate reached the reference answer, even if the selector chose a different one. It measures the opportunity for better selection. The second set was fixed before either new selection method was scored and excludes previously evaluated question IDs. It shares report families with the first set. Both tests use annotated evidence and the same report-disjoint supervised checkpoint. [Code](execution_voting.py) · [Further question IDs](operand-grpo/confirmation-ids.json) · [Paired outputs and timings](operand-grpo/execution-voting.jsonl)
+On the further questions, voting gained four answers and lost four. The figure of 65 counts questions where a candidate reached the reference answer, even if the selector chose a different one. It measures the opportunity for better selection. The second set was fixed before either new selection method was scored and excludes previously evaluated question IDs. It shares report families with the first set. Both tests use annotated evidence and the same report-disjoint supervised checkpoint. [Code](execution_voting.py) · [Further question IDs](operand-grpo/confirmation-ids.json) · [Paired outputs and timings](operand-grpo/execution-voting.jsonl)
 
 ## FinQANet results
 

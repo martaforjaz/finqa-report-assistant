@@ -1,0 +1,613 @@
+{
+  "summary": {
+    "n": 120,
+    "any_correct": 89,
+    "base_correct": 50,
+    "verifier_correct": 54,
+    "covered_but_missed": 35,
+    "no_correct_candidate": 31,
+    "median_candidate_count": 48.0
+  },
+  "questions": [
+    {
+      "id": "UPS/2015/page_108.pdf-3",
+      "candidates": 9,
+      "any_correct": true
+    },
+    {
+      "id": "CE/2005/page_56.pdf-3",
+      "candidates": 48,
+      "any_correct": true
+    },
+    {
+      "id": "SNPS/2017/page_99.pdf-1",
+      "candidates": 8,
+      "any_correct": true
+    },
+    {
+      "id": "DG/2009/page_87.pdf-1",
+      "candidates": 6,
+      "any_correct": true
+    },
+    {
+      "id": "VLO/2016/page_23.pdf-3",
+      "candidates": 44,
+      "any_correct": false
+    },
+    {
+      "id": "CDNS/2016/page_76.pdf-2",
+      "candidates": 48,
+      "any_correct": true
+    },
+    {
+      "id": "IPG/2003/page_89.pdf-2",
+      "candidates": 27,
+      "any_correct": false
+    },
+    {
+      "id": "IPG/2007/page_97.pdf-3",
+      "candidates": 48,
+      "any_correct": true
+    },
+    {
+      "id": "HUM/2005/page_80.pdf-3",
+      "candidates": 36,
+      "any_correct": false
+    },
+    {
+      "id": "BLK/2009/page_98.pdf-3",
+      "candidates": 64,
+      "any_correct": true
+    },
+    {
+      "id": "RE/2010/page_42.pdf-1",
+      "candidates": 48,
+      "any_correct": true
+    },
+    {
+      "id": "HUM/2008/page_18.pdf-4",
+      "candidates": 32,
+      "any_correct": true
+    },
+    {
+      "id": "EW/2004/page_94.pdf-1",
+      "candidates": 48,
+      "any_correct": true
+    },
+    {
+      "id": "KIM/2006/page_67.pdf-3",
+      "candidates": 64,
+      "any_correct": true
+    },
+    {
+      "id": "HUM/2004/page_78.pdf-1",
+      "candidates": 48,
+      "any_correct": false
+    },
+    {
+      "id": "OKE/2007/page_51.pdf-1",
+      "candidates": 21,
+      "any_correct": true
+    },
+    {
+      "id": "MAS/2013/page_27.pdf-1",
+      "candidates": 24,
+      "any_correct": true
+    },
+    {
+      "id": "UNP/2017/page_50.pdf-4",
+      "candidates": 16,
+      "any_correct": true
+    },
+    {
+      "id": "HFC/2018/page_43.pdf-2",
+      "candidates": 21,
+      "any_correct": true
+    },
+    {
+      "id": "DISH/2002/page_94.pdf-3",
+      "candidates": 64,
+      "any_correct": false
+    },
+    {
+      "id": "MO/2017/page_79.pdf-1",
+      "candidates": 80,
+      "any_correct": true
+    },
+    {
+      "id": "BKNG/2018/page_34.pdf-1",
+      "candidates": 60,
+      "any_correct": true
+    },
+    {
+      "id": "ANET/2017/page_156.pdf-3",
+      "candidates": 4,
+      "any_correct": false
+    },
+    {
+      "id": "ORLY/2017/page_30.pdf-3",
+      "candidates": 20,
+      "any_correct": true
+    },
+    {
+      "id": "STZ/2005/page_57.pdf-3",
+      "candidates": 27,
+      "any_correct": true
+    },
+    {
+      "id": "CAT/2018/page_38.pdf-2",
+      "candidates": 32,
+      "any_correct": false
+    },
+    {
+      "id": "AAPL/2018/page_23.pdf-2",
+      "candidates": 30,
+      "any_correct": true
+    },
+    {
+      "id": "DVN/2017/page_31.pdf-2",
+      "candidates": 48,
+      "any_correct": true
+    },
+    {
+      "id": "GPN/2016/page_29.pdf-2",
+      "candidates": 64,
+      "any_correct": false
+    },
+    {
+      "id": "FITB/2013/page_84.pdf-1",
+      "candidates": 27,
+      "any_correct": true
+    },
+    {
+      "id": "CNC/2006/page_37.pdf-3",
+      "candidates": 48,
+      "any_correct": true
+    },
+    {
+      "id": "AAL/2018/page_13.pdf-4",
+      "candidates": 80,
+      "any_correct": false
+    },
+    {
+      "id": "MKTX/2014/page_39.pdf-2",
+      "candidates": 16,
+      "any_correct": true
+    },
+    {
+      "id": "HUM/2018/page_129.pdf-2",
+      "candidates": 64,
+      "any_correct": true
+    },
+    {
+      "id": "PKG/2018/page_66.pdf-1",
+      "candidates": 32,
+      "any_correct": true
+    },
+    {
+      "id": "SLG/2012/page_87.pdf-1",
+      "candidates": 48,
+      "any_correct": true
+    },
+    {
+      "id": "ETFC/2015/page_25.pdf-1",
+      "candidates": 48,
+      "any_correct": true
+    },
+    {
+      "id": "AAPL/2002/page_23.pdf-4",
+      "candidates": 53,
+      "any_correct": false
+    },
+    {
+      "id": "VTR/2006/page_48.pdf-4",
+      "candidates": 27,
+      "any_correct": true
+    },
+    {
+      "id": "V/2016/page_132.pdf-1",
+      "candidates": 48,
+      "any_correct": true
+    },
+    {
+      "id": "RCL/2005/page_40.pdf-4",
+      "candidates": 60,
+      "any_correct": false
+    },
+    {
+      "id": "RSG/2008/page_131.pdf-1",
+      "candidates": 48,
+      "any_correct": true
+    },
+    {
+      "id": "RE/2016/page_40.pdf-2",
+      "candidates": 48,
+      "any_correct": true
+    },
+    {
+      "id": "KHC/2017/page_21.pdf-4",
+      "candidates": 52,
+      "any_correct": false
+    },
+    {
+      "id": "EMN/2006/page_108.pdf-2",
+      "candidates": 24,
+      "any_correct": true
+    },
+    {
+      "id": "TFX/2014/page_44.pdf-4",
+      "candidates": 36,
+      "any_correct": false
+    },
+    {
+      "id": "ADI/2007/page_82.pdf-2",
+      "candidates": 32,
+      "any_correct": true
+    },
+    {
+      "id": "C/2016/page_120.pdf-4",
+      "candidates": 48,
+      "any_correct": true
+    },
+    {
+      "id": "JPM/2016/page_73.pdf-4",
+      "candidates": 78,
+      "any_correct": true
+    },
+    {
+      "id": "VLO/2017/page_28.pdf-2",
+      "candidates": 20,
+      "any_correct": true
+    },
+    {
+      "id": "MRO/2018/page_96.pdf-2",
+      "candidates": 36,
+      "any_correct": true
+    },
+    {
+      "id": "CAG/2007/page_49.pdf-1",
+      "candidates": 32,
+      "any_correct": true
+    },
+    {
+      "id": "HST/2017/page_142.pdf-2",
+      "candidates": 48,
+      "any_correct": true
+    },
+    {
+      "id": "GPN/2007/page_97.pdf-1",
+      "candidates": 64,
+      "any_correct": true
+    },
+    {
+      "id": "HOLX/2011/page_142.pdf-1",
+      "candidates": 4,
+      "any_correct": false
+    },
+    {
+      "id": "SLG/2002/page_56.pdf-3",
+      "candidates": 64,
+      "any_correct": true
+    },
+    {
+      "id": "AAPL/2007/page_48.pdf-3",
+      "candidates": 48,
+      "any_correct": true
+    },
+    {
+      "id": "MSI/2013/page_87.pdf-1",
+      "candidates": 61,
+      "any_correct": false
+    },
+    {
+      "id": "SNPS/2013/page_61.pdf-2",
+      "candidates": 48,
+      "any_correct": true
+    },
+    {
+      "id": "FRT/2011/page_115.pdf-1",
+      "candidates": 27,
+      "any_correct": true
+    },
+    {
+      "id": "VNO/2006/page_95.pdf-1",
+      "candidates": 64,
+      "any_correct": false
+    },
+    {
+      "id": "JPM/2017/page_83.pdf-3",
+      "candidates": 48,
+      "any_correct": false
+    },
+    {
+      "id": "TFX/2006/page_50.pdf-2",
+      "candidates": 64,
+      "any_correct": true
+    },
+    {
+      "id": "LKQ/2007/page_82.pdf-2",
+      "candidates": 48,
+      "any_correct": true
+    },
+    {
+      "id": "VLO/2014/page_23.pdf-1",
+      "candidates": 55,
+      "any_correct": false
+    },
+    {
+      "id": "HIG/2013/page_212.pdf-1",
+      "candidates": 80,
+      "any_correct": false
+    },
+    {
+      "id": "BDX/2009/page_81.pdf-1",
+      "candidates": 24,
+      "any_correct": true
+    },
+    {
+      "id": "SNPS/2009/page_59.pdf-1",
+      "candidates": 10,
+      "any_correct": true
+    },
+    {
+      "id": "IP/2015/page_83.pdf-1",
+      "candidates": 32,
+      "any_correct": true
+    },
+    {
+      "id": "IP/2016/page_52.pdf-3",
+      "candidates": 16,
+      "any_correct": true
+    },
+    {
+      "id": "AOS/2007/page_17.pdf-1",
+      "candidates": 53,
+      "any_correct": true
+    },
+    {
+      "id": "FRT/2004/page_53.pdf-2",
+      "candidates": 48,
+      "any_correct": true
+    },
+    {
+      "id": "SWKS/2008/page_105.pdf-3",
+      "candidates": 16,
+      "any_correct": false
+    },
+    {
+      "id": "VTR/2003/page_39.pdf-1",
+      "candidates": 10,
+      "any_correct": true
+    },
+    {
+      "id": "BLK/2008/page_75.pdf-4",
+      "candidates": 32,
+      "any_correct": true
+    },
+    {
+      "id": "AAPL/2010/page_42.pdf-3",
+      "candidates": 28,
+      "any_correct": true
+    },
+    {
+      "id": "RCL/2013/page_18.pdf-3",
+      "candidates": 48,
+      "any_correct": true
+    },
+    {
+      "id": "MSI/2018/page_32.pdf-1",
+      "candidates": 64,
+      "any_correct": false
+    },
+    {
+      "id": "JKHY/2015/page_20.pdf-3",
+      "candidates": 55,
+      "any_correct": true
+    },
+    {
+      "id": "ZBH/2018/page_61.pdf-4",
+      "candidates": 60,
+      "any_correct": true
+    },
+    {
+      "id": "WRK/2019/page_38.pdf-1",
+      "candidates": 48,
+      "any_correct": false
+    },
+    {
+      "id": "STT/2001/page_41.pdf-1",
+      "candidates": 64,
+      "any_correct": false
+    },
+    {
+      "id": "RE/2014/page_106.pdf-1",
+      "candidates": 48,
+      "any_correct": true
+    },
+    {
+      "id": "MAA/2018/page_19.pdf-2",
+      "candidates": 16,
+      "any_correct": true
+    },
+    {
+      "id": "SLG/2010/page_90.pdf-2",
+      "candidates": 48,
+      "any_correct": false
+    },
+    {
+      "id": "AMAT/2012/page_37.pdf-2",
+      "candidates": 64,
+      "any_correct": false
+    },
+    {
+      "id": "MAA/2015/page_57.pdf-4",
+      "candidates": 48,
+      "any_correct": true
+    },
+    {
+      "id": "DVN/2011/page_26.pdf-2",
+      "candidates": 60,
+      "any_correct": true
+    },
+    {
+      "id": "EOG/2016/page_78.pdf-2",
+      "candidates": 48,
+      "any_correct": true
+    },
+    {
+      "id": "SWKS/2011/page_82.pdf-2",
+      "candidates": 16,
+      "any_correct": true
+    },
+    {
+      "id": "APD/2015/page_54.pdf-2",
+      "candidates": 28,
+      "any_correct": true
+    },
+    {
+      "id": "IPG/2018/page_52.pdf-1",
+      "candidates": 48,
+      "any_correct": true
+    },
+    {
+      "id": "SYY/2014/page_16.pdf-1",
+      "candidates": 48,
+      "any_correct": true
+    },
+    {
+      "id": "BDX/2017/page_32.pdf-2",
+      "candidates": 48,
+      "any_correct": false
+    },
+    {
+      "id": "HII/2018/page_64.pdf-3",
+      "candidates": 48,
+      "any_correct": false
+    },
+    {
+      "id": "V/2019/page_49.pdf-2",
+      "candidates": 40,
+      "any_correct": true
+    },
+    {
+      "id": "GIS/2014/page_25.pdf-1",
+      "candidates": 32,
+      "any_correct": true
+    },
+    {
+      "id": "RL/2011/page_14.pdf-1",
+      "candidates": 32,
+      "any_correct": true
+    },
+    {
+      "id": "IQV/2016/page_57.pdf-1",
+      "candidates": 28,
+      "any_correct": true
+    },
+    {
+      "id": "CE/2007/page_125.pdf-3",
+      "candidates": 32,
+      "any_correct": true
+    },
+    {
+      "id": "ADI/2012/page_65.pdf-1",
+      "candidates": 48,
+      "any_correct": false
+    },
+    {
+      "id": "AWK/2015/page_106.pdf-1",
+      "candidates": 52,
+      "any_correct": true
+    },
+    {
+      "id": "ZBH/2013/page_68.pdf-1",
+      "candidates": 32,
+      "any_correct": true
+    },
+    {
+      "id": "MAR/2005/page_52.pdf-1",
+      "candidates": 64,
+      "any_correct": true
+    },
+    {
+      "id": "APTV/2016/page_47.pdf-1",
+      "candidates": 16,
+      "any_correct": true
+    },
+    {
+      "id": "CDW/2013/page_33.pdf-2",
+      "candidates": 64,
+      "any_correct": false
+    },
+    {
+      "id": "ADBE/2003/page_111.pdf-1",
+      "candidates": 32,
+      "any_correct": true
+    },
+    {
+      "id": "JKHY/2018/page_16.pdf-1",
+      "candidates": 65,
+      "any_correct": false
+    },
+    {
+      "id": "SLB/2006/page_82.pdf-3",
+      "candidates": 16,
+      "any_correct": true
+    },
+    {
+      "id": "MA/2010/page_107.pdf-2",
+      "candidates": 48,
+      "any_correct": true
+    },
+    {
+      "id": "LMT/2002/page_33.pdf-1",
+      "candidates": 16,
+      "any_correct": true
+    },
+    {
+      "id": "MA/2018/page_34.pdf-2",
+      "candidates": 48,
+      "any_correct": true
+    },
+    {
+      "id": "VNO/2008/page_183.pdf-2",
+      "candidates": 48,
+      "any_correct": false
+    },
+    {
+      "id": "ADI/2016/page_61.pdf-2",
+      "candidates": 15,
+      "any_correct": true
+    },
+    {
+      "id": "HOLX/2005/page_61.pdf-2",
+      "candidates": 48,
+      "any_correct": true
+    },
+    {
+      "id": "UPS/2015/page_35.pdf-1",
+      "candidates": 96,
+      "any_correct": true
+    },
+    {
+      "id": "CE/2005/page_56.pdf-4",
+      "candidates": 64,
+      "any_correct": true
+    },
+    {
+      "id": "VLO/2016/page_23.pdf-2",
+      "candidates": 52,
+      "any_correct": true
+    },
+    {
+      "id": "CDNS/2016/page_76.pdf-1",
+      "candidates": 44,
+      "any_correct": true
+    },
+    {
+      "id": "IPG/2007/page_97.pdf-2",
+      "candidates": 44,
+      "any_correct": true
+    }
+  ]
+}

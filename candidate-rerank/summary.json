@@ -1,0 +1,32 @@
+{
+  "verifier": {
+    "errors": {
+      "correct": 46,
+      "mixed": 22,
+      "operation": 14,
+      "order": 5,
+      "operands": 30,
+      "unresolved": 1,
+      "invalid": 2
+    },
+    "p95_ms": 45.06685497763101
+  },
+  "base": {
+    "errors": {
+      "correct": 45,
+      "mixed": 21,
+      "operation": 12,
+      "order": 5,
+      "operands": 23,
+      "unresolved": 9,
+      "invalid": 5
+    },
+    "p95_ms": 41.69096002005972
+  },
+  "paired": {
+    "gain": 1,
+    "loss": 0
+  },
+  "matched_baseline_programs": 120,
+  "previously_measured_questions": 120
+}
