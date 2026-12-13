@@ -15,6 +15,10 @@ For the second row, the generator was retrained with validation and test reports
 
 A later operand-only GRPO experiment corrected six answers and lost five. Its held-out score moved from 45 to 46 out of 120 and its validation accuracy fell. The supervised model is the reference for subsequent comparisons. [Training, audit and timings](operand-grpo/README.md)
 
+## Checking both the value and the calculation
+
+On 120 questions from 29 newly held-out reports, the supervised generator, the numeric verifier and a new formula verifier all produced the correct value with an equivalent formula on the **same 54 questions**. They returned the correct numeric value on 56, 57 and 56 questions respectively. The numeric verifier's extra answer came from a calculation that happened to give the right value for one UPS report. An equivalent formula was available among the candidates on 88 questions. This leaves 34 missed opportunities to select a correct formula and 32 questions requiring better candidates. [Experiment, timings and per-question results](semantic-verifier/README.md)
+
 ## Ranking alternative programs with table evidence
 
 The strongest of the new program-selection methods on the additional questions was a trained verifier that checks how candidate numbers line up with the table. It combines candidate programs from FinQANet with formula patterns retrieved from similar training questions. The verifier uses row labels, calendar years in the column headers, the decoder's scores for each number, and properties of the executed result. We independently implemented these ideas drawing on Wang et al.'s work on fine-grained evidence and prior work on retrieving similar question/program pairs. [Wang et al.](https://arxiv.org/abs/2206.08506) · [Case-Based Reasoning Approach for Solving Financial Question Answering](https://arxiv.org/abs/2405.13044)

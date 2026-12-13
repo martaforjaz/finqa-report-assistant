@@ -1,0 +1,8 @@
+{
+  "split_sha256": "34fe065c625f177e7e382b107d498a74713e916d9ee1dc326f36f615da9afa71",
+  "seed": 731,
+  "train_reports": 605,
+  "validation_reports": 120,
+  "test_reports": 29,
+  "gpu": "NVIDIA GeForce RTX 5090"
+}

@@ -1,0 +1,8 @@
+{
+  "test_questions": 120,
+  "numeric_candidate_available": 92,
+  "equivalent_candidate_available": 88,
+  "semantic_selected_equivalent": 54,
+  "equivalent_candidate_available_but_missed": 34,
+  "no_equivalent_candidate": 32
+}

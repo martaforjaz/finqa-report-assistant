@@ -1,0 +1,88 @@
+{
+  "metric_order": [
+    "execution_correct",
+    "execution_and_program_equivalent"
+  ],
+  "validation_count": 120,
+  "numeric_margin": 3,
+  "semantic_margin": 3,
+  "numeric_validation_grid": {
+    "0": [
+      61,
+      59
+    ],
+    "0.25": [
+      61,
+      59
+    ],
+    "0.5": [
+      61,
+      59
+    ],
+    "1": [
+      61,
+      59
+    ],
+    "2": [
+      61,
+      59
+    ],
+    "3": [
+      61,
+      59
+    ]
+  },
+  "semantic_validation_grid": {
+    "0": [
+      62,
+      59
+    ],
+    "0.25": [
+      62,
+      59
+    ],
+    "0.5": [
+      62,
+      59
+    ],
+    "1": [
+      62,
+      59
+    ],
+    "2": [
+      61,
+      59
+    ],
+    "3": [
+      61,
+      59
+    ]
+  },
+  "validation": {
+    "base": [
+      61,
+      59
+    ],
+    "numeric": [
+      61,
+      59
+    ],
+    "semantic": [
+      61,
+      59
+    ]
+  },
+  "selected_arm": "numeric",
+  "training": {
+    "swapped_negative": 3047,
+    "year_negative": 4933,
+    "same_answer_inequivalent_negative": 597,
+    "synthetic_collision_negative": 197,
+    "questions": 2600,
+    "native_candidates": 111050,
+    "semantic_training_candidates": 116785,
+    "equivalent_training_positives": 2879,
+    "questions_without_semantic_positives": 0
+  },
+  "split_sha256": "34fe065c625f177e7e382b107d498a74713e916d9ee1dc326f36f615da9afa71"
+}

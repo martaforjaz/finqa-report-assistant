@@ -146,7 +146,7 @@ def grounding(x):
                         cells[-abs(val)].append((int(rowkey[1]),col,year,overlap))
     return years,cells
 
-def candidate_set(x, baseline, index):
+def candidate_set(x, baseline, index, extra_programs=()):
     tok,ans,logits=baseline
     q=x['qa']['question'].lower()
     years,cells=grounding(x)
@@ -174,6 +174,9 @@ def candidate_set(x, baseline, index):
         for a,b in product(opts[0],opts[1] if 'B' in t else ['']):
             tt=tuple(a if v=='A' else b if v=='B' else v for v in t)
             candidates.setdefault(tt,None)
+    # Extra labeled candidates are supplied only by the semantic training experiment.
+    for program in extra_programs:
+        candidates.setdefault(tuple(program), None)
     scores=[]; outs=[]; tokens=[]
     for tt in candidates:
         v=candidates[tt] if tt==tuple(tok) else program_output(list(tt),x['table'])

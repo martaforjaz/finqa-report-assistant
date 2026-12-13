@@ -1,0 +1,107 @@
+{
+  "variants": {
+    "base": {
+      "questions": 120,
+      "reports": 29,
+      "execution_correct": 56,
+      "execution_and_formula_correct": 54,
+      "correct_value_only": 2,
+      "p95_ms": 38.68992499774321,
+      "errors": {
+        "mixed": 20,
+        "operands": 25,
+        "correct": 56,
+        "operation": 10,
+        "unresolved": 5,
+        "invalid": 3,
+        "order": 1
+      }
+    },
+    "numeric": {
+      "questions": 120,
+      "reports": 29,
+      "execution_correct": 57,
+      "execution_and_formula_correct": 54,
+      "correct_value_only": 3,
+      "p95_ms": 42.93204001151025,
+      "errors": {
+        "mixed": 20,
+        "operands": 27,
+        "correct": 57,
+        "operation": 9,
+        "unresolved": 3,
+        "invalid": 3,
+        "order": 1
+      }
+    },
+    "semantic": {
+      "questions": 120,
+      "reports": 29,
+      "execution_correct": 56,
+      "execution_and_formula_correct": 54,
+      "correct_value_only": 2,
+      "p95_ms": 43.09861499350518,
+      "errors": {
+        "mixed": 20,
+        "operands": 26,
+        "correct": 56,
+        "operation": 10,
+        "unresolved": 4,
+        "invalid": 3,
+        "order": 1
+      }
+    }
+  },
+  "paired": {
+    "base_to_numeric": {
+      "execution_correct": {
+        "gained": 1,
+        "lost": 0,
+        "gained_ids": [
+          "UPS/2009/page_33.pdf-4"
+        ],
+        "lost_ids": []
+      },
+      "execution_and_formula_correct": {
+        "gained": 0,
+        "lost": 0,
+        "gained_ids": [],
+        "lost_ids": []
+      }
+    },
+    "base_to_semantic": {
+      "execution_correct": {
+        "gained": 0,
+        "lost": 0,
+        "gained_ids": [],
+        "lost_ids": []
+      },
+      "execution_and_formula_correct": {
+        "gained": 0,
+        "lost": 0,
+        "gained_ids": [],
+        "lost_ids": []
+      }
+    },
+    "numeric_to_semantic": {
+      "execution_correct": {
+        "gained": 0,
+        "lost": 1,
+        "gained_ids": [],
+        "lost_ids": [
+          "UPS/2009/page_33.pdf-4"
+        ]
+      },
+      "execution_and_formula_correct": {
+        "gained": 0,
+        "lost": 0,
+        "gained_ids": [],
+        "lost_ids": []
+      }
+    }
+  },
+  "validation_selected_arm": "numeric",
+  "repetitions_per_question": 3,
+  "timing_seed": 118751,
+  "split_sha256": "34fe065c625f177e7e382b107d498a74713e916d9ee1dc326f36f615da9afa71"
+}
