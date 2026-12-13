@@ -1,0 +1,16 @@
+{
+  "train_examples": 5036,
+  "validation_correct": [
+    35,
+    50,
+    51,
+    59
+  ],
+  "identical_weight_tensors": 13,
+  "total_weight_tensors": 231,
+  "sha256": {
+    "current": "79363afd587bcbd349550f8546c5ff6f4fff35e41687a54b75a3bcd7a3fcd18c",
+    "control": "ab22bd53750fbed3193fd9473836b1034e58de9f496eda1a11cd68488b63c875"
+  },
+  "split_sha256": "34fe065c625f177e7e382b107d498a74713e916d9ee1dc326f36f615da9afa71"
+}

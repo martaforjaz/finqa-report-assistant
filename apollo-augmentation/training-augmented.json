@@ -1,0 +1,219 @@
+{
+  "split_sha256": "34fe065c625f177e7e382b107d498a74713e916d9ee1dc326f36f615da9afa71",
+  "sha256": "3ecaafa90bcc05cd98d821d9e469cc67a0d0bd50c75423eef67cc79e9be963ee",
+  "seed": 731,
+  "target_seed": 825,
+  "replacement_probability": 0.5,
+  "train_examples": 5036,
+  "multistep_train_examples": 2045,
+  "augmented_questions": 1926,
+  "eligible_by_transformation": {
+    "schedule": 145,
+    "distribute": 1419,
+    "commute": 1325,
+    "rearrange_sum": 45,
+    "associate": 373,
+    "rearrange_quotient": 258,
+    "elide_unused_or_shared_steps": 21
+  },
+  "used_by_transformation": {
+    "commute": 921,
+    "distribute": 2298,
+    "rearrange_quotient": 265,
+    "rearrange_sum": 40,
+    "associate": 171,
+    "schedule": 74,
+    "elide_unused_or_shared_steps": 22
+  },
+  "examples": {
+    "schedule": {
+      "id": "HWM/2016/page_50.pdf-2",
+      "reference": "divide(225, 986), divide(224, 983), subtract(#0, #1)",
+      "equivalent": [
+        "divide(",
+        "224",
+        "983",
+        ")",
+        "divide(",
+        "225",
+        "986",
+        ")",
+        "subtract(",
+        "#1",
+        "#0",
+        ")",
+        "EOF"
+      ],
+      "exact_rational_substitutions": 12
+    },
+    "distribute": {
+      "id": "JPM/2018/page_73.pdf-4",
+      "reference": "divide(115.18, 100), divide(113.68, 100), subtract(#0, const_1), subtract(#1, const_1), add(#2, #3), divide(#4, const_2)",
+      "equivalent": [
+        "divide(",
+        "115.18",
+        "100",
+        ")",
+        "subtract(",
+        "#0",
+        "const_1",
+        ")",
+        "divide(",
+        "#1",
+        "const_2",
+        ")",
+        "divide(",
+        "113.68",
+        "100",
+        ")",
+        "subtract(",
+        "#3",
+        "const_1",
+        ")",
+        "divide(",
+        "#4",
+        "const_2",
+        ")",
+        "add(",
+        "#2",
+        "#5",
+        ")",
+        "EOF"
+      ],
+      "exact_rational_substitutions": 12
+    },
+    "commute": {
+      "id": "JPM/2018/page_73.pdf-4",
+      "reference": "divide(115.18, 100), divide(113.68, 100), subtract(#0, const_1), subtract(#1, const_1), add(#2, #3), divide(#4, const_2)",
+      "equivalent": [
+        "divide(",
+        "113.68",
+        "100",
+        ")",
+        "subtract(",
+        "#0",
+        "const_1",
+        ")",
+        "divide(",
+        "115.18",
+        "100",
+        ")",
+        "subtract(",
+        "#2",
+        "const_1",
+        ")",
+        "add(",
+        "#1",
+        "#3",
+        ")",
+        "divide(",
+        "#4",
+        "const_2",
+        ")",
+        "EOF"
+      ],
+      "exact_rational_substitutions": 12
+    },
+    "rearrange_sum": {
+      "id": "JPM/2018/page_73.pdf-4",
+      "reference": "divide(115.18, 100), divide(113.68, 100), subtract(#0, const_1), subtract(#1, const_1), add(#2, #3), divide(#4, const_2)",
+      "equivalent": [
+        "divide(",
+        "115.18",
+        "100",
+        ")",
+        "divide(",
+        "113.68",
+        "100",
+        ")",
+        "subtract(",
+        "#1",
+        "const_1",
+        ")",
+        "add(",
+        "#0",
+        "#2",
+        ")",
+        "subtract(",
+        "#3",
+        "const_1",
+        ")",
+        "divide(",
+        "#4",
+        "const_2",
+        ")",
+        "EOF"
+      ],
+      "exact_rational_substitutions": 12
+    },
+    "associate": {
+      "id": "ETR/2016/page_144.pdf-3",
+      "reference": "add(307403, 828084), add(#0, 724899)",
+      "equivalent": [
+        "add(",
+        "828084",
+        "724899",
+        ")",
+        "add(",
+        "307403",
+        "#0",
+        ")",
+        "EOF"
+      ],
+      "exact_rational_substitutions": 12
+    },
+    "rearrange_quotient": {
+      "id": "IP/2012/page_57.pdf-2",
+      "reference": "multiply(2.5, const_1000), divide(#0, 3710)",
+      "equivalent": [
+        "divide(",
+        "2.5",
+        "3710",
+        ")",
+        "multiply(",
+        "#0",
+        "const_1000",
+        ")",
+        "EOF"
+      ],
+      "exact_rational_substitutions": 12
+    },
+    "elide_unused_or_shared_steps": {
+      "id": "LLY/2018/page_75.pdf-4",
+      "reference": "subtract(72.47, 71.46), divide(1.1, 71.46)",
+      "equivalent": [
+        "divide(",
+        "1.1",
+        "71.46",
+        ")",
+        "EOF"
+      ],
+      "exact_rational_substitutions": 12
+    }
+  },
+  "epochs": [
+    {
+      "updates": 420,
+      "replaced": 937
+    },
+    {
+      "updates": 420,
+      "replaced": 954
+    },
+    {
+      "updates": 420,
+      "replaced": 991
+    },
+    {
+      "updates": 420,
+      "replaced": 909
+    }
+  ],
+  "validation_correct": [
+    42,
+    48,
+    52,
+    51
+  ],
+  "selected_epoch": 3
+}

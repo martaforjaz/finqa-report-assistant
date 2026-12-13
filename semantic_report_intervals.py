@@ -7,8 +7,8 @@ from pathlib import Path
 import numpy as np
 
 
-def cluster_intervals(rows, seed=73189, repetitions=50000, arms=("base", "numeric", "semantic")):
-    metrics = ("execution_correct", "execution_and_formula_correct")
+def cluster_intervals(rows, seed=73189, repetitions=50000, arms=("base", "numeric", "semantic"),
+                      metrics=("execution_correct", "execution_and_formula_correct")):
     by_id = {}
     for row in rows:
         assert row["report"] == row["id"].rsplit("/", 1)[0]
