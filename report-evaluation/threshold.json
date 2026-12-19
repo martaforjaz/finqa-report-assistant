@@ -1,0 +1,132 @@
+{
+  "options": [
+    {
+      "all_sources": 34,
+      "answers": 26,
+      "formulas": 17,
+      "formulas_with_unique_gold_sources": 16,
+      "n": 67,
+      "outcomes": {
+        "correct": 26,
+        "generation": 16,
+        "missing_evidence": 25
+      },
+      "threshold": 0
+    },
+    {
+      "all_sources": 32,
+      "answers": 25,
+      "formulas": 16,
+      "formulas_with_unique_gold_sources": 16,
+      "n": 60,
+      "outcomes": {
+        "correct": 25,
+        "generation": 14,
+        "missing_evidence": 21
+      },
+      "threshold": 0.1
+    },
+    {
+      "all_sources": 29,
+      "answers": 23,
+      "formulas": 15,
+      "formulas_with_unique_gold_sources": 15,
+      "n": 54,
+      "outcomes": {
+        "correct": 23,
+        "generation": 13,
+        "missing_evidence": 18
+      },
+      "threshold": 0.2
+    },
+    {
+      "all_sources": 29,
+      "answers": 22,
+      "formulas": 14,
+      "formulas_with_unique_gold_sources": 14,
+      "n": 51,
+      "outcomes": {
+        "correct": 22,
+        "generation": 13,
+        "missing_evidence": 16
+      },
+      "threshold": 0.3
+    },
+    {
+      "all_sources": 25,
+      "answers": 19,
+      "formulas": 12,
+      "formulas_with_unique_gold_sources": 12,
+      "n": 43,
+      "outcomes": {
+        "correct": 19,
+        "generation": 12,
+        "missing_evidence": 12
+      },
+      "threshold": 0.4
+    },
+    {
+      "all_sources": 24,
+      "answers": 19,
+      "formulas": 12,
+      "formulas_with_unique_gold_sources": 12,
+      "n": 38,
+      "outcomes": {
+        "correct": 19,
+        "generation": 11,
+        "missing_evidence": 8
+      },
+      "threshold": 0.5
+    },
+    {
+      "all_sources": 16,
+      "answers": 10,
+      "formulas": 7,
+      "formulas_with_unique_gold_sources": 7,
+      "n": 26,
+      "outcomes": {
+        "correct": 10,
+        "generation": 9,
+        "missing_evidence": 7
+      },
+      "threshold": 0.6
+    },
+    {
+      "all_sources": 9,
+      "answers": 7,
+      "formulas": 6,
+      "formulas_with_unique_gold_sources": 6,
+      "n": 17,
+      "outcomes": {
+        "correct": 7,
+        "generation": 5,
+        "missing_evidence": 5
+      },
+      "threshold": 0.7
+    },
+    {
+      "all_sources": 8,
+      "answers": 6,
+      "formulas": 5,
+      "formulas_with_unique_gold_sources": 5,
+      "n": 11,
+      "outcomes": {
+        "correct": 6,
+        "generation": 5
+      },
+      "threshold": 0.8
+    },
+    {
+      "all_sources": 1,
+      "answers": 1,
+      "formulas": 0,
+      "formulas_with_unique_gold_sources": 0,
+      "n": 1,
+      "outcomes": {
+        "correct": 1
+      },
+      "threshold": 0.9
+    }
+  ],
+  "threshold": 0.5
+}

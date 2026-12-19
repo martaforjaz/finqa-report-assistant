@@ -1,8 +1,24 @@
 # Financial question answering with executable programs
 
-Given a financial question and its annotated evidence, FinQANet generates a program that calculates the answer. This project tests whether changing how the decoder selects numbers improves numeric accuracy.
+Ask a question about a financial report excerpt, retrieve the relevant table cells and paragraphs, and trace a generated calculation back to its inputs. [Run the example](report-evaluation/REPRODUCE.md#ask-a-question) · [Inspect the output](report-evaluation/example-output.json) · [Recheck the predictions on CPU](report-evaluation/REPRODUCE.md#verify-the-archive-without-a-gpu)
 
-## Strongest replicated result
+## Retrieving evidence and generating programs
+
+On **500 multi-step questions from 500 held-out MultiHiertt contexts**, hybrid retrieval and additional Qwen3-4B LoRA training increased correct answers from **98 to 187**. With the annotated facts supplied, extra training increased correct answers from **235 to 357**. The second comparison measures generation with ideal evidence.
+
+| Evidence | Generator | Correct answers | Equivalent formulas |
+|---|---|---:|---:|
+| BM25 top 8 | Published FinQA adapter | 19.6% | 62/500 |
+| Hybrid top 8 | Published FinQA adapter | 23.2% | 80/500 |
+| Hybrid top 8 | Additional LoRA | **37.4%** | **158/500** |
+| Annotated facts | Published FinQA adapter | 47.0% | 192/500 |
+| Annotated facts | Additional LoRA | **71.4%** | **306/500** |
+
+The hybrid retriever found every annotated source for 200 questions, up from 71 with BM25. The full system still missed 313 answers. Source matches and valid arithmetic alone cannot establish financial correctness. This is a research benchmark on structured report excerpts.
+
+[Methods, limitations and paired results](report-evaluation/README.md) · [Frozen split](report-evaluation/split.json) · [All predictions](report-evaluation/test-predictions.jsonl) · [Review policy](report_verify.py)
+
+## Earlier FinQANet experiments on annotated evidence
 
 A decoder correction for repeated operands and percentage-change denominators improved execution accuracy on two paired evaluations. The input to both variants was the question and its annotated evidence rows.
 

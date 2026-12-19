@@ -1,0 +1,24 @@
+{
+  "citations": {
+    "1000": [
+      "0-1-1"
+    ],
+    "1250": [
+      "0-1-2"
+    ]
+  },
+  "flags": [],
+  "program": "subtract(1250, 1000), divide(#0, 1000)",
+  "question": "What was the percentage change in revenue from 2023 to 2024?",
+  "review": false,
+  "sources": {
+    "0-1-1": "Table 0 shows revenue of 2023 is $1,000 .",
+    "0-1-2": "Table 0 shows revenue of 2024 is $1,250 .",
+    "p0": "Both years are reported in the same currency."
+  },
+  "steps": [
+    250.0,
+    0.25
+  ],
+  "value": 0.25
+}

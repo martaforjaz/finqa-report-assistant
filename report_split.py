@@ -1,10 +1,11 @@
 """Build a reproducible transfer split from MultiHiertt, without model outputs."""
-from collections import Counter, defaultdict
-from hashlib import sha256
+
 import json
-from pathlib import Path
 import random
 import re
+from collections import Counter, defaultdict
+from hashlib import sha256
+from pathlib import Path
 
 from diverse_sample import family
 from grounded_tatqa_split import DATA, eval_program, program_tokenization, text_key
@@ -24,7 +25,9 @@ def load(path):
 
 
 def dump(path, value):
-    path.write_text(json.dumps(value, indent=2, sort_keys=True, allow_nan=False) + "\n", encoding="utf8")
+    path.write_text(
+        json.dumps(value, indent=2, sort_keys=True, allow_nan=False) + "\n", encoding="utf8"
+    )
 
 
 def fingerprints(rows, paragraphs):
@@ -46,13 +49,20 @@ def earlier_work():
     for part in ("train", "dev", "test"):
         for x in load(DATA / (part + ".json")):
             questions.add(text_key(x["qa"]["question"]))
-            marks.update(fingerprints((" ".join(row) for row in x["table"][1:]),
-                                      x["pre_text"] + x["post_text"]))
+            marks.update(
+                fingerprints(
+                    (" ".join(row) for row in x["table"][1:]), x["pre_text"] + x["post_text"]
+                )
+            )
     for part in ("train", "dev", "test_gold"):
         for x in load(CACHE / f"tatqa_dataset_{part}.json"):
             questions.update(text_key(q["question"]) for q in x["questions"])
-            marks.update(fingerprints((" ".join(row) for row in x["table"]["table"][1:]),
-                                      [p["text"] for p in x["paragraphs"]]))
+            marks.update(
+                fingerprints(
+                    (" ".join(row) for row in x["table"]["table"][1:]),
+                    [p["text"] for p in x["paragraphs"]],
+                )
+            )
     return questions, marks
 
 
@@ -86,8 +96,14 @@ def assess(x):
     evidence = sorted(set(q["table_evidence"]) | {f"p{i}" for i in q["text_evidence"]})
     if not evidence or not set(evidence).issubset(documents(x)):
         return None
-    return dict(question=q["question"], program=program, answer=result, evidence=evidence,
-                family=family(program, q["question"]), part=x["part"])
+    return dict(
+        question=q["question"],
+        program=program,
+        answer=result,
+        evidence=evidence,
+        family=family(program, q["question"]),
+        part=x["part"],
+    )
 
 
 def main():
@@ -113,12 +129,17 @@ def main():
     development = defaultdict(list)
     for uid, row in eligible.items():
         if row["family"]:
-            if group_marks[row["context"]] & prior_marks or text_key(row["question"]) in prior_questions:
+            if (
+                group_marks[row["context"]] & prior_marks
+                or text_key(row["question"]) in prior_questions
+            ):
                 excluded["test_excluded_for_prior_content"] += 1
                 development[row["family"]].append(uid)
             else:
                 buckets[row["family"]].append(uid)
-    print("Available", len(groups), len(eligible), excluded, {k:len(v) for k,v in buckets.items()})
+    print(
+        "Available", len(groups), len(eligible), excluded, {k: len(v) for k, v in buckets.items()}
+    )
     rng = random.Random(SEED)
     order = sorted(buckets, key=lambda f: (len(buckets[f]), f))
     for name in order:
@@ -158,20 +179,35 @@ def main():
     for name in order:
         rng.shuffle(buckets[name])
     validation = draw(80)
-    train = [uid for k, uids in groups.items() if k not in occupied and not group_marks[k] & marks
-             for uid in uids if text_key(eligible[uid]["question"]) not in wording]
+    train = [
+        uid
+        for k, uids in groups.items()
+        if k not in occupied and not group_marks[k] & marks
+        for uid in uids
+        if text_key(eligible[uid]["question"]) not in wording
+    ]
     print("Train", len(train), "distinct contexts", len({eligible[i]["context"] for i in train}))
     assert len(set(train + validation + test)) == len(train) + 580
     OUT.mkdir(exist_ok=True)
-    manifest = dict(train=train, validation=validation, test=test, seed=SEED, source_hashes=SOURCE_HASHES,
-                    exclusions=excluded, metadata={i:{k:eligible[i][k] for k in ("family","context","part")}
-                                                  for i in validation + test})
+    manifest = dict(
+        train=train,
+        validation=validation,
+        test=test,
+        seed=SEED,
+        source_hashes=SOURCE_HASHES,
+        exclusions=excluded,
+        metadata={
+            i: {k: eligible[i][k] for k in ("family", "context", "part")} for i in validation + test
+        },
+    )
     dump(OUT / "split.json", manifest)
     selected = set(train + validation + test)
     with (CACHE / "report-items.jsonl").open("w", encoding="utf8") as out:
         for x in source_records():
             if x["uid"] in selected:
-                out.write(json.dumps(dict(id=x["uid"], docs=documents(x), **eligible[x["uid"]]))+"\n")
+                out.write(
+                    json.dumps(dict(id=x["uid"], docs=documents(x), **eligible[x["uid"]])) + "\n"
+                )
 
 
 if __name__ == "__main__":

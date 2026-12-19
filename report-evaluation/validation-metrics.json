@@ -1,0 +1,685 @@
+{
+  "metrics": {
+    "public-bm25": {
+      "all_sources": 22,
+      "answers": 14,
+      "families": {
+        "change_in_ratio": {
+          "all_sources": 1,
+          "answers": 0,
+          "formulas": 0,
+          "formulas_with_unique_gold_sources": 0,
+          "n": 1,
+          "outcomes": {
+            "generation": 1
+          }
+        },
+        "combined_ratios": {
+          "all_sources": 1,
+          "answers": 0,
+          "formulas": 0,
+          "formulas_with_unique_gold_sources": 0,
+          "n": 8,
+          "outcomes": {
+            "generation": 1,
+            "invalid": 1,
+            "missing_evidence": 6
+          }
+        },
+        "compound_product": {
+          "all_sources": 4,
+          "answers": 2,
+          "formulas": 0,
+          "formulas_with_unique_gold_sources": 0,
+          "n": 11,
+          "outcomes": {
+            "correct": 2,
+            "generation": 2,
+            "missing_evidence": 7
+          }
+        },
+        "net_amount": {
+          "all_sources": 2,
+          "answers": 1,
+          "formulas": 0,
+          "formulas_with_unique_gold_sources": 0,
+          "n": 11,
+          "outcomes": {
+            "correct": 1,
+            "generation": 1,
+            "invalid": 2,
+            "missing_evidence": 7
+          }
+        },
+        "ratio_of_amounts": {
+          "all_sources": 6,
+          "answers": 3,
+          "formulas": 3,
+          "formulas_with_unique_gold_sources": 2,
+          "n": 11,
+          "outcomes": {
+            "correct": 3,
+            "generation": 3,
+            "missing_evidence": 5
+          }
+        },
+        "relative_change": {
+          "all_sources": 3,
+          "answers": 5,
+          "formulas": 4,
+          "formulas_with_unique_gold_sources": 3,
+          "n": 11,
+          "outcomes": {
+            "correct": 5,
+            "generation": 1,
+            "missing_evidence": 5
+          }
+        },
+        "sum_with_products": {
+          "all_sources": 3,
+          "answers": 2,
+          "formulas": 2,
+          "formulas_with_unique_gold_sources": 2,
+          "n": 6,
+          "outcomes": {
+            "correct": 2,
+            "generation": 2,
+            "missing_evidence": 2
+          }
+        },
+        "sum_with_ratio": {
+          "all_sources": 2,
+          "answers": 1,
+          "formulas": 1,
+          "formulas_with_unique_gold_sources": 1,
+          "n": 11,
+          "outcomes": {
+            "correct": 1,
+            "generation": 1,
+            "missing_evidence": 9
+          }
+        },
+        "total": {
+          "all_sources": 0,
+          "answers": 0,
+          "formulas": 0,
+          "formulas_with_unique_gold_sources": 0,
+          "n": 10,
+          "outcomes": {
+            "missing_evidence": 10
+          }
+        }
+      },
+      "formulas": 10,
+      "formulas_with_unique_gold_sources": 8,
+      "n": 80,
+      "outcomes": {
+        "correct": 14,
+        "generation": 12,
+        "invalid": 3,
+        "missing_evidence": 51
+      }
+    },
+    "public-combined": {
+      "all_sources": 38,
+      "answers": 21,
+      "families": {
+        "change_in_ratio": {
+          "all_sources": 1,
+          "answers": 0,
+          "formulas": 0,
+          "formulas_with_unique_gold_sources": 0,
+          "n": 1,
+          "outcomes": {
+            "generation": 1
+          }
+        },
+        "combined_ratios": {
+          "all_sources": 1,
+          "answers": 3,
+          "formulas": 3,
+          "formulas_with_unique_gold_sources": 1,
+          "n": 8,
+          "outcomes": {
+            "correct": 3,
+            "invalid": 2,
+            "missing_evidence": 3
+          }
+        },
+        "compound_product": {
+          "all_sources": 7,
+          "answers": 4,
+          "formulas": 0,
+          "formulas_with_unique_gold_sources": 0,
+          "n": 11,
+          "outcomes": {
+            "correct": 4,
+            "generation": 4,
+            "missing_evidence": 3
+          }
+        },
+        "net_amount": {
+          "all_sources": 3,
+          "answers": 1,
+          "formulas": 1,
+          "formulas_with_unique_gold_sources": 1,
+          "n": 11,
+          "outcomes": {
+            "correct": 1,
+            "generation": 2,
+            "invalid": 2,
+            "missing_evidence": 6
+          }
+        },
+        "ratio_of_amounts": {
+          "all_sources": 7,
+          "answers": 2,
+          "formulas": 2,
+          "formulas_with_unique_gold_sources": 2,
+          "n": 11,
+          "outcomes": {
+            "correct": 2,
+            "generation": 5,
+            "invalid": 1,
+            "missing_evidence": 3
+          }
+        },
+        "relative_change": {
+          "all_sources": 6,
+          "answers": 4,
+          "formulas": 3,
+          "formulas_with_unique_gold_sources": 2,
+          "n": 11,
+          "outcomes": {
+            "correct": 4,
+            "generation": 4,
+            "missing_evidence": 3
+          }
+        },
+        "sum_with_products": {
+          "all_sources": 3,
+          "answers": 1,
+          "formulas": 1,
+          "formulas_with_unique_gold_sources": 1,
+          "n": 6,
+          "outcomes": {
+            "correct": 1,
+            "generation": 2,
+            "missing_evidence": 3
+          }
+        },
+        "sum_with_ratio": {
+          "all_sources": 4,
+          "answers": 3,
+          "formulas": 3,
+          "formulas_with_unique_gold_sources": 3,
+          "n": 11,
+          "outcomes": {
+            "correct": 3,
+            "generation": 2,
+            "missing_evidence": 6
+          }
+        },
+        "total": {
+          "all_sources": 6,
+          "answers": 3,
+          "formulas": 3,
+          "formulas_with_unique_gold_sources": 3,
+          "n": 10,
+          "outcomes": {
+            "correct": 3,
+            "generation": 3,
+            "invalid": 1,
+            "missing_evidence": 3
+          }
+        }
+      },
+      "formulas": 16,
+      "formulas_with_unique_gold_sources": 13,
+      "n": 80,
+      "outcomes": {
+        "correct": 21,
+        "generation": 23,
+        "invalid": 6,
+        "missing_evidence": 30
+      }
+    },
+    "public-oracle": {
+      "all_sources": 80,
+      "answers": 31,
+      "families": {
+        "change_in_ratio": {
+          "all_sources": 1,
+          "answers": 0,
+          "formulas": 0,
+          "formulas_with_unique_gold_sources": 0,
+          "n": 1,
+          "outcomes": {
+            "generation": 1
+          }
+        },
+        "combined_ratios": {
+          "all_sources": 8,
+          "answers": 2,
+          "formulas": 2,
+          "formulas_with_unique_gold_sources": 2,
+          "n": 8,
+          "outcomes": {
+            "correct": 2,
+            "generation": 4,
+            "invalid": 2
+          }
+        },
+        "compound_product": {
+          "all_sources": 11,
+          "answers": 3,
+          "formulas": 0,
+          "formulas_with_unique_gold_sources": 0,
+          "n": 11,
+          "outcomes": {
+            "correct": 3,
+            "generation": 8
+          }
+        },
+        "net_amount": {
+          "all_sources": 11,
+          "answers": 4,
+          "formulas": 1,
+          "formulas_with_unique_gold_sources": 1,
+          "n": 11,
+          "outcomes": {
+            "correct": 4,
+            "generation": 6,
+            "invalid": 1
+          }
+        },
+        "ratio_of_amounts": {
+          "all_sources": 11,
+          "answers": 3,
+          "formulas": 3,
+          "formulas_with_unique_gold_sources": 3,
+          "n": 11,
+          "outcomes": {
+            "correct": 3,
+            "generation": 8
+          }
+        },
+        "relative_change": {
+          "all_sources": 11,
+          "answers": 10,
+          "formulas": 9,
+          "formulas_with_unique_gold_sources": 9,
+          "n": 11,
+          "outcomes": {
+            "correct": 10,
+            "generation": 1
+          }
+        },
+        "sum_with_products": {
+          "all_sources": 6,
+          "answers": 3,
+          "formulas": 3,
+          "formulas_with_unique_gold_sources": 3,
+          "n": 6,
+          "outcomes": {
+            "correct": 3,
+            "generation": 3
+          }
+        },
+        "sum_with_ratio": {
+          "all_sources": 11,
+          "answers": 0,
+          "formulas": 0,
+          "formulas_with_unique_gold_sources": 0,
+          "n": 11,
+          "outcomes": {
+            "generation": 11
+          }
+        },
+        "total": {
+          "all_sources": 10,
+          "answers": 6,
+          "formulas": 6,
+          "formulas_with_unique_gold_sources": 6,
+          "n": 10,
+          "outcomes": {
+            "correct": 6,
+            "generation": 3,
+            "invalid": 1
+          }
+        }
+      },
+      "formulas": 24,
+      "formulas_with_unique_gold_sources": 24,
+      "n": 80,
+      "outcomes": {
+        "correct": 31,
+        "generation": 45,
+        "invalid": 4
+      }
+    },
+    "tuned-combined": {
+      "all_sources": 38,
+      "answers": 29,
+      "families": {
+        "change_in_ratio": {
+          "all_sources": 1,
+          "answers": 0,
+          "formulas": 0,
+          "formulas_with_unique_gold_sources": 0,
+          "n": 1,
+          "outcomes": {
+            "generation": 1
+          }
+        },
+        "combined_ratios": {
+          "all_sources": 1,
+          "answers": 2,
+          "formulas": 2,
+          "formulas_with_unique_gold_sources": 1,
+          "n": 8,
+          "outcomes": {
+            "correct": 2,
+            "invalid": 1,
+            "missing_evidence": 5
+          }
+        },
+        "compound_product": {
+          "all_sources": 7,
+          "answers": 8,
+          "formulas": 4,
+          "formulas_with_unique_gold_sources": 4,
+          "n": 11,
+          "outcomes": {
+            "correct": 8,
+            "generation": 1,
+            "missing_evidence": 2
+          }
+        },
+        "net_amount": {
+          "all_sources": 3,
+          "answers": 1,
+          "formulas": 1,
+          "formulas_with_unique_gold_sources": 1,
+          "n": 11,
+          "outcomes": {
+            "correct": 1,
+            "generation": 2,
+            "missing_evidence": 8
+          }
+        },
+        "ratio_of_amounts": {
+          "all_sources": 7,
+          "answers": 4,
+          "formulas": 4,
+          "formulas_with_unique_gold_sources": 3,
+          "n": 11,
+          "outcomes": {
+            "correct": 4,
+            "generation": 3,
+            "missing_evidence": 4
+          }
+        },
+        "relative_change": {
+          "all_sources": 6,
+          "answers": 7,
+          "formulas": 6,
+          "formulas_with_unique_gold_sources": 5,
+          "n": 11,
+          "outcomes": {
+            "correct": 7,
+            "generation": 2,
+            "missing_evidence": 2
+          }
+        },
+        "sum_with_products": {
+          "all_sources": 3,
+          "answers": 1,
+          "formulas": 1,
+          "formulas_with_unique_gold_sources": 0,
+          "n": 6,
+          "outcomes": {
+            "correct": 1,
+            "generation": 2,
+            "missing_evidence": 3
+          }
+        },
+        "sum_with_ratio": {
+          "all_sources": 4,
+          "answers": 4,
+          "formulas": 0,
+          "formulas_with_unique_gold_sources": 0,
+          "n": 11,
+          "outcomes": {
+            "correct": 4,
+            "generation": 2,
+            "missing_evidence": 5
+          }
+        },
+        "total": {
+          "all_sources": 6,
+          "answers": 2,
+          "formulas": 2,
+          "formulas_with_unique_gold_sources": 2,
+          "n": 10,
+          "outcomes": {
+            "correct": 2,
+            "generation": 4,
+            "missing_evidence": 4
+          }
+        }
+      },
+      "formulas": 20,
+      "formulas_with_unique_gold_sources": 16,
+      "n": 80,
+      "outcomes": {
+        "correct": 29,
+        "generation": 17,
+        "invalid": 1,
+        "missing_evidence": 33
+      }
+    },
+    "tuned-oracle": {
+      "all_sources": 80,
+      "answers": 40,
+      "families": {
+        "change_in_ratio": {
+          "all_sources": 1,
+          "answers": 0,
+          "formulas": 0,
+          "formulas_with_unique_gold_sources": 0,
+          "n": 1,
+          "outcomes": {
+            "generation": 1
+          }
+        },
+        "combined_ratios": {
+          "all_sources": 8,
+          "answers": 2,
+          "formulas": 2,
+          "formulas_with_unique_gold_sources": 1,
+          "n": 8,
+          "outcomes": {
+            "correct": 2,
+            "generation": 4,
+            "invalid": 2
+          }
+        },
+        "compound_product": {
+          "all_sources": 11,
+          "answers": 9,
+          "formulas": 5,
+          "formulas_with_unique_gold_sources": 5,
+          "n": 11,
+          "outcomes": {
+            "correct": 9,
+            "generation": 2
+          }
+        },
+        "net_amount": {
+          "all_sources": 11,
+          "answers": 3,
+          "formulas": 1,
+          "formulas_with_unique_gold_sources": 1,
+          "n": 11,
+          "outcomes": {
+            "correct": 3,
+            "generation": 8
+          }
+        },
+        "ratio_of_amounts": {
+          "all_sources": 11,
+          "answers": 3,
+          "formulas": 3,
+          "formulas_with_unique_gold_sources": 3,
+          "n": 11,
+          "outcomes": {
+            "correct": 3,
+            "generation": 7,
+            "invalid": 1
+          }
+        },
+        "relative_change": {
+          "all_sources": 11,
+          "answers": 11,
+          "formulas": 10,
+          "formulas_with_unique_gold_sources": 10,
+          "n": 11,
+          "outcomes": {
+            "correct": 11
+          }
+        },
+        "sum_with_products": {
+          "all_sources": 6,
+          "answers": 1,
+          "formulas": 1,
+          "formulas_with_unique_gold_sources": 1,
+          "n": 6,
+          "outcomes": {
+            "correct": 1,
+            "generation": 5
+          }
+        },
+        "sum_with_ratio": {
+          "all_sources": 11,
+          "answers": 4,
+          "formulas": 0,
+          "formulas_with_unique_gold_sources": 0,
+          "n": 11,
+          "outcomes": {
+            "correct": 4,
+            "generation": 7
+          }
+        },
+        "total": {
+          "all_sources": 10,
+          "answers": 7,
+          "formulas": 7,
+          "formulas_with_unique_gold_sources": 6,
+          "n": 10,
+          "outcomes": {
+            "correct": 7,
+            "generation": 3
+          }
+        }
+      },
+      "formulas": 29,
+      "formulas_with_unique_gold_sources": 27,
+      "n": 80,
+      "outcomes": {
+        "correct": 40,
+        "generation": 37,
+        "invalid": 3
+      }
+    }
+  },
+  "paired": {
+    "public-bm25_to_public-combined": {
+      "bootstrap_95_pp": [
+        -1.25,
+        18.75
+      ],
+      "change_pp": 8.75,
+      "gains": 12,
+      "losses": 5
+    },
+    "public-combined_to_tuned-combined": {
+      "bootstrap_95_pp": [
+        1.25,
+        18.75
+      ],
+      "change_pp": 10.0,
+      "gains": 11,
+      "losses": 3
+    },
+    "public-oracle_to_tuned-oracle": {
+      "bootstrap_95_pp": [
+        1.25,
+        21.25
+      ],
+      "change_pp": 11.25,
+      "gains": 13,
+      "losses": 4
+    },
+    "tuned-combined_to_tuned-oracle": {
+      "bootstrap_95_pp": [
+        5.0,
+        23.75
+      ],
+      "change_pp": 13.75,
+      "gains": 14,
+      "losses": 3
+    }
+  },
+  "retrieval": {
+    "bge": {
+      "all_sources": 22,
+      "macro_recall": 0.60712
+    },
+    "bm25": {
+      "all_sources": 22,
+      "macro_recall": 0.54482
+    },
+    "combined": {
+      "all_sources": 38,
+      "macro_recall": 0.74999
+    },
+    "cross": {
+      "all_sources": 36,
+      "macro_recall": 0.71239
+    },
+    "fusion": {
+      "all_sources": 21,
+      "macro_recall": 0.59534
+    },
+    "learned": {
+      "all_sources": 27,
+      "macro_recall": 0.67961
+    }
+  },
+  "screening": {
+    "for_review": 42,
+    "retained": {
+      "all_sources": 24,
+      "answers": 19,
+      "formulas": 12,
+      "formulas_with_unique_gold_sources": 12,
+      "n": 38,
+      "outcomes": {
+        "correct": 19,
+        "generation": 11,
+        "missing_evidence": 8
+      }
+    },
+    "threshold": 0.5
+  },
+  "vs_bm25": {
+    "bootstrap_95_pp": [
+      7.5,
+      30.0
+    ],
+    "change_pp": 18.75,
+    "gains": 19,
+    "losses": 4
+  }
+}
