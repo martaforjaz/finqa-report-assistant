@@ -49,9 +49,15 @@ Holding the batch decoder fixed, the table-aware policy gained 7 correct answers
 
 ## FP8 and INT8 experiment
 
-The code supports optional 8-bit MLP validation runs.
+| Validation, batch 32 | Correct answers | Equivalent formulas | Exact program match vs BF16 | Questions/s | Before capture, MiB | Peak, MiB |
+|---|---:|---:|---:|---:|---:|---:|
+| [BF16](precision-bf16-validation.json) | 29/80 | 20/80 | 80/80 | 5.324 | 7734.5 | 18649.5 |
+| [FP8](precision-fp8-validation.json) | 29/80 | 20/80 | 63/80 | 5.185 | 5142.1 | 16936.7 |
+| [INT8](precision-int8-validation.json) | 28/80 | 19/80 | 59/80 | 4.791 | 5145 | 17873.5 |
 
-[Experimental MLP kernels](../../report_precision.py) replace the bias-free gate, up and down projections after both adapter merges. Attention, residuals, embeddings, output projection and KV cache stay BF16. FP8 uses dynamic per-tensor E4M3FN scaling and PyTorch's private `_scaled_mm` operation. INT8 uses dynamic per-token input scales and per-output-channel weight scales with `_int_mm` and a separate INT32-to-BF16 reconstruction. Temporary float buffers, reductions and conversions can offset the smaller weight footprint. No weight calibration, retraining or fused dequantization kernel was used. Run each precision in a fresh process with three validation batches each, including one padded batch. They are unsuitable for robust p95 estimates. PyTorch allocated memory excludes driver and non-PyTorch allocations.
+Quantizing **2,689,597,440 MLP weights** to FP8 cut PyTorch allocations before graph capture by **33.5%** and the measured inference peak by **9.2%**. FP8 gained one correct answer and lost one. Its 17 changed programs and two invalid outputs make the equal aggregate answer count a limited result. INT8 lost one correct answer. Neither variant improved throughput in this short screen, so both remain validation-only experiments. Memory measurements exclude conversion and graph capture peaks.
+
+[Experimental MLP kernels](../../report_precision.py) replace the bias-free gate, up and down projections after both adapter merges. Attention, residuals, embeddings, output projection and KV cache stay BF16. FP8 uses dynamic per-tensor E4M3FN scaling and PyTorch's private `_scaled_mm` operation. INT8 uses dynamic per-token input scales and per-output-channel weight scales with `_int_mm` and a separate INT32-to-BF16 reconstruction. Temporary float buffers, reductions and conversions can offset the smaller weight footprint. No weight calibration, retraining or fused dequantization kernel was used. These exploratory runs use different fresh processes with three validation batches each, including one padded batch. They are unsuitable for robust p95 estimates. PyTorch allocated memory excludes driver and non-PyTorch allocations.
 
 ### TensorRT-LLM feasibility
 

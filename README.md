@@ -24,6 +24,8 @@ On the same 500 questions, a buffered CUDA Graph with a smaller arithmetic vocab
 
 Separately, reserving slots for paragraphs above highly ranked tables raised complete evidence coverage from **200 to 231 of 500** at a fixed eight-source budget. With batches of 32, this policy gained seven correct answers and lost seven, leaving accuracy at **185/500**. Standard Transformers generation was faster than the projected graph for batches of this size. [Paired results, code, controls and limitations](report-evaluation/gpu/README.md)
 
+On **80 validation questions**, using FP8 for 2.69 billion feed-forward weights reduced peak inference memory allocated by PyTorch by **9.2%**. Both BF16 and FP8 got 29 answers right, with one gain and one loss. Neither FP8 nor INT8 increased throughput in this short trial. [Precision and memory comparison](report-evaluation/gpu/README.md#fp8-and-int8-experiment)
+
 ## Earlier FinQANet experiments on annotated evidence
 
 A decoder correction for repeated operands and percentage-change denominators improved execution accuracy on two paired evaluations. The input to both variants was the question and its annotated evidence rows.

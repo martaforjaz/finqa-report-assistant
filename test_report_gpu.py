@@ -179,6 +179,26 @@ class TestGpuArchive(unittest.TestCase):
                     100 * (gained - lost) / len(rows[first]), result["delta_pp"]
                 )
 
+    def test_precision_comparison(self):
+        runs = {p: read(GPU / f"precision-{p}-validation.json") for p in ("bf16", "fp8", "int8")}
+        base = runs["bf16"]
+        self.assertEqual(base["quantized_mlp_weights"], 0)
+        self.assertEqual(
+            runs["fp8"]["quantized_mlp_weights"], runs["int8"]["quantized_mlp_weights"]
+        )
+        self.assertGreater(runs["int8"]["quantized_mlp_weights"], 0)
+        for kind, run in runs.items():
+            self.assertEqual(run["precision"], kind)
+            self.assertEqual(run["part"], "validation")
+            self.assertEqual(run["fallback_batches"]["graph"], 0)
+            for key in ("batch", "chunk", "capacity", "projected_vocab", "device", "torch"):
+                self.assertEqual(run[key], base[key])
+            self.assertLess(run["model_allocated_mib"], run["peak_allocated_mib"]["graph"])
+            self.assertEqual(
+                [r["full"] for r in run["records"]["graph"]],
+                [r["full"] for r in base["records"]["graph"]],
+            )
+
 
 if __name__ == "__main__":
     unittest.main()
