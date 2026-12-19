@@ -10,11 +10,12 @@ import numpy as np
 from threadpoolctl import threadpool_limits
 
 from report_cross import CROSS, combine, score_pairs, shortlist
-from report_decode import GraphDecoder
+from report_decode import BufferedGraphDecoder, GraphDecoder
 from report_generate import model_and_tokenizer, predict, prompt, torch
 from report_index import PROMPT, items
 from report_rank import MODEL, retrieve
 from report_split import CACHE, OUT, documents, dump, load
+from report_structure import anchored
 from report_verify import review, verify
 
 # isort: split
@@ -22,7 +23,9 @@ from transformers import AutoModel, AutoModelForSequenceClassification, AutoToke
 
 
 class Assistant:
-    def __init__(self):
+    def __init__(self, projected=False, table_context=False):
+        self.projected = projected
+        self.table_context = table_context
         self.llm, self.tok = model_and_tokenizer(True)
         self.doc_tokenizer = AutoTokenizer.from_pretrained(CACHE / "finqa-bge")
         self.encoder = (
@@ -62,10 +65,18 @@ class Assistant:
             self.cross, self.cross_tok, [question] * len(candidates), [docs[k] for k in candidates]
         )
         cross = dict(zip(candidates, probs))
-        selected = combine(scores, cross)[:8]
+        ranked = combine(scores, cross)
+        selected = anchored(docs, ranked, 2, 1) if self.table_context else ranked[:8]
+        for key in selected:
+            # New anchors beyond the cross-encoder shortlist have no calibrated score.
+            cross.setdefault(key, 0.0)
         text = prompt(self.tok, question, docs, selected)
         if fast and self.fast is None:
-            self.fast = GraphDecoder(self.llm, self.tok)
+            self.fast = (
+                BufferedGraphDecoder(self.llm, self.tok, project=True)
+                if self.projected
+                else GraphDecoder(self.llm, self.tok)
+            )
         program = self.fast(text) if fast else predict(self.llm, self.tok, [text])[0]
         evidence = {key: docs[key] for key in selected}
         trace = verify(program, evidence)
@@ -124,17 +135,32 @@ if __name__ == "__main__":
     choice.add_argument("--benchmark", action="store_true")
     cli.add_argument("--question")
     cli.add_argument("--fast", action="store_true")
+    cli.add_argument(
+        "--projected",
+        action="store_true",
+        help="Use the experimental arithmetic-vocabulary CUDA Graph",
+    )
+    cli.add_argument(
+        "--table-context",
+        action="store_true",
+        help="Reserve slots for contextual paragraphs next to highly ranked tables",
+    )
     args = cli.parse_args()
     if args.report and not args.question:
         cli.error("--question is required with --report")
+    if args.benchmark and (args.projected or args.table_context):
+        cli.error("Run report_gpu.py or report_offline.py for the new experiments")
     with threadpool_limits(limits=3):
-        system = Assistant()
+        system = Assistant(projected=args.projected, table_context=args.table_context)
         if args.benchmark:
             benchmark(system)
         else:
             report = documents(load(args.report))
             print(
                 json.dumps(
-                    system.ask(args.question, report, system.index(report), args.fast), indent=2
+                    system.ask(
+                        args.question, report, system.index(report), args.fast or args.projected
+                    ),
+                    indent=2,
                 )
             )

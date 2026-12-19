@@ -1,0 +1,46 @@
+{
+  "candidate": "projected",
+  "validation_ids": [
+    "c71ad2e2a0134ddf8a9db480f0cb9202",
+    "b741df432ab043d7923e15910a12ef3a",
+    "aa8829d2eed74c41bfdf6e168b7fb72d",
+    "47fa0c358aba49858ebe2c7f6496349b",
+    "be913c17279f4c068f92d2f36c515dd8",
+    "b584d55ae96a4cca940279a19ea4149b",
+    "4366e684831b4525ba73d144c9973b37",
+    "04ff86ba38644f33900bd2b9eb098a69",
+    "998a882a940445dd99037bb08350a05d",
+    "b2e6a85bd33a4d4b9af766a95b5dc213",
+    "665cd77185184c30825f4d93f80d693b",
+    "d769256c4ec14f359986a70ff0842893"
+  ],
+  "validation_summary": {
+    "buffered": {
+      "correct": 4,
+      "gained": 0,
+      "invalid": 0,
+      "lost": 0,
+      "p50_ms": 524.683,
+      "p95_ms": 689.88,
+      "same_program_as_graph": 12
+    },
+    "graph": {
+      "correct": 4,
+      "gained": 0,
+      "invalid": 0,
+      "lost": 0,
+      "p50_ms": 511.074,
+      "p95_ms": 699.383,
+      "same_program_as_graph": 12
+    },
+    "projected": {
+      "correct": 4,
+      "gained": 0,
+      "invalid": 0,
+      "lost": 0,
+      "p50_ms": 493.073,
+      "p95_ms": 666.6,
+      "same_program_as_graph": 12
+    }
+  }
+}

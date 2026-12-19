@@ -1,0 +1,14 @@
+[
+  {
+    "complete": 200,
+    "mean_recall": 0.722519,
+    "minimum": 0,
+    "radius": 1
+  },
+  {
+    "complete": 231,
+    "mean_recall": 0.741977,
+    "minimum": 2,
+    "radius": 1
+  }
+]

@@ -17,4 +17,4 @@ jobs:
         with:
           persist-credentials: false
       - name: Check source citations, arithmetic and experiment records
-        run: python3 -m unittest -v test_report
+        run: python3 -m unittest -v test_report test_report_gpu
