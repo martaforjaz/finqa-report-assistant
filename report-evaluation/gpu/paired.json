@@ -1,4 +1,62 @@
 {
+  "eager_to_graph": {
+    "correct": {
+      "ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "delta_pp": 0.0,
+      "gained": 0,
+      "lost": 0
+    },
+    "equivalent": {
+      "ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "delta_pp": 0.0,
+      "gained": 0,
+      "lost": 0
+    },
+    "full": {
+      "ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "delta_pp": 0.0,
+      "gained": 0,
+      "lost": 0
+    }
+  },
+  "graph_to_anchored": {
+    "correct": {
+      "ci95_pp": [
+        -1.4,
+        1.4
+      ],
+      "delta_pp": 0.0,
+      "gained": 7,
+      "lost": 7
+    },
+    "equivalent": {
+      "ci95_pp": [
+        -1.8,
+        1.0
+      ],
+      "delta_pp": -0.4,
+      "gained": 5,
+      "lost": 7
+    },
+    "full": {
+      "ci95_pp": [
+        3.4,
+        9.0
+      ],
+      "delta_pp": 6.2,
+      "gained": 43,
+      "lost": 12
+    }
+  },
   "online": {
     "faster": 435,
     "p50": {

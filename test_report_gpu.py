@@ -115,6 +115,70 @@ class TestGpuArchive(unittest.TestCase):
                 summary["gained"] - summary["lost"],
             )
 
+    def test_offline(self):
+        selection = read(GPU / "retrieval.json")
+        run = read(GPU / "batch-bf16-test.json")
+        self.assertEqual(run["summary"]["graph"]["full"], selection[0]["complete"])
+        self.assertEqual(run["summary"]["anchored"]["full"], selection[1]["complete"])
+        for path in [GPU / "batch-bf16-test.json", *GPU.glob("precision-*.json")]:
+            raw = read(path)
+            ref = (
+                read(GPU / f"precision-bf16-{raw['part']}.json")["records"]["graph"]
+                if raw["reference"] == "bf16_graph"
+                else raw["records"]["eager"]
+            )
+            for mode, rows in raw["records"].items():
+                summary = raw["summary"][mode]
+                self.assertEqual(len(rows), summary["n"])
+                self.assertEqual(sorted(r["id"] for r in rows), sorted(self.split[raw["part"]]))
+                self.assertEqual([r["id"] for r in rows], [r["id"] for r in ref])
+                for field in ("correct", "equivalent", "full", "invalid", "same_program"):
+                    self.assertEqual(sum(r[field] for r in rows), summary[field])
+                self.assertTrue(all(not r["equivalent"] or r["correct"] for r in rows))
+                self.assertEqual(
+                    sum(r["correct"] and not b["correct"] for r, b in zip(rows, ref)),
+                    summary["gained"],
+                )
+                self.assertEqual(
+                    sum(b["correct"] and not r["correct"] for r, b in zip(rows, ref)),
+                    summary["lost"],
+                )
+                self.assertTrue(
+                    all(
+                        r["same_program"] == (r["program_sha256"] == base["program_sha256"])
+                        for r, base in zip(rows, ref)
+                    )
+                )
+                times = raw["batch_ms"][mode]
+                self.assertTrue(all(0 < t < math.inf for t in times))
+                self.assertEqual(len(times), math.ceil(len(rows) / raw["batch"]))
+                self.assertAlmostEqual(
+                    1000 * len(rows) / sum(times), summary["questions_per_second"], delta=0.001
+                )
+                self.assertAlmostEqual(
+                    percentile(times, 0.95), summary["batch_p95_ms"], delta=0.001
+                )
+
+    def test_bootstrap_point_estimates(self):
+        stats = read(GPU / "paired.json")
+        online = read(GPU / "online.json")
+        candidate = online["candidate"]
+        for q in ("p50", "p95"):
+            key = q + "_ms"
+            summary = online["summary"]
+            delta = summary[candidate][key] - summary["graph"][key]
+            self.assertAlmostEqual(stats["online"][q]["delta_ms"], delta, delta=0.002)
+        rows = read(GPU / "batch-bf16-test.json")["records"]
+        for first, second in (("eager", "graph"), ("graph", "anchored")):
+            for field in ("correct", "full", "equivalent"):
+                result = stats[f"{first}_to_{second}"][field]
+                gained = sum(b[field] and not a[field] for a, b in zip(rows[first], rows[second]))
+                lost = sum(a[field] and not b[field] for a, b in zip(rows[first], rows[second]))
+                self.assertEqual([gained, lost], [result["gained"], result["lost"]])
+                self.assertAlmostEqual(
+                    100 * (gained - lost) / len(rows[first]), result["delta_pp"]
+                )
+
 
 if __name__ == "__main__":
     unittest.main()

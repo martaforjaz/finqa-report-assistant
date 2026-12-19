@@ -12,6 +12,20 @@ def interval(values):
     return [round(float(value), 3) for value in np.quantile(values, [0.025, 0.975])]
 
 
+def paired(a, b, key):
+    if [row["id"] for row in a] != [row["id"] for row in b]:
+        raise ValueError("Expected rows with the same question IDs in the same order")
+    diff = np.asarray([int(y[key]) - int(x[key]) for x, y in zip(a, b)])
+    rng = np.random.default_rng(2412)
+    values = rng.choice(diff, (10000, len(diff))).mean(axis=1) * 100
+    return {
+        "gained": int((diff > 0).sum()),
+        "lost": int((diff < 0).sum()),
+        "delta_pp": round(float(diff.mean() * 100), 3),
+        "ci95_pp": interval(values),
+    }
+
+
 def latency(data):
     candidate = data["candidate"]
     times = np.asarray(
@@ -35,6 +49,12 @@ def latency(data):
 if __name__ == "__main__":
     online = json.loads((GPU / "online.json").read_bytes())
     output = {"online": latency(online)}
+    batch = json.loads((GPU / "batch-bf16-test.json").read_bytes())["records"]
+    for first, second in (("eager", "graph"), ("graph", "anchored")):
+        output[f"{first}_to_{second}"] = {
+            key: paired(batch[first], batch[second], key)
+            for key in ("correct", "equivalent", "full")
+        }
     text = json.dumps(output, indent=2, sort_keys=True) + "\n"
     (GPU / "paired.json").write_text(text, encoding="utf8")
     print(text)
