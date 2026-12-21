@@ -59,14 +59,11 @@ Quantizing **2,689,597,440 MLP weights** to FP8 cut PyTorch allocations before g
 
 [Experimental MLP kernels](../../report_precision.py) replace the bias-free gate, up and down projections after both adapter merges. Attention, residuals, embeddings, output projection and KV cache stay BF16. FP8 uses dynamic per-tensor E4M3FN scaling and PyTorch's private `_scaled_mm` operation. INT8 uses dynamic per-token input scales and per-output-channel weight scales with `_int_mm` and a separate INT32-to-BF16 reconstruction. Temporary float buffers, reductions and conversions can offset the smaller weight footprint. No weight calibration, retraining or fused dequantization kernel was used. These exploratory runs use different fresh processes with three validation batches each, including one padded batch. They are unsuitable for robust p95 estimates. PyTorch allocated memory excludes driver and non-PyTorch allocations.
 
-### TensorRT-LLM feasibility
+### TensorRT-LLM on the same 500 questions
 
-There are no TensorRT-LLM performance claims here. The test machine runs native Windows with a CUDA 12.8 PyTorch build. NVIDIA [deprecated native Windows support in v0.18](https://nvidia.github.io/TensorRT-LLM/1.2.0/release-notes.html). The [Linux installation](https://nvidia.github.io/TensorRT-LLM/installation/linux.html) needs a separate runtime. The official [1.0.0 release](https://github.com/NVIDIA/TensorRT-LLM/tree/v1.0.0) NGC Linux amd64 manifest lists 97 compressed layers totaling 28,209,834,406 bytes (26.27 GiB) before extraction, beyond the available storage for a fresh install. Only metadata was queried. Recheck the [support matrix](https://nvidia.github.io/TensorRT-LLM/reference/support-matrix.html) and validate merged checkpoints, output quality and precision on the target runtime before benchmarking.
+In a separate single-request comparison, [TensorRT-LLM 1.0.0](tensorrt-llm/README.md) returned sooner on 499 of 500 questions. End-to-end p95 went from 799.3 to 413.6 ms. The projected CUDA Graph answered 186 questions correctly and TensorRT-LLM answered 185. The measured device memory peak above idle increased by about 275 MiB. This comparison used the same ordered evidence and prompts in both runs. The reference ran on Windows and the TensorRT-LLM PyTorch backend ran inside a Linux container on the same GPU.
 
-```sh
-docker buildx imagetools inspect --raw nvcr.io/nvidia/tensorrt-llm/release:1.0.0
-docker buildx imagetools inspect --raw nvcr.io/nvidia/tensorrt-llm/release@sha256:bd15c775a0d1a165b43021eb1beaa7bd0fc6a61d11af0922ffe6ead2a6e2bd80
-```
+[Check the 500 pairs without a GPU](tensorrt-llm/README.md#check-the-records) · [Repeat with Docker and CUDA](tensorrt-llm/README.md#repeat-on-a-compatible-windows-host)
 
 ## Reproduce
 

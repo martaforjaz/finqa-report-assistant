@@ -1,0 +1,23 @@
+{
+  "mode": "projected",
+  "tag": "projected",
+  "n": 500,
+  "torch": "2.11.0+cu128",
+  "transformers": "4.57.6",
+  "device": "NVIDIA GeForce RTX 5090",
+  "base_mib": 1709.953125,
+  "peak_mib": 12008.98046875,
+  "peak_above_idle_mib": 10299.02734375,
+  "samples": 9346,
+  "host_torch_peak_mib": 8579.58837890625,
+  "host_torch_reserved_mib": 9554.0,
+  "previous_same_correct": 500,
+  "invalid": 1,
+  "correct": 186,
+  "review": 278,
+  "fallback": 0,
+  "p50_ms": 507.3606,
+  "p95_ms": 823.669355,
+  "p50_generation_ms": 473.97325,
+  "p95_generation_ms": 788.1848849999999
+}

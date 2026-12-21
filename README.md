@@ -20,6 +20,8 @@ The hybrid retriever found every annotated source for 200 questions, up from 71 
 
 ## CUDA inference and table-aware retrieval
 
+In a [paired comparison with TensorRT-LLM](report-evaluation/gpu/tensorrt-llm/README.md), end-to-end p95 fell **48.3%**, from **799.3 to 413.6 ms** on an RTX 5090. Both configurations used the same prompts and evidence. TensorRT-LLM answered 185/500 correctly versus 186/500 for the projected CUDA Graph and used about 275 MiB more peak GPU memory above idle. This compares two runtime configurations on the same device, including the cost of communicating with the local Linux worker.
+
 On the same 500 questions, a buffered CUDA Graph with a smaller arithmetic vocabulary reduced median request latency from **505.4 to 492.1 ms** on an RTX 5090. Both decoders got the same **186/500** answers right. Request p95 went from 836.9 to 815.1 ms, but the paired interval includes zero change. These single-request timings include retrieval on a pre-indexed report, generation and verification.
 
 Separately, reserving slots for paragraphs above highly ranked tables raised complete evidence coverage from **200 to 231 of 500** at a fixed eight-source budget. With batches of 32, this policy gained seven correct answers and lost seven, leaving accuracy at **185/500**. Standard Transformers generation was faster than the projected graph for batches of this size. [Paired results, code, controls and limitations](report-evaluation/gpu/README.md)

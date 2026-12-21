@@ -1,0 +1,74 @@
+{
+  "dataset": "MultiHiertt",
+  "split_sha256": "62a69ebf9b4ebe21ef1c3ab7e148a8ddd8513df976b1c3636b7501dc761e3503",
+  "same": {
+    "id": 500,
+    "evidence": 500,
+    "prompt": 500,
+    "program": 477,
+    "correct": 495
+  },
+  "outcomes": {
+    "both_correct": 183,
+    "gained": 2,
+    "lost": 3,
+    "both_wrong": 312
+  },
+  "current": {
+    "mode": "projected",
+    "tag": "projected-clean",
+    "n": 500,
+    "torch": "2.11.0+cu128",
+    "transformers": "4.57.6",
+    "device": "NVIDIA GeForce RTX 5090",
+    "base_mib": 1605.05078125,
+    "peak_mib": 12214.2109375,
+    "peak_above_idle_mib": 10609.16015625,
+    "samples": 8709,
+    "host_torch_peak_mib": 8579.58837890625,
+    "host_torch_reserved_mib": 9554.0,
+    "previous_same_correct": 500,
+    "invalid": 1,
+    "correct": 186,
+    "review": 278,
+    "fallback": 0,
+    "p50_ms": 485.1702,
+    "p95_ms": 799.3411549999998,
+    "p50_generation_ms": 464.12295,
+    "p95_generation_ms": 777.1793399999998
+  },
+  "trt_llm": {
+    "mode": "trt",
+    "tag": "trt",
+    "n": 500,
+    "torch": "2.11.0+cu128",
+    "transformers": "4.57.6",
+    "device": "NVIDIA GeForce RTX 5090",
+    "base_mib": 1621.0703125,
+    "peak_mib": 12505.5,
+    "peak_above_idle_mib": 10884.4296875,
+    "samples": 4772,
+    "host_torch_peak_mib": 616.57861328125,
+    "host_torch_reserved_mib": 1484.0,
+    "previous_same_correct": 495,
+    "invalid": 2,
+    "correct": 185,
+    "review": 278,
+    "fallback": 0,
+    "p50_ms": 257.73875,
+    "p95_ms": 413.59658499999995,
+    "p50_generation_ms": 236.151,
+    "p95_generation_ms": 391.953685
+  },
+  "change": {
+    "p95_ms": -385.7445699999999,
+    "p95_change_pct": -48.25781427455714,
+    "p95_delta_paired_ci95_ms": [
+      -417.5228499999998,
+      -364.2397553750001
+    ],
+    "faster": 499,
+    "peak_above_idle_mib": 275.26953125,
+    "memory_change_pct": 2.5946401712847678
+  }
+}
