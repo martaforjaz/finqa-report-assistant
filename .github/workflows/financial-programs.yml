@@ -17,4 +17,6 @@ jobs:
         with:
           persist-credentials: false
       - name: Check source citations, arithmetic and experiment records
-        run: python3 -m unittest -v test_report test_report_gpu
+        run: python3 -m unittest -v test_report test_report_gpu test_evidence_router
+      - name: Check paired TensorRT-LLM and CUDA Graph results
+        run: python3 report-evaluation/gpu/tensorrt-llm/verify.py

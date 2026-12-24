@@ -4,7 +4,7 @@ Run from the repository root. The experiment stores local inputs, embeddings and
 
 ## Verify the archive without a GPU
 
-1. Run `python -m unittest -v test_report` with Python 3.11. This checks execution, review rules, disjoint IDs, paired inputs and aggregate counts using only the standard library.
+1. Run `python -m unittest -v test_report test_report_gpu test_evidence_router` and `python report-evaluation/gpu/tensorrt-llm/verify.py` with Python 3.11. These checks use only the standard library and cover the stored predictions, arithmetic, split IDs, source selection, paired timings and memory figures.
 2. Download [MultiHiertt train.json and dev.json](https://huggingface.co/datasets/yilunzhao/MultiHiertt/tree/f18473da528dede3d9ce2274366d9ee8102ea0fd/multihiertt_data) into `../tmp` as `multihiertt-train.json` and `multihiertt-dev.json`. Use the original bytes. [split.json](split.json) records both SHA-256 values.
 3. Run `python report_replay.py`. It checks the file hashes, reconstructs the retrieved evidence, re-executes every archived main comparison against the original answers and checks citations, review decisions and retrieval metrics. It does not need the original weights or the FinQA evaluator. To recompute symbolic equivalence, follow the full audit below.
 
@@ -64,3 +64,5 @@ python report_ask.py --report example.json --question "What was the percentage c
 ```
 
 The reference calculation is `subtract(1250, 1000), divide(#0, 1000)`, which gives 0.25. The response includes intermediate values, retrieved facts, candidate citations for each literal, and a review flag. Multiple possible sources, missing operands, invalid programs and low ranking scores warrant review. The optional `--fast` decoder reuses CUDA state in a single worker. Use a separate instance per concurrent caller.
+
+To try [grouped evidence selection](evidence-followup/README.md), add `--bundles` to the command above. This opt-in mode can replace the proposed calculation. Compare the returned `proposed` and `program` fields and inspect the `changed` flag to see when this happens.

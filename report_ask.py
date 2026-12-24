@@ -9,6 +9,7 @@ import joblib
 import numpy as np
 from threadpoolctl import threadpool_limits
 
+from evidence_router import choose, expand, parse, route
 from report_cross import CROSS, combine, score_pairs, shortlist
 from report_decode import BufferedGraphDecoder, GraphDecoder
 from report_generate import model_and_tokenizer, predict, prompt, torch
@@ -29,9 +30,13 @@ class Assistant:
         self.llm, self.tok = model_and_tokenizer(True)
         self.doc_tokenizer = AutoTokenizer.from_pretrained(CACHE / "finqa-bge")
         self.encoder = (
-            AutoModel.from_pretrained(CACHE / "finqa-bge", dtype=torch.float16).cuda().eval()
+            AutoModel.from_pretrained(CACHE / "finqa-bge", dtype=torch.float16)
+            .cuda()
+            .eval()
         )
-        self.cross = AutoModelForSequenceClassification.from_pretrained(CROSS).cuda().eval()
+        self.cross = (
+            AutoModelForSequenceClassification.from_pretrained(CROSS).cuda().eval()
+        )
         self.cross_tok = AutoTokenizer.from_pretrained(CROSS)
         self.ranker = joblib.load(MODEL)
         self.min_score = load(OUT / "threshold.json")["threshold"]
@@ -49,7 +54,9 @@ class Assistant:
                 return_tensors="pt",
             ).to("cuda")
             cls = self.encoder(**batch).last_hidden_state[:, 0].float()
-            chunks.append(torch.nn.functional.normalize(cls).half().float().cpu().numpy())
+            chunks.append(
+                torch.nn.functional.normalize(cls).half().float().cpu().numpy()
+            )
         return np.vstack(chunks)
 
     def index(self, docs):
@@ -57,16 +64,34 @@ class Assistant:
             raise ValueError("A report must include at least one source.")
         return self.encode(list(docs.values()))
 
-    def ask(self, question, docs, index, fast=False):
+    def ask(self, question, docs, index, fast=False, *, bundles=False):
         sims = index @ self.encode([PROMPT + question])[0]
         _, scores = retrieve(question, docs, sims, self.ranker)
         candidates = shortlist(scores)
         probs = score_pairs(
-            self.cross, self.cross_tok, [question] * len(candidates), [docs[k] for k in candidates]
+            self.cross,
+            self.cross_tok,
+            [question] * len(candidates),
+            [docs[k] for k in candidates],
         )
         cross = dict(zip(candidates, probs))
         ranked = combine(scores, cross)
         selected = anchored(docs, ranked, 2, 1) if self.table_context else ranked[:8]
+        extra = {}
+        if bundles:
+            cells = parse(docs)
+            expanded = expand(question, docs, ranked, cells)
+            new = [k for k in expanded if k not in cross]
+            if new:
+                fresh = score_pairs(
+                    self.cross,
+                    self.cross_tok,
+                    [question] * len(new),
+                    [docs[k] for k in new],
+                )
+                cross.update(zip(new, fresh))
+                ranked = combine(scores, cross)
+            selected, priority, kind = route(question, docs, ranked, cells)
         for key in selected:
             # New anchors beyond the cross-encoder shortlist have no calibrated score.
             cross.setdefault(key, 0.0)
@@ -79,9 +104,25 @@ class Assistant:
             )
         program = self.fast(text) if fast else predict(self.llm, self.tok, [text])[0]
         evidence = {key: docs[key] for key in selected}
-        trace = verify(program, evidence)
+        if bundles:
+            proposed = program
+            program, trace, changed = choose(program, evidence, priority, cells, kind)
+            extra = dict(
+                expanded=expanded,
+                new=new,
+                priority=priority,
+                kind=kind,
+                changed=changed,
+                proposed=proposed,
+            )
+        else:
+            trace = verify(program, evidence)
         return dict(
-            program=program, **trace, review=review(trace, cross, self.min_score), sources=evidence
+            program=program,
+            **trace,
+            review=review(trace, cross, self.min_score),
+            sources=evidence,
+            **extra,
         )
 
 
@@ -112,10 +153,17 @@ def benchmark(assistant, n=50):
             )
         timings.append(result)
         if j % 5 == 0:
-            print(j, round(result["eager"]["ms"]), round(result["graph"]["ms"]), flush=True)
+            print(
+                j,
+                round(result["eager"]["ms"]),
+                round(result["graph"]["ms"]),
+                flush=True,
+            )
     report = {
         "n": len(ids),
-        "same_program": sum(t["eager"]["program"] == t["graph"]["program"] for t in timings),
+        "same_program": sum(
+            t["eager"]["program"] == t["graph"]["program"] for t in timings
+        ),
     }
     for key in ["eager", "graph"]:
         ms = [row[key]["ms"] for row in timings]
@@ -131,10 +179,17 @@ def benchmark(assistant, n=50):
 if __name__ == "__main__":
     cli = argparse.ArgumentParser()
     choice = cli.add_mutually_exclusive_group(required=True)
-    choice.add_argument("--report", type=Path, help="JSON with table_description and paragraphs")
+    choice.add_argument(
+        "--report", type=Path, help="JSON with table_description and paragraphs"
+    )
     choice.add_argument("--benchmark", action="store_true")
     cli.add_argument("--question")
     cli.add_argument("--fast", action="store_true")
+    cli.add_argument(
+        "--bundles",
+        action="store_true",
+        help="Retrieve missing operands and check source groups",
+    )
     cli.add_argument(
         "--projected",
         action="store_true",
@@ -148,7 +203,7 @@ if __name__ == "__main__":
     args = cli.parse_args()
     if args.report and not args.question:
         cli.error("--question is required with --report")
-    if args.benchmark and (args.projected or args.table_context):
+    if args.benchmark and (args.projected or args.table_context or args.bundles):
         cli.error("Run report_gpu.py or report_offline.py for the new experiments")
     with threadpool_limits(limits=3):
         system = Assistant(projected=args.projected, table_context=args.table_context)
@@ -159,7 +214,11 @@ if __name__ == "__main__":
             print(
                 json.dumps(
                     system.ask(
-                        args.question, report, system.index(report), args.fast or args.projected
+                        args.question,
+                        report,
+                        system.index(report),
+                        args.fast or args.projected,
+                        bundles=args.bundles,
                     ),
                     indent=2,
                 )

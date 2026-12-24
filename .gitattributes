@@ -1,0 +1,5 @@
+# The follow-up run records hashes of these files before inference.
+/report_ask.py text eol=lf
+/followup_run.py text eol=lf
+/followup_split.py text eol=lf
+/evidence_router.py text eol=lf

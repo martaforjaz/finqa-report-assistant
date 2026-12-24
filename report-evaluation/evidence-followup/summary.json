@@ -1,0 +1,407 @@
+{
+  "all": {
+    "beyond_40": 17,
+    "bundles": {
+      "breakdown": {
+        "correct": 53,
+        "generation": 27,
+        "missing_source": 44
+      },
+      "counts": {
+        "complete": 74,
+        "correct": 53,
+        "formula": 49,
+        "review": 57
+      },
+      "ms": {
+        "50": 443.78,
+        "95": 668.12,
+        "99": 809.72
+      },
+      "reviewed_correct": 19
+    },
+    "changed": 4,
+    "gains": 6,
+    "losses": 3,
+    "n": 124,
+    "original": {
+      "breakdown": {
+        "correct": 50,
+        "generation": 29,
+        "missing_source": 45
+      },
+      "counts": {
+        "complete": 68,
+        "correct": 50,
+        "formula": 48,
+        "review": 56
+      },
+      "ms": {
+        "50": 443.65,
+        "95": 684.8,
+        "99": 867.78
+      },
+      "reviewed_correct": 17
+    },
+    "second_search": 18
+  },
+  "by_family": {
+    "compound_product": {
+      "beyond_40": 5,
+      "bundles": {
+        "breakdown": {
+          "correct": 10,
+          "generation": 2,
+          "missing_source": 2
+        },
+        "counts": {
+          "complete": 11,
+          "correct": 10,
+          "formula": 8,
+          "review": 7
+        },
+        "ms": {
+          "50": 608.96,
+          "95": 720.64,
+          "99": 757.19
+        },
+        "reviewed_correct": 5
+      },
+      "changed": 2,
+      "gains": 2,
+      "losses": 1,
+      "n": 14,
+      "original": {
+        "breakdown": {
+          "correct": 9,
+          "generation": 2,
+          "missing_source": 3
+        },
+        "counts": {
+          "complete": 8,
+          "correct": 9,
+          "formula": 8,
+          "review": 5
+        },
+        "ms": {
+          "50": 600.89,
+          "95": 718.16,
+          "99": 750.12
+        },
+        "reviewed_correct": 4
+      },
+      "second_search": 5
+    },
+    "net_amount": {
+      "beyond_40": 0,
+      "bundles": {
+        "breakdown": {
+          "correct": 1,
+          "generation": 2,
+          "missing_source": 1
+        },
+        "counts": {
+          "complete": 3,
+          "correct": 1,
+          "formula": 0,
+          "review": 3
+        },
+        "ms": {
+          "50": 574.95,
+          "95": 635.49,
+          "99": 638.52
+        },
+        "reviewed_correct": 0
+      },
+      "changed": 0,
+      "gains": 1,
+      "losses": 0,
+      "n": 4,
+      "original": {
+        "breakdown": {
+          "generation": 3,
+          "missing_source": 1
+        },
+        "counts": {
+          "complete": 3,
+          "correct": 0,
+          "formula": 0,
+          "review": 3
+        },
+        "ms": {
+          "50": 522.91,
+          "95": 596.04,
+          "99": 604.67
+        },
+        "reviewed_correct": 0
+      },
+      "second_search": 0
+    },
+    "ratio_of_amounts": {
+      "beyond_40": 0,
+      "bundles": {
+        "breakdown": {
+          "correct": 1,
+          "generation": 2
+        },
+        "counts": {
+          "complete": 3,
+          "correct": 1,
+          "formula": 1,
+          "review": 3
+        },
+        "ms": {
+          "50": 445.73,
+          "95": 465.17,
+          "99": 466.89
+        },
+        "reviewed_correct": 1
+      },
+      "changed": 0,
+      "gains": 0,
+      "losses": 0,
+      "n": 3,
+      "original": {
+        "breakdown": {
+          "correct": 1,
+          "generation": 2
+        },
+        "counts": {
+          "complete": 3,
+          "correct": 1,
+          "formula": 1,
+          "review": 3
+        },
+        "ms": {
+          "50": 469.06,
+          "95": 556.06,
+          "99": 563.79
+        },
+        "reviewed_correct": 1
+      },
+      "second_search": 0
+    },
+    "relative_change": {
+      "beyond_40": 10,
+      "bundles": {
+        "breakdown": {
+          "correct": 25,
+          "generation": 11,
+          "missing_source": 16
+        },
+        "counts": {
+          "complete": 32,
+          "correct": 25,
+          "formula": 25,
+          "review": 23
+        },
+        "ms": {
+          "50": 396.61,
+          "95": 472.16,
+          "99": 483.87
+        },
+        "reviewed_correct": 10
+      },
+      "changed": 0,
+      "gains": 3,
+      "losses": 0,
+      "n": 52,
+      "original": {
+        "breakdown": {
+          "correct": 22,
+          "generation": 13,
+          "missing_source": 17
+        },
+        "counts": {
+          "complete": 29,
+          "correct": 22,
+          "formula": 22,
+          "review": 23
+        },
+        "ms": {
+          "50": 394.28,
+          "95": 462.99,
+          "99": 479.91
+        },
+        "reviewed_correct": 8
+      },
+      "second_search": 11
+    },
+    "sum_with_products": {
+      "beyond_40": 0,
+      "bundles": {
+        "breakdown": {
+          "generation": 1
+        },
+        "counts": {
+          "complete": 1,
+          "correct": 0,
+          "formula": 0,
+          "review": 1
+        },
+        "ms": {
+          "50": 410.14,
+          "95": 410.14,
+          "99": 410.14
+        },
+        "reviewed_correct": 0
+      },
+      "changed": 0,
+      "gains": 0,
+      "losses": 0,
+      "n": 1,
+      "original": {
+        "breakdown": {
+          "generation": 1
+        },
+        "counts": {
+          "complete": 1,
+          "correct": 0,
+          "formula": 0,
+          "review": 1
+        },
+        "ms": {
+          "50": 410.36,
+          "95": 410.36,
+          "99": 410.36
+        },
+        "reviewed_correct": 0
+      },
+      "second_search": 0
+    },
+    "sum_with_ratio": {
+      "beyond_40": 0,
+      "bundles": {
+        "breakdown": {
+          "correct": 1
+        },
+        "counts": {
+          "complete": 1,
+          "correct": 1,
+          "formula": 0,
+          "review": 1
+        },
+        "ms": {
+          "50": 544.61,
+          "95": 544.61,
+          "99": 544.61
+        },
+        "reviewed_correct": 1
+      },
+      "changed": 0,
+      "gains": 0,
+      "losses": 0,
+      "n": 1,
+      "original": {
+        "breakdown": {
+          "correct": 1
+        },
+        "counts": {
+          "complete": 1,
+          "correct": 1,
+          "formula": 0,
+          "review": 1
+        },
+        "ms": {
+          "50": 543.29,
+          "95": 543.29,
+          "99": 543.29
+        },
+        "reviewed_correct": 1
+      },
+      "second_search": 0
+    },
+    "total": {
+      "beyond_40": 2,
+      "bundles": {
+        "breakdown": {
+          "correct": 15,
+          "generation": 9,
+          "missing_source": 25
+        },
+        "counts": {
+          "complete": 23,
+          "correct": 15,
+          "formula": 15,
+          "review": 19
+        },
+        "ms": {
+          "50": 463.51,
+          "95": 723.58,
+          "99": 855.49
+        },
+        "reviewed_correct": 2
+      },
+      "changed": 2,
+      "gains": 0,
+      "losses": 2,
+      "n": 49,
+      "original": {
+        "breakdown": {
+          "correct": 17,
+          "generation": 8,
+          "missing_source": 24
+        },
+        "counts": {
+          "complete": 23,
+          "correct": 17,
+          "formula": 17,
+          "review": 20
+        },
+        "ms": {
+          "50": 465.06,
+          "95": 807.22,
+          "99": 888.19
+        },
+        "reviewed_correct": 3
+      },
+      "second_search": 2
+    }
+  },
+  "no_earlier_fingerprints": {
+    "beyond_40": 5,
+    "bundles": {
+      "breakdown": {
+        "correct": 9,
+        "generation": 9,
+        "missing_source": 13
+      },
+      "counts": {
+        "complete": 16,
+        "correct": 9,
+        "formula": 9,
+        "review": 15
+      },
+      "ms": {
+        "50": 454.0,
+        "95": 607.55,
+        "99": 804.24
+      },
+      "reviewed_correct": 3
+    },
+    "changed": 3,
+    "gains": 0,
+    "losses": 1,
+    "n": 31,
+    "original": {
+      "breakdown": {
+        "correct": 10,
+        "generation": 7,
+        "missing_source": 14
+      },
+      "counts": {
+        "complete": 15,
+        "correct": 10,
+        "formula": 10,
+        "review": 15
+      },
+      "ms": {
+        "50": 461.05,
+        "95": 838.64,
+        "99": 889.91
+      },
+      "reviewed_correct": 4
+    },
+    "second_search": 5
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "arms": [
+    "original",
+    "bundles"
+  ],
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "indexed": true,
+  "n": 124,
+  "source": {
+    "evidence_router.py": "84af952ce8f631611bd02a98aa1ea869f9a590e3dd5267427d9ac95ff77961de",
+    "followup_run.py": "02ec2bcd4b97dd9a590cdc6fc14223d8a2f4390398e770258115a014e68ac980",
+    "followup_split.py": "ddcf1720111976afd48a2d6f4ed7c60a9f7c0b680a46b66617e6f707046d7545",
+    "report_ask.py": "3cfc869f3a71f2259098a3fc2739e92583ec28b46041db564735c71ffa0a3ca6"
+  },
+  "torch": "2.11.0+cu128"
+}

@@ -1,6 +1,16 @@
 # Financial question answering with executable programs
 
-Ask a question about a financial report excerpt, retrieve the relevant table cells and paragraphs, and trace a generated calculation back to its inputs. [Run the example](report-evaluation/REPRODUCE.md#ask-a-question) · [Inspect the output](report-evaluation/example-output.json) · [Recheck the predictions on CPU](report-evaluation/REPRODUCE.md#verify-the-archive-without-a-gpu)
+Given a financial report excerpt, the system retrieves table cells and paragraphs, generates a calculation with Qwen3-4B and links each number to its possible sources. In this [worked example](report-evaluation/example-output.json), revenue rises from 1,000 to 1,250 dollars. The program subtracts the starting value and divides the difference by that same value to get a 25% increase. You can trace both inputs to the original cells.
+
+[Run the example](report-evaluation/REPRODUCE.md#ask-a-question) · [Verify the records on CPU](report-evaluation/REPRODUCE.md#verify-the-archive-without-a-gpu) · [Inspect the inference benchmark](report-evaluation/gpu/tensorrt-llm/README.md)
+
+| Experiment | Baseline | Compared configuration | What changed |
+|---|---:|---:|---|
+| [End-to-end accuracy](report-evaluation/README.md) | 98/500 | **187/500** | Hybrid retrieval and additional LoRA training gained 89 correct answers. |
+| [Single-request p95 on an RTX 5090](report-evaluation/gpu/tensorrt-llm/README.md) | 799.3 ms | **413.6 ms** | TensorRT-LLM cut p95 by 48.3%, with one fewer correct answer and 275 MiB more peak GPU memory above idle. |
+| [Optional grouped evidence](report-evaluation/evidence-followup/README.md) | 50/124 | **53/124** | Six answers improved and three regressed. The result was inconclusive. |
+
+The first two experiments use the same 500 MultiHiertt questions. The accuracy study uses batches. The latency study issues one question at a time with different decoders. The third study uses a separate sample. None of these runs includes OCR or finding the right document in a library.
 
 ## Retrieving evidence and generating programs
 
@@ -17,6 +27,10 @@ On **500 multi-step questions from 500 held-out MultiHiertt contexts**, hybrid r
 The hybrid retriever found every annotated source for 200 questions, up from 71 with BM25. The full system still missed 313 answers. Source matches and valid arithmetic alone cannot establish financial correctness. This is a research benchmark on structured report excerpts.
 
 [Methods, limitations and paired results](report-evaluation/README.md) · [Frozen split](report-evaluation/split.json) · [All predictions](report-evaluation/test-predictions.jsonl) · [Review policy](report_verify.py)
+
+### Follow-up on 124 additional questions
+
+The optional `--bundles` mode searches for missing years or named operands, groups related cells and checks the proposed arithmetic against those sources. In a [paired follow-up](report-evaluation/evidence-followup/README.md), it retrieved every annotated source for **74/124** questions, up from **68/124**. Correct answers with an equivalent formula rose from 48 to 49. On the 31 questions without detected overlap with earlier FinQA or TAT-QA material, correct answers fell from 10 to 9. The original retrieval and verification policy remains the default.
 
 ## CUDA inference and table-aware retrieval
 
